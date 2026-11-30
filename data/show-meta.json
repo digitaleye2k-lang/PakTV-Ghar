@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:25:59.348165+05:00",
+  "generatedAt": "2026-11-30T18:56:28.879304+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -42,6 +42,13 @@
         "availableGB": false,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 38,
+        "time": "01:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-11-30"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -90,6 +97,13 @@
         "availableGB": false,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 34,
+        "time": "11:30",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-11-30"
       }
     },
     "hum-aangan": {
@@ -150,13 +164,13 @@
       "latestPublisherLabel": "Highest episode listed on broadcaster website",
       "latestPublisherSource": "https://arydigital.tv/drama/dar-e-nijaat/",
       "latestUpload": {
-        "number": 32,
-        "id": "0bQept68Ayk",
-        "title": "Dar-e-Nijaat Episode 32 | 20 NOV 2026 | Sheheryar Munawar | Dur-e-Fishan | ENG SUB | ARY Digital",
-        "date": "2026-11-20",
+        "number": 83,
+        "id": "Qzju72AEPpg",
+        "title": "Exclusive Chat with Dania Anwer | BUZZ - EP 83 |  Dar E Nijaat | ARY Digital Drama",
+        "date": "2026-11-28",
         "source": "Official YouTube upload",
         "availableGB": true,
-        "availablePK": false,
+        "availablePK": true,
         "embeddable": true
       }
     },
@@ -1417,10 +1431,10 @@
     "harpalgeo-mushk": {
       "lastAttempt": "2026-11-26T22:02:27.725556+05:00",
       "latestUpload": {
-        "number": 49,
-        "id": "eqTjzTPa2wc",
-        "title": "Mushkil Mega Last Ep 49 - [Eng Sub] - Saboor Ali - Khushhal Khan - Zainab Shabbir - 4th Sep 2022",
-        "date": "2022-09-04",
+        "number": 1,
+        "id": "Y-9UnRuhGaM",
+        "title": "Mushkil Episode 01 - [Eng Sub] - Saboor Ali - Khushhal Khan - Zainab Shabbir - 23rd July 2022",
+        "date": "2022-07-23",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,

@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "weekday": "Monday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-11-30T05:25:55.481501+05:00",
+  "generatedAt": "2026-11-30T18:56:21.847195+05:00",
   "items": [
     {
       "name": "Mohabbat",
@@ -245,8 +245,8 @@
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Jeeto Pakistan",
-      "showId": "arydigital-jeeto-pakistan",
+      "name": "RUTBA",
+      "showId": "arydigital-rutba",
       "channel": "ARY Digital",
       "time": "20:00",
       "episode": null,
@@ -275,6 +275,16 @@
       "sourceLabel": "Official broadcaster"
     },
     {
+      "name": "Lagan Lagi",
+      "showId": "arydigital-lagan-lagi",
+      "channel": "ARY Digital",
+      "time": "21:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-11-30",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+    },
+    {
       "name": "Tark-e-Tamanna",
       "showId": "hum-tark-e-tamanna",
       "channel": "HUM TV",
@@ -293,6 +303,16 @@
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Tamasha season 5",
+      "showId": "arydigital-tamasha-season-5",
+      "channel": "ARY Digital",
+      "time": "22:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-11-30",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
       "name": "Hasna Mana Hai",

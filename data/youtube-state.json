@@ -1,6 +1,6 @@
 {
-  "quotaDay": "2026-11-29",
-  "dailySearches": 16,
+  "quotaDay": "2026-11-30",
+  "dailySearches": 8,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -10,8 +10,7 @@
     "arydigital": {
       "id": "UC4JCksJF76g_MdzPVBJoC3Q",
       "handle": "@ARYDigitalasia",
-      "checkedAt": "2026-10-31T07:41:48.754557+00:00",
-      "verifiedVia": "youtube_official_page"
+      "checkedAt": "2026-11-30T13:56:01.284624+00:00"
     },
     "harpalgeo": {
       "id": "UCe9JSDmyqNgA_l2BzGHq1Ug",
@@ -15931,22 +15930,6 @@
     ],
     "harpalgeo-mushk": [
       {
-        "id": "eqTjzTPa2wc",
-        "title": "Mushkil Mega Last Ep 49 - [Eng Sub] - Saboor Ali - Khushhal Khan - Zainab Shabbir - 4th Sep 2022",
-        "episode": 49,
-        "date": "2022-09-04",
-        "published": "2022-09-04T17:00:21Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/eqTjzTPa2wc/hqdefault.jpg",
-        "checkedAt": "2026-11-16T06:43:56.653054+00:00"
-      },
-      {
         "id": "Y-9UnRuhGaM",
         "title": "Mushkil Episode 01 - [Eng Sub] - Saboor Ali - Khushhal Khan - Zainab Shabbir - 23rd July 2022",
         "episode": 1,
@@ -16125,22 +16108,6 @@
         "checkedAt": "2026-11-27T12:40:58.740051+00:00"
       },
       {
-        "id": "kiQx_VWr8Jw",
-        "title": "Qalandar Episode 48 - [Eng Sub] - Muneeb Butt - Komal Meer - Ali Abbas - 25th Mar 2023 - HAR PAL GEO",
-        "episode": 48,
-        "date": "2023-03-25",
-        "published": "2023-03-25T16:00:33Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/kiQx_VWr8Jw/hqdefault.jpg",
-        "checkedAt": "2026-11-16T06:43:56.653054+00:00"
-      },
-      {
         "id": "EMcVWwzwGQc",
         "title": "Qalandar Episode 46 - [Eng Sub] - Muneeb Butt - Komal Meer - Ali Abbas - 18th Mar 2023 - HAR PAL GEO",
         "episode": 46,
@@ -16187,22 +16154,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/MsA5t82qGig/hqdefault.jpg",
         "checkedAt": "2026-11-27T12:40:58.740051+00:00"
-      },
-      {
-        "id": "pAQyjKo7sc0",
-        "title": "Qalandar Episode 41 - [Eng Sub] - Muneeb Butt - Komal Meer - Ali Abbas - 3rd Mar 2023 - HAR PAL GEO",
-        "episode": 41,
-        "date": "2023-03-03",
-        "published": "2023-03-03T16:00:33Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/pAQyjKo7sc0/hqdefault.jpg",
-        "checkedAt": "2026-11-16T06:43:56.653054+00:00"
       },
       {
         "id": "iULGJbjHc3k",
@@ -16283,22 +16234,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-7QxTOoiiZM/hqdefault.jpg",
         "checkedAt": "2026-11-27T12:40:58.740051+00:00"
-      },
-      {
-        "id": "u9UXTiKWgHY",
-        "title": "Qalandar Episode 35 - [Eng Sub] - Muneeb Butt - Komal Meer - Ali Abbas - 10th Feb 2023 - HAR PAL GEO",
-        "episode": 35,
-        "date": "2023-02-10",
-        "published": "2023-02-10T16:00:36Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/u9UXTiKWgHY/hqdefault.jpg",
-        "checkedAt": "2026-11-16T06:43:56.653054+00:00"
       },
       {
         "id": "dFIRGG2kgIE",
@@ -16395,22 +16330,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8Ki9kt1dz4U/hqdefault.jpg",
         "checkedAt": "2026-11-27T12:40:58.740051+00:00"
-      },
-      {
-        "id": "rjt8VAeVsO0",
-        "title": "Qalandar Episode 20 - [Eng Sub]- Muneeb Butt - Komal Meer - Ali Abbas - 17th Dec 2022 - HAR PAL GEO",
-        "episode": 20,
-        "date": "2022-12-17",
-        "published": "2022-12-17T16:00:20Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/rjt8VAeVsO0/hqdefault.jpg",
-        "checkedAt": "2026-11-16T06:43:56.653054+00:00"
       },
       {
         "id": "POpbEKatJgI",
@@ -16557,38 +16476,6 @@
         "checkedAt": "2026-11-27T12:40:58.740051+00:00"
       },
       {
-        "id": "ioXF8y2qr20",
-        "title": "Qalandar Episode 05 - [Eng Sub]- Muneeb Butt - Komal Meer - Ali Abbas - 28th Oct 2022 - HAR PAL GEO",
-        "episode": 5,
-        "date": "2022-10-28",
-        "published": "2022-10-28T16:00:38Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/ioXF8y2qr20/hqdefault.jpg",
-        "checkedAt": "2026-11-16T06:43:56.653054+00:00"
-      },
-      {
-        "id": "ksYXbEZc12w",
-        "title": "Qalandar Episode 04 - [Eng Sub]- Muneeb Butt - Komal Meer - Ali Abbas - 22nd Oct 2022 - HAR PAL GEO",
-        "episode": 4,
-        "date": "2022-10-22",
-        "published": "2022-10-22T16:00:34Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/ksYXbEZc12w/hqdefault.jpg",
-        "checkedAt": "2026-11-16T06:43:56.653054+00:00"
-      },
-      {
         "id": "_8aygUynSfM",
         "title": "Qalandar Episode 03 - [Eng Sub]- Muneeb Butt - Komal Meer - Ali Abbas - 21st Oct 2022 - HAR PAL GEO",
         "episode": 3,
@@ -16603,22 +16490,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/_8aygUynSfM/hqdefault.jpg",
         "checkedAt": "2026-11-27T12:40:58.740051+00:00"
-      },
-      {
-        "id": "vIAvn5v1kQQ",
-        "title": "Qalandar Episode 02 - [Eng Sub]- Muneeb Butt - Komal Meer - Ali Abbas - 15th Oct 2022 - HAR PAL GEO",
-        "episode": 2,
-        "date": "2022-10-15",
-        "published": "2022-10-15T16:00:37Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/vIAvn5v1kQQ/hqdefault.jpg",
-        "checkedAt": "2026-11-16T06:43:56.653054+00:00"
       },
       {
         "id": "O4CkGK6XYuw",
@@ -26762,7 +26633,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/5nEvb6b5Mbk/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "lTzGx60dqqE",
@@ -26810,7 +26681,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/YkQE0JUNdOw/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "Fv_Lh4WSmig",
@@ -26842,7 +26713,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ydgrm_GkcV0/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "ut4-r1ILy8Y",
@@ -26858,7 +26729,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ut4-r1ILy8Y/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "99Bbeou_qjY",
@@ -26874,7 +26745,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/99Bbeou_qjY/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "9GFogAX41Es",
@@ -26890,7 +26761,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/9GFogAX41Es/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "cUcAc7BJ8kk",
@@ -26925,6 +26796,22 @@
         "checkedAt": "2026-11-19T02:38:24.866692+00:00"
       },
       {
+        "id": "eqFq9kr1Pj0",
+        "title": "Udaari - Episode 19 - [ HD ] - ( Ahsan Khan - Urwa Hocane - Farhan Saeed ) - HUM TV Drama",
+        "episode": 19,
+        "date": "2022-09-04",
+        "published": "2022-09-04T12:00:32Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/eqFq9kr1Pj0/hqdefault.jpg",
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
+      },
+      {
         "id": "TB67afm9kIQ",
         "title": "Udaari Episode 17 - [Enhanced Version] - Urwa Hocane, Farhan Saeed, Ahsan Khan - HUM TV",
         "episode": 17,
@@ -26938,7 +26825,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/TB67afm9kIQ/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "GmmfouSAOgo",
@@ -26954,7 +26841,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GmmfouSAOgo/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "7D33h4Eilnc",
@@ -26970,7 +26857,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7D33h4Eilnc/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "yQS4yvRAhOM",
@@ -26986,7 +26873,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/yQS4yvRAhOM/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "xGyrqCi8EuM",
@@ -27002,7 +26889,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xGyrqCi8EuM/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "h7twZR2pn20",
@@ -27018,7 +26905,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/h7twZR2pn20/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "tgt9ecJlJwY",
@@ -27034,7 +26921,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/tgt9ecJlJwY/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
+      },
+      {
+        "id": "ACFiGLNsZgU",
+        "title": "Udaari Episode 13 - [Enhanced Version] - Urwa Hocane, Farhan Saeed, Ahsan Khan - HUM TV",
+        "episode": 13,
+        "date": "2026-10-05",
+        "published": "2026-10-05T14:00:18Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/ACFiGLNsZgU/hqdefault.jpg",
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "5titQREhaMU",
@@ -27050,7 +26953,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/5titQREhaMU/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "gj5sEh2U83s",
@@ -27066,7 +26969,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/gj5sEh2U83s/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "-S8RMzPdr_g",
@@ -27082,7 +26985,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-S8RMzPdr_g/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
+      },
+      {
+        "id": "R5cKjFjkLLk",
+        "title": "Udaari Episode 10 - [Enhanced Version] - Urwa Hocane, Farhan Saeed, Ahsan Khan - HUM TV",
+        "episode": 10,
+        "date": "2026-10-02",
+        "published": "2026-10-02T14:00:04Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/R5cKjFjkLLk/hqdefault.jpg",
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "NFeipypofWA",
@@ -27098,7 +27017,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/NFeipypofWA/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "--vwqnxA6s4",
@@ -27130,7 +27049,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/2ZJKWgeYCQc/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "Rb4YxCK_Cqs",
@@ -27146,7 +27065,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Rb4YxCK_Cqs/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "thEg4MYecMw",
@@ -27162,7 +27081,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/thEg4MYecMw/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "OaxZ93hNBZw",
@@ -27178,7 +27097,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OaxZ93hNBZw/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "Dj-sh3XSBQs",
@@ -27194,7 +27113,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Dj-sh3XSBQs/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "f2AByMb0SvM",
@@ -27210,7 +27129,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/f2AByMb0SvM/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
+      },
+      {
+        "id": "LtnnwHx0H94",
+        "title": "Udaari Episode 2 HUM TV Drama",
+        "episode": 2,
+        "date": "2019-10-07",
+        "published": "2019-10-07T18:37:08Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/LtnnwHx0H94/hqdefault.jpg",
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "aw8iyRdRea4",
@@ -27226,7 +27161,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/aw8iyRdRea4/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
+      },
+      {
+        "id": "VhtvbbqSb8I",
+        "title": "Udaari - Episode 01 - [ HD ] - ( Ahsan Khan - Urwa Hocane - Farhan Saeed ) - HUM TV Drama",
+        "episode": 1,
+        "date": "2022-08-17",
+        "published": "2022-08-17T12:00:24Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/VhtvbbqSb8I/hqdefault.jpg",
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "3GA5XA3t60k",
@@ -27242,7 +27193,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/3GA5XA3t60k/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       }
     ],
     "hum-zindagi-gulzar-hai": [
@@ -27260,7 +27211,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6ldpYcSAxOg/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "zwqhPRe6MMc",
@@ -27276,7 +27227,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zwqhPRe6MMc/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "_lJuaJw7iQk",
@@ -27292,7 +27243,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/_lJuaJw7iQk/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "gaAXF5vmP4o",
@@ -27308,7 +27259,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/gaAXF5vmP4o/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "UsPzfquYJdw",
@@ -27324,7 +27275,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UsPzfquYJdw/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "Zet-jmHy4eA",
@@ -27340,7 +27291,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Zet-jmHy4eA/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "1c_AzEbLplU",
@@ -27356,7 +27307,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/1c_AzEbLplU/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "fMj6X4sM5wE",
@@ -27372,7 +27323,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/fMj6X4sM5wE/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "K__9X8ibZ_c",
@@ -27388,7 +27339,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/K__9X8ibZ_c/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "5xR5uh8eW0o",
@@ -27404,7 +27355,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/5xR5uh8eW0o/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "3csXehNo9hA",
@@ -27420,7 +27371,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/3csXehNo9hA/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "_kLg5i_pJ8Y",
@@ -27436,7 +27387,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/_kLg5i_pJ8Y/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "ojVnD_Km1JU",
@@ -27452,7 +27403,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ojVnD_Km1JU/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "LfeYzGXBEZA",
@@ -27468,7 +27419,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/LfeYzGXBEZA/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "6P812aieSg0",
@@ -27484,7 +27435,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6P812aieSg0/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "pxaecOWAPJo",
@@ -27500,7 +27451,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/pxaecOWAPJo/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "PLXvMHL_Ma8",
@@ -27516,7 +27467,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/PLXvMHL_Ma8/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "Or1q_uEVOjQ",
@@ -27532,7 +27483,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Or1q_uEVOjQ/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "RysiDf5GzqU",
@@ -27548,7 +27499,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/RysiDf5GzqU/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "fYa3KT78IAE",
@@ -27564,7 +27515,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/fYa3KT78IAE/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "A3wmZnzRGM0",
@@ -27580,7 +27531,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/A3wmZnzRGM0/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "en2A2niAGNU",
@@ -27596,7 +27547,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/en2A2niAGNU/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "QkM-ivU3gmc",
@@ -27612,7 +27563,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/QkM-ivU3gmc/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "qxQz63LhBWs",
@@ -27628,7 +27579,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/qxQz63LhBWs/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "dRMcj2K6Bhg",
@@ -27644,7 +27595,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/dRMcj2K6Bhg/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
         "id": "OrkuogQOKuQ",
@@ -27660,7 +27611,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OrkuogQOKuQ/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       }
     ],
     "arydigital-izzat": [
@@ -28532,8 +28483,42 @@
         "thumbnail": "https://i.ytimg.com/vi/kbJ0_aO-2w0/hqdefault.jpg",
         "checkedAt": "2026-11-22T11:37:41.706784+00:00"
       }
+    ],
+    "arydigital-dar-e-nijaat": [
+      {
+        "id": "Qzju72AEPpg",
+        "title": "Exclusive Chat with Dania Anwer | BUZZ - EP 83 |  Dar E Nijaat | ARY Digital Drama",
+        "episode": 83,
+        "date": "2026-11-28",
+        "published": "2026-11-28T17:03:12Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Qzju72AEPpg/hqdefault.jpg",
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
+      },
+      {
+        "id": "hmYBrZOHpKY",
+        "title": "Dar-e-Nijaat Episode 35 | 28 NOV 2026 | Sheheryar Munawar | Dur-e-Fishan | ENG SUB | ARY Digital",
+        "episode": 35,
+        "date": "2026-11-28",
+        "published": "2026-11-28T16:00:18Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/hmYBrZOHpKY/hqdefault.jpg",
+        "checkedAt": "2026-11-30T13:56:01.284624+00:00"
+      }
     ]
   },
-  "cursor": 114,
+  "cursor": 1,
   "apiValidated": true
 }
