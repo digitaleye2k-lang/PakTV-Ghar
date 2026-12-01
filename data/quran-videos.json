@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:56:31.777916+00:00",
+  "generatedAt": "2026-12-01T05:52:59.549192+00:00",
   "sources": [
     {
       "id": "homebased",
@@ -24,6 +24,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "g8guCt9DAug",
+      "title": "Learn 50% of Quranic words in 20 hours | Understand Al-Quran & Salah - the Easy Way",
+      "channelId": "understand",
+      "channel": "Understand Al-Quran Official",
+      "language": "English / Urdu",
+      "topic": "meaning",
+      "date": "2026-12-01",
+      "source": "publisher YouTube Data API"
+    },
+    {
+      "id": "YNaWjNGwGMU",
+      "title": "There Is No Perfect Muslim Society | Deeper Look: Surah Al-Hashr | Nouman Ali Khan",
+      "channelId": "bayyinah",
+      "channel": "Nouman Ali Khan - Official - Bayyinah",
+      "language": "English / Urdu",
+      "topic": "meaning",
+      "date": "2026-11-30",
+      "source": "publisher YouTube Data API"
+    },
     {
       "id": "oHbzjZboOxY",
       "title": "[Live] We Just Launched A New Arabic App | A Chat With Nouman Ali Khan",
@@ -1475,6 +1495,6 @@
       "source": "verified official teaching upload"
     }
   ],
-  "count": 145,
+  "count": 147,
   "errors": []
 }
