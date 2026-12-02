@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:52:56.589729+05:00",
+  "generatedAt": "2026-12-02T07:56:12.174666+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,13 +17,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 19,
-        "time": "20:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-01"
       }
     },
     "harpalgeo-nashtar": {
@@ -111,21 +104,14 @@
       "poster": "https://harpalgeo.tv/assets/uploads/programs/641_9919269_programs.jpg",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 43,
-        "id": "uiEB38Edp78",
-        "title": "Bano Episode 43 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 26th Nov 2026 | HAR PAL GEO",
-        "date": "2026-11-26",
+        "number": 48,
+        "id": "R4K2pA021o0",
+        "title": "Bano Episode 48 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 1st Dec 2026 | HAR PAL GEO",
+        "date": "2026-12-01",
         "source": "Official YouTube upload",
-        "availableGB": false,
+        "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 48,
-        "time": "21:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-01"
       }
     },
     "hum-bombay-tailors": {

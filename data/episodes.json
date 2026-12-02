@@ -1,4 +1,136 @@
 {
+  "hum-khushi": {
+    "episodes": [
+      {
+        "title": "Khushi - Episode 79 - [ENG SUB] 30th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 79,
+        "id": "-bzjc7fIJUQ",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Khushi - Episode 78 Highlights - Nov 2026 [ Mariam Ejaz, Summiya Bukhsh & Ahin Babar] - HUM TV",
+        "episode": 78,
+        "id": "ilnvqmPpm6E",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "lyPplOgbgKs",
+        "title": "Khushi - Episode 69 - 20th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 69,
+        "date": "2026-11-20",
+        "published": "2026-11-20T15:00:04Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": false,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/lyPplOgbgKs/hqdefault.jpg",
+        "checkedAt": "2026-11-20T20:29:19.616697+00:00"
+      },
+      {
+        "id": "d7Rl4D26jJ4",
+        "title": "Khushi - Episode 67 - [Eng Sub] 18th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 67,
+        "date": "2026-11-18",
+        "published": "2026-11-18T15:00:06Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/d7Rl4D26jJ4/hqdefault.jpg",
+        "checkedAt": "2026-11-20T20:29:19.616697+00:00"
+      }
+    ]
+  },
+  "hum-hurmat": {
+    "episodes": [
+      {
+        "title": "Hurmat - Episode 17 - [ENG SUB] 30th Nov 2026 - [ Dananeer Mobeen & Shahveer Jafry ] - HUM TV",
+        "episode": 17,
+        "id": "-m0YNrXFkxY",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Hurmat - Episode 16 - Flashback | ft. Dananeer Mobeen & Shahveer Jafry - HUM TV",
+        "episode": 16,
+        "id": "zg6MpK32dvE",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  "hum-mohabbat-mukhtasir": {
+    "episodes": [
+      {
+        "title": "Mohabbat Mukhtasir - Highlights Episode 10 - Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
+        "episode": 10,
+        "id": "s0D8l-eNS30",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  "hum-zehar-e-mohabbat": {
+    "episodes": [
+      {
+        "title": "Zehar-e-Mohabbat - Episode 30 Highlights - Nov 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
+        "episode": 30,
+        "id": "-a3WDP7NDCY",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  "arydigital-rutba": {
+    "episodes": [
+      {
+        "id": "bSnRvki-644",
+        "title": "Rutba EP 16 | 30 Nov 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB |",
+        "episode": 16,
+        "date": "2026-11-30",
+        "published": "2026-11-30T16:05:37Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/bSnRvki-644/hqdefault.jpg",
+        "checkedAt": "2026-12-01T05:52:16.461322+00:00"
+      },
+      {
+        "title": "Rutba EP 16 | 30 Nov 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ARY Digital",
+        "episode": 16,
+        "id": "WlZ-U1fD3y4",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Rutba Episode 13 Best Scene | Talha Chahour | ARY Digital Drama",
+        "episode": 13,
+        "id": "JHu6f4gOC70",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      }
+    ]
+  },
   "arydigital-dar-e-nijaat": {
     "episodes": [
       {
@@ -35,131 +167,163 @@
       }
     ]
   },
-  "harpalgeo-khafa": {
+  "arydigital-lagan-lagi": {
     "episodes": [
       {
-        "title": "Khafa Episode 34 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 26th Nov 2026 | HAR PAL GEO",
-        "episode": 34,
-        "id": "OeW4bIiL2i4",
-        "source": "Har Pal Geo",
+        "title": "Lagan Lagi Ep 28 | 30 November 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 28,
+        "id": "AbYUHlHu7QM",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "date": "2026-11-26"
+        "date": "2026-11-30"
       },
       {
-        "title": "Recap Khafa Episode 33 - 26th November 2026 - Har Pal Geo",
-        "episode": 33,
-        "id": "1NXTenFEkb4",
-        "source": "Har Pal Geo",
+        "title": "Lagan Lagi Ep 28 | 30 November 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 28,
+        "id": "subc55Cs1hY",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "date": "2026-11-26"
+        "date": "2026-11-30"
       },
       {
-        "id": "TpmW4qQgwh8",
-        "title": "Khafa Episode 32 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
-        "episode": 32,
+        "title": "Lagan Lagi Episode 27 - Best Scene!😍 | Hina Chaudhary | ARY Digital Drama",
+        "episode": 27,
+        "id": "3yK2YyHDDQc",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Zordar Thappar | Lagan Lagi Ep 27",
+        "episode": 27,
+        "id": "nSynDsK9T4E",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "whHUjgEd4xg",
+        "title": "Lagan Lagi Episode 22 | 20 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 22,
+        "date": "2026-11-20",
+        "published": "2026-11-20T17:00:07Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/whHUjgEd4xg/hqdefault.jpg",
+        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+      },
+      {
+        "id": "N_8zpc3VNC4",
+        "title": "Lagan Lagi Episode 21 | 19 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 21,
         "date": "2026-11-19",
-        "published": "2026-11-19T22:30:19Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
+        "published": "2026-11-19T17:00:35Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/N_8zpc3VNC4/hqdefault.jpg",
+        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+      },
+      {
+        "id": "Hf0pMc6-ehU",
+        "title": "Lagan Lagi Episode 20 | 18 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 20,
+        "date": "2026-11-18",
+        "published": "2026-11-18T17:00:09Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/Hf0pMc6-ehU/hqdefault.jpg",
+        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+      },
+      {
+        "id": "EWu3FS4YfVg",
+        "title": "Lagan Lagi Episode 19 | 17 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 19,
+        "date": "2026-11-17",
+        "published": "2026-11-17T17:00:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/EWu3FS4YfVg/hqdefault.jpg",
+        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+      },
+      {
+        "id": "-ecSrktp6W4",
+        "title": "Lagan Lagi Episode 18 | 16 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 18,
+        "date": "2026-11-16",
+        "published": "2026-11-16T17:00:03Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/-ecSrktp6W4/hqdefault.jpg",
+        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+      },
+      {
+        "id": "W4T93S-3jtU",
+        "title": "Lagan Lagi Episode 17 | 13 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB |",
+        "episode": 17,
+        "date": "2026-11-13",
+        "published": "2026-11-13T17:00:00Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/W4T93S-3jtU/hqdefault.jpg",
+        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+      },
+      {
+        "id": "zptfzGBbndw",
+        "title": "Lagan Lagi Ep 1 | 22 Oct 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB | ARY Digital",
+        "episode": 1,
+        "date": "2026-10-22",
+        "published": "2026-10-22T17:03:38Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
         "sourceType": "youtube_api",
         "kind": "youtube",
         "embeddable": true,
         "availableGB": true,
         "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/TpmW4qQgwh8/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
-      },
-      {
-        "id": "SzSTgiG2Rew",
-        "title": "Khafa Episode 32 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 19th Nov 2026 | HAR PAL GEO",
-        "episode": 32,
-        "date": "2026-11-19",
-        "published": "2026-11-19T16:00:16Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/SzSTgiG2Rew/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
+        "thumbnail": "https://i.ytimg.com/vi/zptfzGBbndw/hqdefault.jpg",
+        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
       }
     ]
   },
-  "harpalgeo-bano": {
+  "arydigital-bulbulay": {
     "episodes": [
       {
-        "title": "Bano Episode 43 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 26th Nov 2026 | HAR PAL GEO",
-        "episode": 43,
-        "id": "uiEB38Edp78",
-        "source": "Har Pal Geo",
+        "title": "Bulbulay House Mein Nannhe Mehmaan Ki Tayaariyan! 😍🤣 | Momo | Khoobsurat | Non Stop Comedy",
+        "episode": null,
+        "id": "SqKLq_Ql-kE",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Recap Bano Episode 42 - 26th November 2026 - Har Pal Geo",
-        "episode": 42,
-        "id": "qgwPM1iLVrQ",
-        "source": "Har Pal Geo",
-        "kind": "youtube",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Bano Episode 42 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
-        "episode": 42,
-        "id": "9243zmvKHbE",
-        "source": "Har Pal Geo",
-        "kind": "youtube",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Bano Episode 42 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
-        "episode": 42,
-        "id": "-wgVLO3HAxs",
-        "source": "Har Pal Geo",
-        "kind": "youtube",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Bano Episode 42 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟐 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
-        "episode": 42,
-        "id": "u3OnQkSbkyI",
-        "source": "Har Pal Geo",
-        "kind": "youtube",
-        "date": "2026-11-26"
-      },
-      {
-        "id": "t-1WAqaKETY",
-        "title": "Bano Episode 36 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 19th Nov 2026 | HAR PAL GEO",
-        "episode": 36,
-        "date": "2026-11-19",
-        "published": "2026-11-19T17:00:30Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": false,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/t-1WAqaKETY/hqdefault.jpg",
-        "checkedAt": "2026-11-19T20:45:27.642739+00:00"
-      },
-      {
-        "id": "6yDMqBUJwfw",
-        "title": "Bano Episode 35 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 18th Nov 2026 | HAR PAL GEO",
-        "episode": 35,
-        "date": "2026-11-18",
-        "published": "2026-11-18T17:00:20Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/6yDMqBUJwfw/hqdefault.jpg",
-        "checkedAt": "2026-11-19T20:45:27.642739+00:00"
+        "date": "2026-11-30"
       }
     ]
   },
@@ -223,7 +387,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0Yif1LS-bT4/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
       },
       {
         "id": "OgVDeLaWZwU",
@@ -239,7 +403,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OgVDeLaWZwU/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
       },
       {
         "id": "sMUAfO57eEA",
@@ -308,42 +472,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/sfNhOhI3GpY/hqdefault.jpg",
         "checkedAt": "2026-11-20T11:51:42.617028+00:00"
-      }
-    ]
-  },
-  "hum-khushi": {
-    "episodes": [
-      {
-        "id": "lyPplOgbgKs",
-        "title": "Khushi - Episode 69 - 20th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
-        "episode": 69,
-        "date": "2026-11-20",
-        "published": "2026-11-20T15:00:04Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": false,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/lyPplOgbgKs/hqdefault.jpg",
-        "checkedAt": "2026-11-20T20:29:19.616697+00:00"
-      },
-      {
-        "id": "d7Rl4D26jJ4",
-        "title": "Khushi - Episode 67 - [Eng Sub] 18th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
-        "episode": 67,
-        "date": "2026-11-18",
-        "published": "2026-11-18T15:00:06Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/d7Rl4D26jJ4/hqdefault.jpg",
-        "checkedAt": "2026-11-20T20:29:19.616697+00:00"
       }
     ]
   },
@@ -20246,38 +20374,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "zeF0OhQQri8",
-        "title": "Diyar e Dil Episode 21 HUM TV Drama",
-        "episode": 21,
-        "date": "2020-08-20",
-        "published": "2020-08-20T11:00:16Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/zeF0OhQQri8/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
-        "id": "DjVx_HUmHEQ",
-        "title": "Diyar e Dil Episode 20 HUM TV Drama",
-        "episode": 20,
-        "date": "2020-08-20",
-        "published": "2020-08-20T10:30:05Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/DjVx_HUmHEQ/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "Vo7WysNYY1o",
         "title": "Diyar e Dil Episode 19 HUM TV Drama",
         "episode": 19,
@@ -20340,22 +20436,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wK-s_4sk9w8/hqdefault.jpg",
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
-      },
-      {
-        "id": "l7DmHGrJBto",
-        "title": "Diyar e Dil Episode 14 HUM TV Drama",
-        "episode": 14,
-        "date": "2020-08-20",
-        "published": "2020-08-20T07:30:01Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/l7DmHGrJBto/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "dY9-YvC2Fxc",
@@ -20762,22 +20842,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "XYmtOcS4s7Y",
-        "title": "Ehd e Wafa Episode 12 | English Sub | Digitally Presented by Master Paints HUM TV Drama 8 Dec 2019",
-        "episode": 12,
-        "date": "2019-12-08",
-        "published": "2019-12-08T16:03:43Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/XYmtOcS4s7Y/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "6UMoyDT9hkc",
         "title": "Ehd e Wafa Episode 11 | Long Version",
         "episode": 11,
@@ -21118,22 +21182,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "SZo_yOTLeI0",
-        "title": "Fairy Tale EP 23 - 14th Apr 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
-        "episode": 23,
-        "date": "2023-04-14",
-        "published": "2023-04-14T15:00:19Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/SZo_yOTLeI0/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "iKpVms8zrMM",
         "title": "Fairy Tale EP 22 - 13th Apr 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
         "episode": 22,
@@ -21180,22 +21228,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Srq5lNIpGvo/hqdefault.jpg",
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
-      },
-      {
-        "id": "Wgeh29GU-YQ",
-        "title": "Fairy Tale EP 19 - 10th Apr 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
-        "episode": 19,
-        "date": "2023-04-10",
-        "published": "2023-04-10T15:00:20Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Wgeh29GU-YQ/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "Xz7tnbbyOWI",
@@ -21310,38 +21342,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "wh0LC6g1zxQ",
-        "title": "Fairy Tale EP 08 - 30 Mar 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
-        "episode": 8,
-        "date": "2023-03-30",
-        "published": "2023-03-30T15:00:43Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/wh0LC6g1zxQ/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
-        "id": "S3nWJ0hGHUk",
-        "title": "Fairy Tale 2 EP 07 - PART 01 [CC] 23 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 7,
-        "date": "2023-09-23",
-        "published": "2023-09-23T16:00:19Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/S3nWJ0hGHUk/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "UYmc0lo8A6U",
         "title": "Fairy Tale EP 07 - 29 Mar 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
         "episode": 7,
@@ -21374,22 +21374,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "9huWy0XMmqw",
-        "title": "Fairy Tale 2 EP 05 - PART 02 [CC] 9 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 5,
-        "date": "2023-09-09",
-        "published": "2023-09-09T17:00:04Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/9huWy0XMmqw/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "5xJ0-Yn3ONE",
         "title": "Fairy Tale 2 EP 04 PART 02 [CC] - 26 Aug - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
         "episode": 4,
@@ -21420,38 +21404,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/33vDcNl0MYI/hqdefault.jpg",
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
-      },
-      {
-        "id": "66UCsI2Ggbo",
-        "title": "Fairy Tale 2 EP 03 - PART 01 [CC] 19 Aug - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 3,
-        "date": "2023-08-19",
-        "published": "2023-08-19T16:00:02Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/66UCsI2Ggbo/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
-        "id": "nzl1m5OJOnc",
-        "title": "Fairy Tale EP 03 - 25 Mar 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
-        "episode": 3,
-        "date": "2023-03-25",
-        "published": "2023-03-25T15:00:37Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/nzl1m5OJOnc/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "6F0wI7ybdKc",
@@ -21634,22 +21586,6 @@
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
       },
       {
-        "id": "NQ-raYU0LnY",
-        "title": "Fairy Tale 2 EP 12 - PART 02 [CC] 04 NOV - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 12,
-        "date": "2023-11-04",
-        "published": "2023-11-04T17:00:12Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/NQ-raYU0LnY/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "kDe5Ew458vw",
         "title": "Fairy Tale 2 EP 12 - PART 01 [CC] 04 NOV - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
         "episode": 12,
@@ -21762,22 +21698,6 @@
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
       },
       {
-        "id": "jcHRKwlWXT8",
-        "title": "Fairy Tale 2 EP 08 - PART 02 [CC] 30 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 8,
-        "date": "2023-09-30",
-        "published": "2023-09-30T17:00:24Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/jcHRKwlWXT8/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "OhGqaZXemok",
         "title": "Fairy Tale 2 EP 08 - PART 01 [CC] 30 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
         "episode": 8,
@@ -21792,22 +21712,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OhGqaZXemok/hqdefault.jpg",
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
-      },
-      {
-        "id": "DaugPHxWNCQ",
-        "title": "Fairy Tale 2 EP 07 - PART 02 [CC] 23 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 7,
-        "date": "2023-09-23",
-        "published": "2023-09-23T16:45:10Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/DaugPHxWNCQ/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "S3nWJ0hGHUk",
@@ -21858,22 +21762,6 @@
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
       },
       {
-        "id": "9huWy0XMmqw",
-        "title": "Fairy Tale 2 EP 05 - PART 02 [CC] 9 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 5,
-        "date": "2023-09-09",
-        "published": "2023-09-09T17:00:04Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/9huWy0XMmqw/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "4fCqqoQAtdY",
         "title": "Fairy Tale 2 EP 05 - PART 01 [CC] 9 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
         "episode": 5,
@@ -21888,22 +21776,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/4fCqqoQAtdY/hqdefault.jpg",
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
-      },
-      {
-        "id": "5xJ0-Yn3ONE",
-        "title": "Fairy Tale 2 EP 04 PART 02 [CC] - 26 Aug - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 4,
-        "date": "2023-08-26",
-        "published": "2023-08-26T17:00:02Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/5xJ0-Yn3ONE/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "wkYFVainKWg",
@@ -23166,22 +23038,6 @@
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
       },
       {
-        "id": "oEfCgvEXWwg",
-        "title": "Ishq Murshid - Episode 12 [𝐂𝐂] - 24 Dec 23 - Sponsored By Khurshid Fans, Master Paints & Mothercare",
-        "episode": 12,
-        "date": "2023-12-24",
-        "published": "2023-12-24T16:00:27Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/oEfCgvEXWwg/hqdefault.jpg",
-        "checkedAt": "2026-11-18T01:00:13.353030+00:00"
-      },
-      {
         "id": "9WY-hj4Cayc",
         "title": "Ishq Murshid - Episode 11 [𝐂𝐂] - 17 Dec 23 - Sponsored By Khurshid Fans, Master Paints & Mothercare",
         "episode": 11,
@@ -23634,22 +23490,6 @@
         "checkedAt": "2026-11-29T07:39:09.933056+00:00"
       },
       {
-        "id": "7GV5pvXMklA",
-        "title": "Jafaa - Ep 13 - [CC] 16th Aug 2024 - Sponsored By Salai, Masterpaints & Ujooba Beauty Cream - HUM TV",
-        "episode": 13,
-        "date": "2024-08-16",
-        "published": "2024-08-16T16:00:06Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/7GV5pvXMklA/hqdefault.jpg",
-        "checkedAt": "2026-11-18T01:00:13.353030+00:00"
-      },
-      {
         "id": "P5N0sakh3ik",
         "title": "Jafaa - Ep 12 - [CC] 9th Aug 2024 - Sponsored By Salai, Masterpaints & Ujooba Beauty Cream - HUM TV",
         "episode": 12,
@@ -23712,22 +23552,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/bbO_HqMHFfQ/hqdefault.jpg",
         "checkedAt": "2026-11-29T07:39:09.933056+00:00"
-      },
-      {
-        "id": "4Z-oau7hSp0",
-        "title": "Jafaa - Ep 08 - [CC] 12th July 2024 - Sponsored By Salai, Masterpaints & Ujooba Beauty Cream, HUM TV",
-        "episode": 8,
-        "date": "2024-07-12",
-        "published": "2024-07-12T16:00:03Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/4Z-oau7hSp0/hqdefault.jpg",
-        "checkedAt": "2026-11-18T01:00:13.353030+00:00"
       },
       {
         "id": "Ag-Zh2cXqYM",
@@ -27547,6 +27371,58 @@
       }
     ]
   },
+  "harpalgeo-bano": {
+    "episodes": [
+      {
+        "id": "R4K2pA021o0",
+        "title": "Bano Episode 48 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 1st Dec 2026 | HAR PAL GEO",
+        "episode": 48,
+        "date": "2026-12-01",
+        "published": "2026-12-01T17:00:00Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/R4K2pA021o0/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      },
+      {
+        "id": "t-1WAqaKETY",
+        "title": "Bano Episode 36 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 19th Nov 2026 | HAR PAL GEO",
+        "episode": 36,
+        "date": "2026-11-19",
+        "published": "2026-11-19T17:00:30Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": false,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/t-1WAqaKETY/hqdefault.jpg",
+        "checkedAt": "2026-11-19T20:45:27.642739+00:00"
+      },
+      {
+        "id": "6yDMqBUJwfw",
+        "title": "Bano Episode 35 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 18th Nov 2026 | HAR PAL GEO",
+        "episode": 35,
+        "date": "2026-11-18",
+        "published": "2026-11-18T17:00:20Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/6yDMqBUJwfw/hqdefault.jpg",
+        "checkedAt": "2026-11-19T20:45:27.642739+00:00"
+      }
+    ]
+  },
   "hum-tark-e-tamanna": {
     "episodes": [
       {
@@ -27620,122 +27496,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7MI7S4KsaXE/hqdefault.jpg",
         "checkedAt": "2026-11-21T19:25:01.518761+00:00"
-      }
-    ]
-  },
-  "arydigital-lagan-lagi": {
-    "episodes": [
-      {
-        "id": "whHUjgEd4xg",
-        "title": "Lagan Lagi Episode 22 | 20 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 22,
-        "date": "2026-11-20",
-        "published": "2026-11-20T17:00:07Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/whHUjgEd4xg/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
-      },
-      {
-        "id": "N_8zpc3VNC4",
-        "title": "Lagan Lagi Episode 21 | 19 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 21,
-        "date": "2026-11-19",
-        "published": "2026-11-19T17:00:35Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/N_8zpc3VNC4/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
-      },
-      {
-        "id": "Hf0pMc6-ehU",
-        "title": "Lagan Lagi Episode 20 | 18 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 20,
-        "date": "2026-11-18",
-        "published": "2026-11-18T17:00:09Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/Hf0pMc6-ehU/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
-      },
-      {
-        "id": "EWu3FS4YfVg",
-        "title": "Lagan Lagi Episode 19 | 17 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 19,
-        "date": "2026-11-17",
-        "published": "2026-11-17T17:00:10Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/EWu3FS4YfVg/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
-      },
-      {
-        "id": "-ecSrktp6W4",
-        "title": "Lagan Lagi Episode 18 | 16 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 18,
-        "date": "2026-11-16",
-        "published": "2026-11-16T17:00:03Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/-ecSrktp6W4/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
-      },
-      {
-        "id": "W4T93S-3jtU",
-        "title": "Lagan Lagi Episode 17 | 13 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB |",
-        "episode": 17,
-        "date": "2026-11-13",
-        "published": "2026-11-13T17:00:00Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/W4T93S-3jtU/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
-      },
-      {
-        "id": "zptfzGBbndw",
-        "title": "Lagan Lagi Ep 1 | 22 Oct 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB | ARY Digital",
-        "episode": 1,
-        "date": "2026-10-22",
-        "published": "2026-10-22T17:03:38Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/zptfzGBbndw/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
       }
     ]
   },
@@ -28307,6 +28067,42 @@
       }
     ]
   },
+  "harpalgeo-khafa": {
+    "episodes": [
+      {
+        "id": "TpmW4qQgwh8",
+        "title": "Khafa Episode 32 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 32,
+        "date": "2026-11-19",
+        "published": "2026-11-19T22:30:19Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/TpmW4qQgwh8/hqdefault.jpg",
+        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
+      },
+      {
+        "id": "SzSTgiG2Rew",
+        "title": "Khafa Episode 32 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 19th Nov 2026 | HAR PAL GEO",
+        "episode": 32,
+        "date": "2026-11-19",
+        "published": "2026-11-19T16:00:16Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/SzSTgiG2Rew/hqdefault.jpg",
+        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
+      }
+    ]
+  },
   "hum-gulbahar": {
     "episodes": [
       {
@@ -28347,23 +28143,55 @@
       }
     ]
   },
-  "arydigital-rutba": {
+  "harpalgeo-mohabbat": {
     "episodes": [
       {
-        "id": "bSnRvki-644",
-        "title": "Rutba EP 16 | 30 Nov 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB |",
-        "episode": 16,
-        "date": "2026-11-30",
-        "published": "2026-11-30T16:05:37Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
+        "id": "-RQ50xZ5ozw",
+        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T22:30:19Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
         "sourceType": "youtube_api",
         "kind": "youtube",
         "embeddable": true,
         "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/bSnRvki-644/hqdefault.jpg",
-        "checkedAt": "2026-12-01T05:52:16.461322+00:00"
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/-RQ50xZ5ozw/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      },
+      {
+        "id": "rmJ76jHruEw",
+        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T21:30:24Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/rmJ76jHruEw/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      },
+      {
+        "id": "eg35SkhV8WY",
+        "title": "Mohabbat Episode 19 [Eng Sub] Feroze Khan - Nawal Saeed | 1st December 2026 - HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T16:00:28Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/eg35SkhV8WY/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
       }
     ]
   }

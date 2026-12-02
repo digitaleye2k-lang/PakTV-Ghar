@@ -1,6 +1,6 @@
 {
-  "quotaDay": "2026-11-30",
-  "dailySearches": 16,
+  "quotaDay": "2026-12-01",
+  "dailySearches": 8,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -49,7 +49,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0Yif1LS-bT4/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
       },
       {
         "id": "OgVDeLaWZwU",
@@ -65,7 +65,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OgVDeLaWZwU/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
       },
       {
         "id": "sMUAfO57eEA",
@@ -19950,38 +19950,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "zeF0OhQQri8",
-        "title": "Diyar e Dil Episode 21 HUM TV Drama",
-        "episode": 21,
-        "date": "2020-08-20",
-        "published": "2020-08-20T11:00:16Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/zeF0OhQQri8/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
-        "id": "DjVx_HUmHEQ",
-        "title": "Diyar e Dil Episode 20 HUM TV Drama",
-        "episode": 20,
-        "date": "2020-08-20",
-        "published": "2020-08-20T10:30:05Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/DjVx_HUmHEQ/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "Vo7WysNYY1o",
         "title": "Diyar e Dil Episode 19 HUM TV Drama",
         "episode": 19,
@@ -20044,22 +20012,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wK-s_4sk9w8/hqdefault.jpg",
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
-      },
-      {
-        "id": "l7DmHGrJBto",
-        "title": "Diyar e Dil Episode 14 HUM TV Drama",
-        "episode": 14,
-        "date": "2020-08-20",
-        "published": "2020-08-20T07:30:01Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/l7DmHGrJBto/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "dY9-YvC2Fxc",
@@ -20464,22 +20416,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "XYmtOcS4s7Y",
-        "title": "Ehd e Wafa Episode 12 | English Sub | Digitally Presented by Master Paints HUM TV Drama 8 Dec 2019",
-        "episode": 12,
-        "date": "2019-12-08",
-        "published": "2019-12-08T16:03:43Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/XYmtOcS4s7Y/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "6UMoyDT9hkc",
         "title": "Ehd e Wafa Episode 11 | Long Version",
         "episode": 11,
@@ -20818,22 +20754,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "SZo_yOTLeI0",
-        "title": "Fairy Tale EP 23 - 14th Apr 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
-        "episode": 23,
-        "date": "2023-04-14",
-        "published": "2023-04-14T15:00:19Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/SZo_yOTLeI0/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "iKpVms8zrMM",
         "title": "Fairy Tale EP 22 - 13th Apr 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
         "episode": 22,
@@ -20880,22 +20800,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Srq5lNIpGvo/hqdefault.jpg",
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
-      },
-      {
-        "id": "Wgeh29GU-YQ",
-        "title": "Fairy Tale EP 19 - 10th Apr 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
-        "episode": 19,
-        "date": "2023-04-10",
-        "published": "2023-04-10T15:00:20Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Wgeh29GU-YQ/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "Xz7tnbbyOWI",
@@ -21010,38 +20914,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "wh0LC6g1zxQ",
-        "title": "Fairy Tale EP 08 - 30 Mar 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
-        "episode": 8,
-        "date": "2023-03-30",
-        "published": "2023-03-30T15:00:43Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/wh0LC6g1zxQ/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
-        "id": "S3nWJ0hGHUk",
-        "title": "Fairy Tale 2 EP 07 - PART 01 [CC] 23 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 7,
-        "date": "2023-09-23",
-        "published": "2023-09-23T16:00:19Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/S3nWJ0hGHUk/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "UYmc0lo8A6U",
         "title": "Fairy Tale EP 07 - 29 Mar 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
         "episode": 7,
@@ -21074,22 +20946,6 @@
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
       },
       {
-        "id": "9huWy0XMmqw",
-        "title": "Fairy Tale 2 EP 05 - PART 02 [CC] 9 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 5,
-        "date": "2023-09-09",
-        "published": "2023-09-09T17:00:04Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/9huWy0XMmqw/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "5xJ0-Yn3ONE",
         "title": "Fairy Tale 2 EP 04 PART 02 [CC] - 26 Aug - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
         "episode": 4,
@@ -21120,38 +20976,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/33vDcNl0MYI/hqdefault.jpg",
         "checkedAt": "2026-11-28T17:37:54.832235+00:00"
-      },
-      {
-        "id": "66UCsI2Ggbo",
-        "title": "Fairy Tale 2 EP 03 - PART 01 [CC] 19 Aug - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 3,
-        "date": "2023-08-19",
-        "published": "2023-08-19T16:00:02Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/66UCsI2Ggbo/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
-        "id": "nzl1m5OJOnc",
-        "title": "Fairy Tale EP 03 - 25 Mar 23 - Presented By Sunsilk, Powered By Glow & Lovely, Associated By Walls",
-        "episode": 3,
-        "date": "2023-03-25",
-        "published": "2023-03-25T15:00:37Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/nzl1m5OJOnc/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "6F0wI7ybdKc",
@@ -21332,22 +21156,6 @@
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
       },
       {
-        "id": "NQ-raYU0LnY",
-        "title": "Fairy Tale 2 EP 12 - PART 02 [CC] 04 NOV - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 12,
-        "date": "2023-11-04",
-        "published": "2023-11-04T17:00:12Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/NQ-raYU0LnY/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "kDe5Ew458vw",
         "title": "Fairy Tale 2 EP 12 - PART 01 [CC] 04 NOV - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
         "episode": 12,
@@ -21460,22 +21268,6 @@
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
       },
       {
-        "id": "jcHRKwlWXT8",
-        "title": "Fairy Tale 2 EP 08 - PART 02 [CC] 30 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 8,
-        "date": "2023-09-30",
-        "published": "2023-09-30T17:00:24Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/jcHRKwlWXT8/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "OhGqaZXemok",
         "title": "Fairy Tale 2 EP 08 - PART 01 [CC] 30 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
         "episode": 8,
@@ -21490,22 +21282,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OhGqaZXemok/hqdefault.jpg",
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
-      },
-      {
-        "id": "DaugPHxWNCQ",
-        "title": "Fairy Tale 2 EP 07 - PART 02 [CC] 23 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 7,
-        "date": "2023-09-23",
-        "published": "2023-09-23T16:45:10Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/DaugPHxWNCQ/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "S3nWJ0hGHUk",
@@ -21556,22 +21332,6 @@
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
       },
       {
-        "id": "9huWy0XMmqw",
-        "title": "Fairy Tale 2 EP 05 - PART 02 [CC] 9 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 5,
-        "date": "2023-09-09",
-        "published": "2023-09-09T17:00:04Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/9huWy0XMmqw/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
-      },
-      {
         "id": "4fCqqoQAtdY",
         "title": "Fairy Tale 2 EP 05 - PART 01 [CC] 9 Sep - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
         "episode": 5,
@@ -21586,22 +21346,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/4fCqqoQAtdY/hqdefault.jpg",
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
-      },
-      {
-        "id": "5xJ0-Yn3ONE",
-        "title": "Fairy Tale 2 EP 04 PART 02 [CC] - 26 Aug - Presented By BrookeBond Supreme, Glow & Lovely, & Sunsilk",
-        "episode": 4,
-        "date": "2023-08-26",
-        "published": "2023-08-26T17:00:02Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/5xJ0-Yn3ONE/hqdefault.jpg",
-        "checkedAt": "2026-11-17T16:11:32.460647+00:00"
       },
       {
         "id": "wkYFVainKWg",
@@ -22858,22 +22602,6 @@
         "checkedAt": "2026-11-28T23:44:31.109336+00:00"
       },
       {
-        "id": "oEfCgvEXWwg",
-        "title": "Ishq Murshid - Episode 12 [𝐂𝐂] - 24 Dec 23 - Sponsored By Khurshid Fans, Master Paints & Mothercare",
-        "episode": 12,
-        "date": "2023-12-24",
-        "published": "2023-12-24T16:00:27Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/oEfCgvEXWwg/hqdefault.jpg",
-        "checkedAt": "2026-11-18T01:00:13.353030+00:00"
-      },
-      {
         "id": "9WY-hj4Cayc",
         "title": "Ishq Murshid - Episode 11 [𝐂𝐂] - 17 Dec 23 - Sponsored By Khurshid Fans, Master Paints & Mothercare",
         "episode": 11,
@@ -23324,22 +23052,6 @@
         "checkedAt": "2026-11-29T07:39:09.933056+00:00"
       },
       {
-        "id": "7GV5pvXMklA",
-        "title": "Jafaa - Ep 13 - [CC] 16th Aug 2024 - Sponsored By Salai, Masterpaints & Ujooba Beauty Cream - HUM TV",
-        "episode": 13,
-        "date": "2024-08-16",
-        "published": "2024-08-16T16:00:06Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/7GV5pvXMklA/hqdefault.jpg",
-        "checkedAt": "2026-11-18T01:00:13.353030+00:00"
-      },
-      {
         "id": "P5N0sakh3ik",
         "title": "Jafaa - Ep 12 - [CC] 9th Aug 2024 - Sponsored By Salai, Masterpaints & Ujooba Beauty Cream - HUM TV",
         "episode": 12,
@@ -23402,22 +23114,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/bbO_HqMHFfQ/hqdefault.jpg",
         "checkedAt": "2026-11-29T07:39:09.933056+00:00"
-      },
-      {
-        "id": "4Z-oau7hSp0",
-        "title": "Jafaa - Ep 08 - [CC] 12th July 2024 - Sponsored By Salai, Masterpaints & Ujooba Beauty Cream, HUM TV",
-        "episode": 8,
-        "date": "2024-07-12",
-        "published": "2024-07-12T16:00:03Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/4Z-oau7hSp0/hqdefault.jpg",
-        "checkedAt": "2026-11-18T01:00:13.353030+00:00"
       },
       {
         "id": "Ag-Zh2cXqYM",
@@ -27218,6 +26914,22 @@
     ],
     "harpalgeo-bano": [
       {
+        "id": "R4K2pA021o0",
+        "title": "Bano Episode 48 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 1st Dec 2026 | HAR PAL GEO",
+        "episode": 48,
+        "date": "2026-12-01",
+        "published": "2026-12-01T17:00:00Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/R4K2pA021o0/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      },
+      {
         "id": "t-1WAqaKETY",
         "title": "Bano Episode 36 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 19th Nov 2026 | HAR PAL GEO",
         "episode": 36,
@@ -28119,8 +27831,58 @@
         "thumbnail": "https://i.ytimg.com/vi/bSnRvki-644/hqdefault.jpg",
         "checkedAt": "2026-12-01T05:52:16.461322+00:00"
       }
+    ],
+    "harpalgeo-mohabbat": [
+      {
+        "id": "-RQ50xZ5ozw",
+        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T22:30:19Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/-RQ50xZ5ozw/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      },
+      {
+        "id": "rmJ76jHruEw",
+        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T21:30:24Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/rmJ76jHruEw/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      },
+      {
+        "id": "eg35SkhV8WY",
+        "title": "Mohabbat Episode 19 [Eng Sub] Feroze Khan - Nawal Saeed | 1st December 2026 - HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T16:00:28Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/eg35SkhV8WY/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      }
     ]
   },
-  "cursor": 5,
+  "cursor": 9,
   "apiValidated": true
 }
