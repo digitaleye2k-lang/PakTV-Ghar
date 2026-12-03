@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:56:12.174666+05:00",
+  "generatedAt": "2026-12-03T07:35:22.848362+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,6 +17,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 19,
+        "time": "01:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-03"
       }
     },
     "harpalgeo-nashtar": {
@@ -35,6 +42,13 @@
         "availableGB": false,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 38,
+        "time": "04:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-03"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -55,12 +69,12 @@
     "harpalgeo-uswa": {
       "lastAttempt": "2026-11-26T22:02:26.970689+05:00",
       "latestUpload": {
-        "number": 59,
-        "id": "cWfeJ0Jf-t0",
-        "title": "Uswah Episode 59 [Eng Sub] Omer Shahzad - Saniya Shamshad - Haroon Shahid | 21st November 2026",
-        "date": "2026-11-21",
+        "number": 61,
+        "id": "txp-YOoDTys",
+        "title": "Uswah Last Episode 61 [Eng Sub] Omer Shahzad - Saniya Shamshad - Haroon Shahid | 23rd November 2026",
+        "date": "2026-11-23",
         "source": "Official YouTube upload",
-        "availableGB": false,
+        "availableGB": true,
         "availablePK": true,
         "embeddable": true
       },
@@ -83,6 +97,13 @@
         "availableGB": false,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 35,
+        "time": "01:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-03"
       }
     },
     "hum-aangan": {
@@ -112,6 +133,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 49,
+        "time": "02:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-03"
       }
     },
     "hum-bombay-tailors": {
@@ -120,7 +148,7 @@
       "latestUpload": {
         "number": 35,
         "id": "6xPzMoQ32Ys",
-        "title": "Bombay Tailors - Last Episode 35 - 9th Nov 2026 [ Anika Zulfikar & Ali Ansari ] - HUM TV",
+        "title": "Bombay Tailors - Last Episode 35 - [ENG SUB] 9th Nov 2026 [ Anika Zulfikar & Ali Ansari ] - HUM TV",
         "date": "2026-11-09",
         "source": "Official YouTube upload",
         "availableGB": true,
