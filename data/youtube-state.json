@@ -1,5 +1,5 @@
 {
-  "quotaDay": "2026-12-02",
+  "quotaDay": "2026-12-03",
   "dailySearches": 8,
   "channels": {
     "hum": {
@@ -66,22 +66,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OgVDeLaWZwU/hqdefault.jpg",
         "checkedAt": "2026-12-02T02:55:43.334101+00:00"
-      },
-      {
-        "id": "sMUAfO57eEA",
-        "title": "Kaisa Yeh Ishq Episode 60 [Eng Sub] Zoha Tauqeer - Hashaam Khan | 10th October 2026 | HAR PAL GEO",
-        "episode": 60,
-        "date": "2026-10-10",
-        "published": "2026-10-10T17:16:39Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/sMUAfO57eEA/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
       }
     ],
     "harpalgeo-uswa": [
@@ -151,6 +135,70 @@
       }
     ],
     "hum-khushi": [
+      {
+        "id": "OccvLiJMTOI",
+        "title": "Khushi - Episode 82 - [ENG SUB] 03 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 82,
+        "date": "2026-12-03",
+        "published": "2026-12-03T15:00:00Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/OccvLiJMTOI/hqdefault.jpg",
+        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
+      },
+      {
+        "id": "VhUkzxIUkoc",
+        "title": "Khushi - Episode 81 - [ENG SUB] 02 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 81,
+        "date": "2026-12-02",
+        "published": "2026-12-02T15:00:21Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/VhUkzxIUkoc/hqdefault.jpg",
+        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
+      },
+      {
+        "id": "ScM-CA1u988",
+        "title": "Khushi - Episode 80 - [ENG SUB] 01 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 80,
+        "date": "2026-12-01",
+        "published": "2026-12-01T15:00:04Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/ScM-CA1u988/hqdefault.jpg",
+        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
+      },
+      {
+        "id": "-bzjc7fIJUQ",
+        "title": "Khushi - Episode 79 - [ENG SUB] 30th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 79,
+        "date": "2026-11-30",
+        "published": "2026-11-30T15:00:12Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/-bzjc7fIJUQ/hqdefault.jpg",
+        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
+      },
       {
         "id": "lyPplOgbgKs",
         "title": "Khushi - Episode 69 - 20th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
@@ -24984,22 +25032,6 @@
     ],
     "hum-sang-e-mah": [
       {
-        "id": "Wn4mya9fU0U",
-        "title": "Sang-e-Mah Last Episode 26 - 26 Jan 2026 [ Hania Amir, Atif Aslam & And Kubra Khan ] HUM TV",
-        "episode": 26,
-        "date": "2026-01-26",
-        "published": "2026-01-26T14:00:49Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Wn4mya9fU0U/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
-      },
-      {
         "id": "uAVW_qeRVS4",
         "title": "Sang-e-Mah Last EP 26 [𝐂𝐂] 3rd July 22 - Presented by Dawlance, Itel Mobile, Master Paints",
         "episode": 26,
@@ -25240,22 +25272,6 @@
         "checkedAt": "2026-11-30T00:25:38.081713+00:00"
       },
       {
-        "id": "PHf9qVOXIag",
-        "title": "Sang-e-Mah Episode 10 - 19 Jan 2026 [ Hania Amir, Atif Aslam & And Kubra Khan ] HUM TV #haniaamir",
-        "episode": 10,
-        "date": "2026-01-19",
-        "published": "2026-01-19T12:01:00Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/PHf9qVOXIag/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
-      },
-      {
         "id": "ENJzbNBUnwY",
         "title": "Sang-e-Mah EP 10 [Eng Sub] 13 Mar 22 - Presented by Dawlance & Itel Mobile, Powered By Master Paints",
         "episode": 10,
@@ -25450,22 +25466,6 @@
     ],
     "hum-suno-chanda": [
       {
-        "id": "lh8kLyeL3n0",
-        "title": "Suno Chanda Season 2 - Episode 27 - Iqra Aziz - Farhan Saeed - Mashal Khan- HUM TV",
-        "episode": 27,
-        "date": "2022-04-29",
-        "published": "2022-04-29T13:00:23Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/lh8kLyeL3n0/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
-      },
-      {
         "id": "xAAS4npEtQc",
         "title": "Suno Chanda Episode #26  HUM TV Drama 11 June 2018",
         "episode": 26,
@@ -25514,22 +25514,6 @@
         "checkedAt": "2026-11-30T00:25:38.081713+00:00"
       },
       {
-        "id": "fzZXU59cmfs",
-        "title": "Suno Chanda Episode #22 HUM TV Drama 7 June 2018",
-        "episode": 22,
-        "date": "2018-06-07",
-        "published": "2018-06-07T18:14:33Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/fzZXU59cmfs/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
-      },
-      {
         "id": "b3E2RTuA2Bg",
         "title": "Suno Chanda Episode #20 HUM TV Drama 5 June 2018",
         "episode": 20,
@@ -25544,22 +25528,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/b3E2RTuA2Bg/hqdefault.jpg",
         "checkedAt": "2026-11-30T00:25:38.081713+00:00"
-      },
-      {
-        "id": "2ZtyMBLF8rM",
-        "title": "Suno Chanda Episode #18 HUM TV Drama 3 June 2018",
-        "episode": 18,
-        "date": "2018-06-03",
-        "published": "2018-06-03T17:20:54Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/2ZtyMBLF8rM/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
       },
       {
         "id": "ixnz-lcSB7A",
@@ -25672,38 +25640,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/bZA08F87Oxc/hqdefault.jpg",
         "checkedAt": "2026-11-30T00:25:38.081713+00:00"
-      },
-      {
-        "id": "wgCTA204v5E",
-        "title": "Suno Chanda Episode #11 HUM TV Drama 27 May 2018",
-        "episode": 11,
-        "date": "2018-05-27",
-        "published": "2018-05-27T17:19:16Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/wgCTA204v5E/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
-      },
-      {
-        "id": "0E0E1gJeIFg",
-        "title": "Suno Chanda Episode #10 HUM TV Drama 26 May 2018",
-        "episode": 10,
-        "date": "2018-05-26",
-        "published": "2018-05-26T17:18:49Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/0E0E1gJeIFg/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
       },
       {
         "id": "COFNJPd1x1M",
@@ -25884,38 +25820,6 @@
         "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       },
       {
-        "id": "lTzGx60dqqE",
-        "title": "Udaari - Last Episode 25 (Part 02) - ( Ahsan Khan - Urwa Hocane - Farhan Saeed ) - HUM TV",
-        "episode": 25,
-        "date": "2022-09-10",
-        "published": "2022-09-10T12:30:13Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/lTzGx60dqqE/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
-      },
-      {
-        "id": "xQXFcxPu7Cg",
-        "title": "Udaari - Last Episode 25 (Part 01) - ( Ahsan Khan - Urwa Hocane - Farhan Saeed ) - HUM TV",
-        "episode": 25,
-        "date": "2022-09-10",
-        "published": "2022-09-10T12:00:39Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/xQXFcxPu7Cg/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
-      },
-      {
         "id": "YkQE0JUNdOw",
         "title": "Udaari Episode 24 - [Enhanced Version] - Urwa Hocane, Farhan Saeed, Ahsan Khan - HUM TV",
         "episode": 24,
@@ -25930,22 +25834,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/YkQE0JUNdOw/hqdefault.jpg",
         "checkedAt": "2026-11-30T13:56:01.284624+00:00"
-      },
-      {
-        "id": "Fv_Lh4WSmig",
-        "title": "Udaari - 2nd Last Episode 24 - [ HD ] - ( Ahsan Khan - Urwa Hocane - Farhan Saeed ) - HUM TV Drama",
-        "episode": 24,
-        "date": "2022-09-09",
-        "published": "2022-09-09T12:00:15Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Fv_Lh4WSmig/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
       },
       {
         "id": "ydgrm_GkcV0",
@@ -26010,38 +25898,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/9GFogAX41Es/hqdefault.jpg",
         "checkedAt": "2026-11-30T13:56:01.284624+00:00"
-      },
-      {
-        "id": "cUcAc7BJ8kk",
-        "title": "Udaari Episode 21 - [Enhanced Version] - Urwa Hocane, Farhan Saeed, Ahsan Khan - HUM TV",
-        "episode": 21,
-        "date": "2026-10-13",
-        "published": "2026-10-13T14:00:24Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/cUcAc7BJ8kk/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
-      },
-      {
-        "id": "z7hej3KRf64",
-        "title": "Udaari - Episode 20 - [ HD ] - ( Ahsan Khan - Urwa Hocane - Farhan Saeed ) - HUM TV Drama",
-        "episode": 20,
-        "date": "2022-09-05",
-        "published": "2022-09-05T12:00:40Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/z7hej3KRf64/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
       },
       {
         "id": "eqFq9kr1Pj0",
@@ -26266,22 +26122,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/NFeipypofWA/hqdefault.jpg",
         "checkedAt": "2026-11-30T13:56:01.284624+00:00"
-      },
-      {
-        "id": "--vwqnxA6s4",
-        "title": "Udaari Episode 10 HUM TV Drama",
-        "episode": 10,
-        "date": "2019-10-07",
-        "published": "2019-10-07T18:37:23Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/--vwqnxA6s4/hqdefault.jpg",
-        "checkedAt": "2026-11-19T02:38:24.866692+00:00"
       },
       {
         "id": "2ZJKWgeYCQc",
@@ -26862,24 +26702,6 @@
         "checkedAt": "2026-11-30T13:56:01.284624+00:00"
       }
     ],
-    "arydigital-izzat": [
-      {
-        "id": "qCnMYXhclVA",
-        "title": "Ab Main Aapki Dost Nahi Ban Sakti | Izzat Episode 57 | ARY Digital",
-        "episode": 57,
-        "date": "2026-11-19",
-        "published": "2026-11-19T06:57:43Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/qCnMYXhclVA/hqdefault.jpg",
-        "checkedAt": "2026-11-19T20:45:27.642739+00:00"
-      }
-    ],
     "harpalgeo-bano": [
       {
         "id": "R4K2pA021o0",
@@ -26896,38 +26718,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/R4K2pA021o0/hqdefault.jpg",
         "checkedAt": "2026-12-02T02:55:43.334101+00:00"
-      },
-      {
-        "id": "t-1WAqaKETY",
-        "title": "Bano Episode 36 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 19th Nov 2026 | HAR PAL GEO",
-        "episode": 36,
-        "date": "2026-11-19",
-        "published": "2026-11-19T17:00:30Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": false,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/t-1WAqaKETY/hqdefault.jpg",
-        "checkedAt": "2026-11-19T20:45:27.642739+00:00"
-      },
-      {
-        "id": "6yDMqBUJwfw",
-        "title": "Bano Episode 35 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 18th Nov 2026 | HAR PAL GEO",
-        "episode": 35,
-        "date": "2026-11-18",
-        "published": "2026-11-18T17:00:20Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/6yDMqBUJwfw/hqdefault.jpg",
-        "checkedAt": "2026-11-19T20:45:27.642739+00:00"
       }
     ],
     "hum-tark-e-tamanna": [
@@ -27114,58 +26904,6 @@
         "checkedAt": "2026-11-21T02:25:55.336770+00:00"
       }
     ],
-    "arydigital-hey-fam": [
-      {
-        "id": "7IDWrzmUy_s",
-        "title": "Hey Fam | EP 19 | 18 Nov 2026 | Zaviyar Ejaz | Duaa Zahra | Zarrar Khan | ENG SUB | ARY Digital",
-        "episode": 19,
-        "date": "2026-11-18",
-        "published": "2026-11-18T16:00:12Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/7IDWrzmUy_s/hqdefault.jpg",
-        "checkedAt": "2026-11-19T11:50:57.636269+00:00"
-      }
-    ],
-    "harpalgeo-khafa": [
-      {
-        "id": "TpmW4qQgwh8",
-        "title": "Khafa Episode 32 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
-        "episode": 32,
-        "date": "2026-11-19",
-        "published": "2026-11-19T22:30:19Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/TpmW4qQgwh8/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
-      },
-      {
-        "id": "SzSTgiG2Rew",
-        "title": "Khafa Episode 32 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 19th Nov 2026 | HAR PAL GEO",
-        "episode": 32,
-        "date": "2026-11-19",
-        "published": "2026-11-19T16:00:16Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/SzSTgiG2Rew/hqdefault.jpg",
-        "checkedAt": "2026-11-20T02:23:17.518531+00:00"
-      }
-    ],
     "hum-gulbahar": [
       {
         "id": "dGo9gTg1Lpc",
@@ -27321,8 +27059,26 @@
         "thumbnail": "https://i.ytimg.com/vi/6xPzMoQ32Ys/hqdefault.jpg",
         "checkedAt": "2026-12-03T02:34:53.695521+00:00"
       }
+    ],
+    "hum-mohabbat-mukhtasir": [
+      {
+        "id": "N7fdPP5XqUk",
+        "title": "Mohabbat Mukhtasir - Episode 10 - [Eng Sub] 29th Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
+        "episode": 10,
+        "date": "2026-11-29",
+        "published": "2026-11-29T16:00:38Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/N7fdPP5XqUk/hqdefault.jpg",
+        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
+      }
     ]
   },
-  "cursor": 13,
+  "cursor": 17,
   "apiValidated": true
 }
