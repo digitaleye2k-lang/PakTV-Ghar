@@ -66,14 +66,6 @@
         "checkedAt": "2026-12-04T04:30:02.223669+00:00"
       },
       {
-        "title": "Khushi - Episode 78 Highlights - Nov 2026 [ Mariam Ejaz, Summiya Bukhsh & Ahin Babar] - HUM TV",
-        "episode": 78,
-        "id": "ilnvqmPpm6E",
-        "source": "HUM TV",
-        "kind": "youtube",
-        "date": "2026-11-30"
-      },
-      {
         "id": "lyPplOgbgKs",
         "title": "Khushi - Episode 69 - 20th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
         "episode": 69,
@@ -116,54 +108,6 @@
         "source": "HUM TV",
         "kind": "youtube",
         "date": "2026-11-30"
-      },
-      {
-        "title": "Hurmat - Episode 16 - Flashback | ft. Dananeer Mobeen & Shahveer Jafry - HUM TV",
-        "episode": 16,
-        "id": "zg6MpK32dvE",
-        "source": "HUM TV",
-        "kind": "youtube",
-        "date": "2026-11-30"
-      }
-    ]
-  },
-  "hum-mohabbat-mukhtasir": {
-    "episodes": [
-      {
-        "title": "Mohabbat Mukhtasir - Highlights Episode 10 - Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
-        "episode": 10,
-        "id": "s0D8l-eNS30",
-        "source": "HUM TV",
-        "kind": "youtube",
-        "date": "2026-11-30"
-      },
-      {
-        "id": "N7fdPP5XqUk",
-        "title": "Mohabbat Mukhtasir - Episode 10 - [Eng Sub] 29th Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
-        "episode": 10,
-        "date": "2026-11-29",
-        "published": "2026-11-29T16:00:38Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/N7fdPP5XqUk/hqdefault.jpg",
-        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
-      }
-    ]
-  },
-  "hum-zehar-e-mohabbat": {
-    "episodes": [
-      {
-        "title": "Zehar-e-Mohabbat - Episode 30 Highlights - Nov 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
-        "episode": 30,
-        "id": "-a3WDP7NDCY",
-        "source": "HUM TV",
-        "kind": "youtube",
-        "date": "2026-11-30"
       }
     ]
   },
@@ -192,19 +136,59 @@
         "source": "ARY Digital",
         "kind": "youtube",
         "date": "2026-11-30"
-      },
-      {
-        "title": "Rutba Episode 13 Best Scene | Talha Chahour | ARY Digital Drama",
-        "episode": 13,
-        "id": "JHu6f4gOC70",
-        "source": "ARY Digital",
-        "kind": "youtube",
-        "date": "2026-11-30"
       }
     ]
   },
   "arydigital-lagan-lagi": {
     "episodes": [
+      {
+        "id": "_itpstucQbs",
+        "title": "Lagan Lagi Ep 31 | 3 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 31,
+        "date": "2026-12-03",
+        "published": "2026-12-03T17:00:34Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/_itpstucQbs/hqdefault.jpg",
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
+      },
+      {
+        "id": "6VItKNRubs0",
+        "title": "Lagan Lagi Ep 30 | 2 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 30,
+        "date": "2026-12-02",
+        "published": "2026-12-02T17:00:30Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/6VItKNRubs0/hqdefault.jpg",
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
+      },
+      {
+        "id": "3QUsgxWL2C4",
+        "title": "Lagan Lagi Ep 29 | 1 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB | ARY Digital",
+        "episode": 29,
+        "date": "2026-12-01",
+        "published": "2026-12-01T17:00:12Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/3QUsgxWL2C4/hqdefault.jpg",
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
+      },
       {
         "title": "Lagan Lagi Ep 28 | 30 November 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
         "episode": 28,
@@ -214,12 +198,20 @@
         "date": "2026-11-30"
       },
       {
-        "title": "Lagan Lagi Ep 28 | 30 November 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 28,
         "id": "subc55Cs1hY",
+        "title": "Lagan Lagi Ep 28 | 30 November 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB |",
+        "episode": 28,
+        "date": "2026-11-30",
+        "published": "2026-11-30T17:00:00Z",
         "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
         "kind": "youtube",
-        "date": "2026-11-30"
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/subc55Cs1hY/hqdefault.jpg",
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       },
       {
         "title": "Lagan Lagi Episode 27 - Best Scene!😍 | Hina Chaudhary | ARY Digital Drama",
@@ -231,7 +223,7 @@
       },
       {
         "id": "whHUjgEd4xg",
-        "title": "Lagan Lagi Episode 22 | 20 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "title": "Lagan Lagi Episode 22 | 20 Nov 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB |",
         "episode": 22,
         "date": "2026-11-20",
         "published": "2026-11-20T17:00:07Z",
@@ -243,7 +235,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/whHUjgEd4xg/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       },
       {
         "id": "N_8zpc3VNC4",
@@ -326,6 +318,22 @@
         "checkedAt": "2026-11-21T02:25:55.336770+00:00"
       },
       {
+        "id": "CT4JkKXAaaE",
+        "title": "Lagan Lagi Episode 6 | 29 Oct 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 6,
+        "date": "2026-10-29",
+        "published": "2026-10-29T17:00:13Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/CT4JkKXAaaE/hqdefault.jpg",
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
+      },
+      {
         "id": "zptfzGBbndw",
         "title": "Lagan Lagi Ep 1 | 22 Oct 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB | ARY Digital",
         "episode": 1,
@@ -339,7 +347,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zptfzGBbndw/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       }
     ]
   },
@@ -640,54 +648,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/txp-YOoDTys/hqdefault.jpg",
         "checkedAt": "2026-12-03T02:34:53.695521+00:00"
-      },
-      {
-        "id": "k2h_OrMiNIs",
-        "title": "Uswah Episode 57 [Eng Sub] Omer Shahzad - Saniya Shamshad - Haroon Shahid | 19th November 2026",
-        "episode": 57,
-        "date": "2026-11-19",
-        "published": "2026-11-19T15:00:01Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/k2h_OrMiNIs/hqdefault.jpg",
-        "checkedAt": "2026-11-20T11:51:42.617028+00:00"
-      },
-      {
-        "id": "ZMsOyXB0mzM",
-        "title": "Uswah Episode 56 [Eng Sub] Omer Shahzad - Saniya Shamshad - Haroon Shahid | 18th November 2026",
-        "episode": 56,
-        "date": "2026-11-18",
-        "published": "2026-11-18T15:00:04Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/ZMsOyXB0mzM/hqdefault.jpg",
-        "checkedAt": "2026-11-20T11:51:42.617028+00:00"
-      },
-      {
-        "id": "sfNhOhI3GpY",
-        "title": "Uswah Episode 55 [Eng Sub] Omer Shahzad - Saniya Shamshad - Haroon Shahid | 17th November 2026",
-        "episode": 55,
-        "date": "2026-11-17",
-        "published": "2026-11-17T15:00:06Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/sfNhOhI3GpY/hqdefault.jpg",
-        "checkedAt": "2026-11-20T11:51:42.617028+00:00"
       }
     ]
   },
@@ -707,7 +667,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xExSgmC8ia4/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       },
       {
         "id": "Mg5t1PzPYFs",
@@ -723,7 +683,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/Mg5t1PzPYFs/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       },
       {
         "id": "GscKavABvSU",
@@ -739,7 +699,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GscKavABvSU/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       },
       {
         "id": "8P_NmUEWha4",
@@ -755,7 +715,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8P_NmUEWha4/hqdefault.jpg",
-        "checkedAt": "2026-11-21T02:25:55.336770+00:00"
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
+      },
+      {
+        "id": "Ws0MXldTDsY",
+        "title": "Sach Batao Warna Acha nahi Hoga | Bas Tera Saath Ho Episode 43 | ARY Digital",
+        "episode": 43,
+        "date": "2026-10-05",
+        "published": "2026-10-05T10:30:01Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Ws0MXldTDsY/hqdefault.jpg",
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       }
     ]
   },
@@ -27315,7 +27291,7 @@
     "episodes": [
       {
         "id": "ohj-GMdpmZI",
-        "title": "Tark-e-Tamanna - Last Episode 29 [Eng Sub] - 19th Nov 2026 | ft. Mirza Zain Baig & Janice Tessa |",
+        "title": "Tark-e-Tamanna - Last Episode 29 [Eng Sub] - 20th Nov 2026 | ft. Mirza Zain Baig & Janice Tessa |",
         "episode": 29,
         "date": "2026-11-20",
         "published": "2026-11-20T17:00:26Z",
@@ -27324,10 +27300,10 @@
         "sourceType": "youtube_api",
         "kind": "youtube",
         "embeddable": true,
-        "availableGB": false,
+        "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ohj-GMdpmZI/hqdefault.jpg",
-        "checkedAt": "2026-11-20T20:29:19.616697+00:00"
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       }
     ]
   },
@@ -27384,26 +27360,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7MI7S4KsaXE/hqdefault.jpg",
         "checkedAt": "2026-11-21T19:25:01.518761+00:00"
-      }
-    ]
-  },
-  "hum-gulbahar": {
-    "episodes": [
-      {
-        "id": "dGo9gTg1Lpc",
-        "title": "Gulbahar - Episode 20 - [ENG SUB] 19 Nov 2026 [ Sanam Saeed, Emmad Irfani & Komal Meer ] - HUM TV",
-        "episode": 20,
-        "date": "2026-11-19",
-        "published": "2026-11-19T16:00:15Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/dGo9gTg1Lpc/hqdefault.jpg",
-        "checkedAt": "2026-11-20T11:51:42.617028+00:00"
       }
     ]
   },
@@ -27480,6 +27436,46 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6xPzMoQ32Ys/hqdefault.jpg",
         "checkedAt": "2026-12-03T02:34:53.695521+00:00"
+      }
+    ]
+  },
+  "hum-mohabbat-mukhtasir": {
+    "episodes": [
+      {
+        "id": "N7fdPP5XqUk",
+        "title": "Mohabbat Mukhtasir - Episode 10 - [Eng Sub] 29th Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
+        "episode": 10,
+        "date": "2026-11-29",
+        "published": "2026-11-29T16:00:38Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/N7fdPP5XqUk/hqdefault.jpg",
+        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
+      }
+    ]
+  },
+  "hum-zehar-e-mohabbat": {
+    "episodes": [
+      {
+        "id": "oivOvzzSLkM",
+        "title": "Zehar-e-Mohabbat - Episode 30 - 29th Nov 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
+        "episode": 30,
+        "date": "2026-11-29",
+        "published": "2026-11-29T17:00:36Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/oivOvzzSLkM/hqdefault.jpg",
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       }
     ]
   }
