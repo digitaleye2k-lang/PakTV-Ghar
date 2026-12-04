@@ -64,78 +64,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-bzjc7fIJUQ/hqdefault.jpg",
         "checkedAt": "2026-12-04T04:30:02.223669+00:00"
-      },
-      {
-        "id": "lyPplOgbgKs",
-        "title": "Khushi - Episode 69 - 20th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
-        "episode": 69,
-        "date": "2026-11-20",
-        "published": "2026-11-20T15:00:04Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": false,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/lyPplOgbgKs/hqdefault.jpg",
-        "checkedAt": "2026-11-20T20:29:19.616697+00:00"
-      },
-      {
-        "id": "d7Rl4D26jJ4",
-        "title": "Khushi - Episode 67 - [Eng Sub] 18th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
-        "episode": 67,
-        "date": "2026-11-18",
-        "published": "2026-11-18T15:00:06Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/d7Rl4D26jJ4/hqdefault.jpg",
-        "checkedAt": "2026-11-20T20:29:19.616697+00:00"
-      }
-    ]
-  },
-  "hum-hurmat": {
-    "episodes": [
-      {
-        "title": "Hurmat - Episode 17 - [ENG SUB] 30th Nov 2026 - [ Dananeer Mobeen & Shahveer Jafry ] - HUM TV",
-        "episode": 17,
-        "id": "-m0YNrXFkxY",
-        "source": "HUM TV",
-        "kind": "youtube",
-        "date": "2026-11-30"
-      }
-    ]
-  },
-  "arydigital-rutba": {
-    "episodes": [
-      {
-        "id": "bSnRvki-644",
-        "title": "Rutba EP 16 | 30 Nov 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB |",
-        "episode": 16,
-        "date": "2026-11-30",
-        "published": "2026-11-30T16:05:37Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/bSnRvki-644/hqdefault.jpg",
-        "checkedAt": "2026-12-01T05:52:16.461322+00:00"
-      },
-      {
-        "title": "Rutba EP 16 | 30 Nov 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ARY Digital",
-        "episode": 16,
-        "id": "WlZ-U1fD3y4",
-        "source": "ARY Digital",
-        "kind": "youtube",
-        "date": "2026-11-30"
       }
     ]
   },
@@ -212,14 +140,6 @@
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/subc55Cs1hY/hqdefault.jpg",
         "checkedAt": "2026-12-04T14:59:33.314138+00:00"
-      },
-      {
-        "title": "Lagan Lagi Episode 27 - Best Scene!😍 | Hina Chaudhary | ARY Digital Drama",
-        "episode": 27,
-        "id": "3yK2YyHDDQc",
-        "source": "ARY Digital",
-        "kind": "youtube",
-        "date": "2026-11-30"
       },
       {
         "id": "whHUjgEd4xg",
@@ -751,7 +671,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/iSsowAULHBM/hqdefault.jpg",
-        "checkedAt": "2026-11-21T11:19:42.461355+00:00"
+        "checkedAt": "2026-12-04T22:34:16.388688+00:00"
+      },
+      {
+        "id": "frN7IdIbEsI",
+        "title": "Kafeel 2nd Last Episode 33 | 27 April 2026 | Emmad Irfani | Sanam Saeed [ENG SUB] ARY Digital Drama",
+        "episode": 33,
+        "date": "2026-04-27",
+        "published": "2026-04-27T16:00:17Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/frN7IdIbEsI/hqdefault.jpg",
+        "checkedAt": "2026-12-04T22:34:16.388688+00:00"
       }
     ]
   },
@@ -771,7 +707,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/JVflRbjyA3U/hqdefault.jpg",
-        "checkedAt": "2026-11-21T11:19:42.461355+00:00"
+        "checkedAt": "2026-12-04T22:34:16.388688+00:00"
       }
     ]
   },
@@ -27416,6 +27352,26 @@
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/hmYBrZOHpKY/hqdefault.jpg",
         "checkedAt": "2026-11-30T13:56:01.284624+00:00"
+      }
+    ]
+  },
+  "arydigital-rutba": {
+    "episodes": [
+      {
+        "id": "bSnRvki-644",
+        "title": "Rutba EP 16 | 30 Nov 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB |",
+        "episode": 16,
+        "date": "2026-11-30",
+        "published": "2026-11-30T16:05:37Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/bSnRvki-644/hqdefault.jpg",
+        "checkedAt": "2026-12-01T05:52:16.461322+00:00"
       }
     ]
   },
