@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "id": "QRsJ7opBm84",
+      "title": "LIVE: Khulay Aankh Sallay Ala Kehte Kehte Episode 2775 | Morning With Madani Channel",
+      "channel": "Kids Madani Channel",
+      "channelId": "kidsmadani",
+      "youtubeChannelId": "UCfSmrkM_OGTFMR4kkFxrNDQ",
+      "category": "kids",
+      "date": "2026-12-05",
+      "published": "2026-12-05T05:01:19+00:00",
+      "description": "Official upload from Kids Madani Channel"
+    },
+    {
       "id": "jWbEpJgolk4",
       "title": "Dawat-e-Islami’s Grand Ijtima | Dastar-e-Fazilat 2026 | Madani Channel Special Transmission",
       "channel": "Kids Madani Channel",
@@ -12144,24 +12155,6 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/7Sr6-d6-tCI/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "0-HPezRBQA8",
-      "title": "Mansoor Ali Khan's advice for politicians - #mansooralikhan #hasnamanahai #shorts",
-      "channel": "Hasna Mana Hai",
-      "channelId": "geohasna",
-      "youtubeChannelId": "UC6HQ4d3xq9EgSeJgMhc-4AQ",
-      "category": "comedy",
-      "genre": "Comedy & satire",
-      "date": "2026-11-30",
-      "published": "2026-11-30T12:30:28Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 166,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/0-HPezRBQA8/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     }
   ],
