@@ -1,6 +1,6 @@
 {
   "quotaDay": "2026-12-05",
-  "dailySearches": 16,
+  "dailySearches": 24,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -388,38 +388,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/dIe4nDHGm-g/hqdefault.jpg",
         "checkedAt": "2026-12-05T18:07:48.698932+00:00"
-      },
-      {
-        "id": "TmWFxqx2aJo",
-        "title": "Shaidai Last Episode 30 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟏 | Feroze Khan - Sahar Hashmi | Har Pal Geo",
-        "episode": 30,
-        "date": "2026-07-30",
-        "published": "2026-07-30T19:30:25Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/TmWFxqx2aJo/hqdefault.jpg",
-        "checkedAt": "2026-11-22T01:24:27.223673+00:00"
-      },
-      {
-        "id": "wX1mLWoQOdA",
-        "title": "Shaidai Last Episode 30 [Eng Sub] Presented by Ujooba Beauty Cream, Happilac Paints & Fresh N Joy",
-        "episode": 30,
-        "date": "2026-07-30",
-        "published": "2026-07-30T16:04:51Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/wX1mLWoQOdA/hqdefault.jpg",
-        "checkedAt": "2026-11-22T01:24:27.223673+00:00"
       }
     ],
     "hum-aye-dil-aazma-nahi": [
@@ -454,22 +422,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Gud4kMK5WrM/hqdefault.jpg",
         "checkedAt": "2026-12-05T18:07:48.698932+00:00"
-      },
-      {
-        "id": "GLVCe0bFBXw",
-        "title": "Aye Dil Aazma Nahin - 2nd Last Episode 35 - Highlight - [ Mirza Zain Baig & Hina Tariq ] - HUM TV",
-        "episode": 35,
-        "date": "2026-07-26",
-        "published": "2026-07-26T14:00:37Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/GLVCe0bFBXw/hqdefault.jpg",
-        "checkedAt": "2026-11-22T01:24:27.223673+00:00"
       }
     ],
     "hum-deewar": [
@@ -589,7 +541,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wqiKk2kIMA0/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "nw17xXuRiKM",
@@ -605,7 +557,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/nw17xXuRiKM/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
+      },
+      {
+        "id": "mKVCCKqFKJA",
+        "title": "Musafat - 2nd Last Episode 53 [Eng Sub] 10th June 2026 [ Mohsin Abbas Haider, Alishba Khan ] HUM TV",
+        "episode": 53,
+        "date": "2026-06-10",
+        "published": "2026-06-10T17:00:03Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/mKVCCKqFKJA/hqdefault.jpg",
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       }
     ],
     "hum-sirf-shabana": [
@@ -623,7 +591,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/T-rg8ZWoMeI/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "mbujMW8PDK8",
@@ -639,7 +607,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/mbujMW8PDK8/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       }
     ],
     "arydigital-angna": [
@@ -673,7 +641,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/N-kTC38e7Lg/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
+      },
+      {
+        "id": "TVNHFf3ELBQ",
+        "title": "Angna Episode 63 - 3rd June 2022 (English Subtitles) - ARY Digital Drama",
+        "episode": 63,
+        "date": "2022-06-03",
+        "published": "2022-06-03T15:02:06Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/TVNHFf3ELBQ/hqdefault.jpg",
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "6H_fha8BlHM",
@@ -705,7 +689,7 @@
         "availableGB": false,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/MaZ63L1je4Y/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "3UMgzjID78Y",
@@ -769,7 +753,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/PMe7H0VyUy4/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
+      },
+      {
+        "id": "UVDNBvHmQaA",
+        "title": "Angna Episode 47 | 18th May 2022 (English Subtitles) | ARY Digital Drama",
+        "episode": 47,
+        "date": "2022-05-18",
+        "published": "2022-05-18T15:08:01Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/UVDNBvHmQaA/hqdefault.jpg",
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "ZeNXOc9YtNc",
@@ -785,7 +785,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ZeNXOc9YtNc/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "yhBhfHdG6mc",
@@ -801,7 +801,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/yhBhfHdG6mc/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "s2F6nErYkcM",
@@ -817,7 +817,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/s2F6nErYkcM/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "PHREzd42Mrg",
@@ -833,7 +833,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/PHREzd42Mrg/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "Kyfxz3Gml-U",
@@ -865,7 +865,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/nX2fSb6gZGQ/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "4GFjK0MXopw",
@@ -882,6 +882,22 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/4GFjK0MXopw/hqdefault.jpg",
         "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+      },
+      {
+        "id": "F2vhPo70__U",
+        "title": "Angna Episode 30 - 13th April 2022 (English Subtitles) ARY Digital Drama",
+        "episode": 30,
+        "date": "2022-04-13",
+        "published": "2022-04-13T17:59:31Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/F2vhPo70__U/hqdefault.jpg",
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "OFbUyzSYbd4",
@@ -913,7 +929,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Si-MtsC_ZSw/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "kBb6-kwZKVU",
@@ -929,7 +945,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kBb6-kwZKVU/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "7n7qVk1EeHA",
@@ -993,7 +1009,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/EszfVCSM9wQ/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "dAxNhYobr8c",
@@ -1010,6 +1026,22 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/dAxNhYobr8c/hqdefault.jpg",
         "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+      },
+      {
+        "id": "XGRfFLRbb3U",
+        "title": "Angna Episode 12 (English Subtitles) ARY Digital Drama",
+        "episode": 12,
+        "date": "2022-03-18",
+        "published": "2022-03-18T15:06:04Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/XGRfFLRbb3U/hqdefault.jpg",
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "gtJmxWGwxME",
@@ -1057,7 +1089,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8vhfULKPusc/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "V582zsl8DIg",
@@ -1073,7 +1105,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/V582zsl8DIg/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "oIckzZCKg_U",
@@ -1105,7 +1137,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/3u-oXR0UiiM/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "FCrNEEG3Y7Y",
@@ -1121,7 +1153,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/FCrNEEG3Y7Y/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "xQzYY2pX-t0",
@@ -1137,7 +1169,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xQzYY2pX-t0/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "rQ5_yc8p_hY",
@@ -1153,7 +1185,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/rQ5_yc8p_hY/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "ITXXidXckcc",
@@ -1169,7 +1201,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ITXXidXckcc/hqdefault.jpg",
-        "checkedAt": "2026-11-22T19:48:31.221775+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       }
     ],
     "arydigital-aulaad": [
@@ -26705,7 +26737,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GYARaiI6JCo/hqdefault.jpg",
-        "checkedAt": "2026-11-22T11:37:41.706784+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       },
       {
         "id": "f4p4uLc4u-k",
@@ -26721,7 +26753,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/f4p4uLc4u-k/hqdefault.jpg",
-        "checkedAt": "2026-11-22T11:37:41.706784+00:00"
+        "checkedAt": "2026-12-06T07:46:37.046449+00:00"
       }
     ],
     "harpalgeo-humrahi": [
@@ -27047,6 +27079,6 @@
       }
     ]
   },
-  "cursor": 37,
+  "cursor": 41,
   "apiValidated": true
 }
