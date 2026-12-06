@@ -1,6 +1,6 @@
 {
   "quotaDay": "2026-12-05",
-  "dailySearches": 8,
+  "dailySearches": 16,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -487,7 +487,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/nzE6TeRnstM/hqdefault.jpg",
-        "checkedAt": "2026-11-22T01:24:27.223673+00:00"
+        "checkedAt": "2026-12-06T00:12:36.771798+00:00"
       },
       {
         "id": "bCe2W5uakAY",
@@ -503,7 +503,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/bCe2W5uakAY/hqdefault.jpg",
-        "checkedAt": "2026-11-22T01:24:27.223673+00:00"
+        "checkedAt": "2026-12-06T00:12:36.771798+00:00"
       }
     ],
     "hum-ek-jhooti-kahani": [
@@ -521,7 +521,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/dhJj0oDY58w/hqdefault.jpg",
-        "checkedAt": "2026-11-22T11:37:41.706784+00:00"
+        "checkedAt": "2026-12-06T00:12:36.771798+00:00"
       }
     ],
     "hum-leader": [
@@ -539,7 +539,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/EQ-baUqmNaA/hqdefault.jpg",
-        "checkedAt": "2026-11-22T11:37:41.706784+00:00"
+        "checkedAt": "2026-12-06T00:12:36.771798+00:00"
       },
       {
         "id": "-FXbu933_Bg",
@@ -555,7 +555,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-FXbu933_Bg/hqdefault.jpg",
-        "checkedAt": "2026-11-22T11:37:41.706784+00:00"
+        "checkedAt": "2026-12-06T00:12:36.771798+00:00"
       },
       {
         "id": "zrbd1u81X2E",
@@ -26887,7 +26887,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kbJ0_aO-2w0/hqdefault.jpg",
-        "checkedAt": "2026-11-22T11:37:41.706784+00:00"
+        "checkedAt": "2026-12-06T00:12:36.771798+00:00"
       }
     ],
     "arydigital-dar-e-nijaat": [
@@ -27047,6 +27047,6 @@
       }
     ]
   },
-  "cursor": 33,
+  "cursor": 37,
   "apiValidated": true
 }
