@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "weekday": "Monday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-07T05:21:13.458985+05:00",
+  "generatedAt": "2026-12-07T18:45:26.644535+05:00",
   "items": [
     {
       "name": "Mohabbat",
@@ -231,8 +231,8 @@
       "time": "19:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://hum.tv/",
-      "sourceLabel": "Official broadcaster"
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-07",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
       "name": "Bayhiss",
@@ -245,8 +245,8 @@
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Jeeto Pakistan",
-      "showId": "arydigital-jeeto-pakistan",
+      "name": "RUTBA",
+      "showId": "arydigital-rutba",
       "channel": "ARY Digital",
       "time": "20:00",
       "episode": null,
@@ -261,8 +261,8 @@
       "time": "20:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://hum.tv/",
-      "sourceLabel": "Official broadcaster"
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-07",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
       "name": "Mohabbat",
@@ -275,6 +275,26 @@
       "sourceLabel": "Official broadcaster"
     },
     {
+      "name": "Lagan Lagi",
+      "showId": "arydigital-lagan-lagi",
+      "channel": "ARY Digital",
+      "time": "21:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-07",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+    },
+    {
+      "name": "Tere Mere Darmiyan",
+      "showId": null,
+      "channel": "HUM TV",
+      "time": "21:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-07",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+    },
+    {
       "name": "Bano",
       "showId": "harpalgeo-bano",
       "channel": "Har Pal Geo",
@@ -283,6 +303,26 @@
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Tamasha season 5",
+      "showId": "arydigital-tamasha-season-5",
+      "channel": "ARY Digital",
+      "time": "22:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-07",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+    },
+    {
+      "name": "Khushi",
+      "showId": "hum-khushi",
+      "channel": "HUM TV",
+      "time": "22:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-07",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
       "name": "Hasna Mana Hai",
@@ -306,11 +346,12 @@
     }
   ],
   "sources": {
-    "hum": "official",
+    "hum": "independent guide fallback",
     "arydigital": "independent guide fallback",
     "harpalgeo": "official"
   },
   "errors": [
+    "HUM TV: TimeoutError",
     "ARY Digital: No scheduled entries in retrieved page"
   ],
   "note": "Schedule entries are TV slots, not proof episodes were uploaded. Times and reruns can change."
