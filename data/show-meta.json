@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:58:23.151811+05:00",
+  "generatedAt": "2026-12-07T05:21:18.806230+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -19,11 +19,11 @@
         "embeddable": true
       },
       "tvToday": {
-        "number": 19,
-        "time": "00:00",
+        "number": 20,
+        "time": "20:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       }
     },
     "harpalgeo-nashtar": {
@@ -42,13 +42,6 @@
         "availableGB": false,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 41,
-        "time": "20:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-06"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -97,13 +90,6 @@
         "availableGB": false,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 36,
-        "time": "04:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-06"
       }
     },
     "hum-aangan": {
@@ -135,11 +121,11 @@
         "embeddable": true
       },
       "tvToday": {
-        "number": 53,
+        "number": 54,
         "time": "21:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       }
     },
     "hum-bombay-tailors": {
@@ -724,10 +710,10 @@
       "lastAttempt": "2026-12-04T09:30:28.511940+05:00",
       "fetchWarning": "HTTPError",
       "latestUpload": {
-        "number": 66,
-        "id": "YrDVNI5w4dk",
-        "title": "Angna Last Episode 66 | 6th June 2022 (English Subtitles) ARY Digital Drama",
-        "date": "2022-06-06",
+        "number": 64,
+        "id": "N-kTC38e7Lg",
+        "title": "Angna Episode 64 - 4th June 2022 (English Subtitles) - ARY Digital Drama",
+        "date": "2022-06-04",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
@@ -803,10 +789,10 @@
       "lastAttempt": "2026-12-04T09:30:28.512241+05:00",
       "fetchWarning": "HTTPError",
       "latestUpload": {
-        "number": 24,
-        "id": "AO690CQt0GY",
-        "title": "Betiyaan Episode 24 - 1st November 2022 (English Subtitles) - ARY Digital Drama",
-        "date": "2022-11-01",
+        "number": 43,
+        "id": "_J3B48NKLxc",
+        "title": "Betiyaan Episode 43 - 20th November 2022 (English Subtitles) - ARY Digital Drama",
+        "date": "2022-11-20",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
