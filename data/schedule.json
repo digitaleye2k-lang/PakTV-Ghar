@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "weekday": "Tuesday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-08T09:28:24.141699+05:00",
+  "generatedAt": "2026-12-08T23:43:14.499569+05:00",
   "items": [
     {
       "name": "Khafa",
@@ -223,16 +223,6 @@
       "repeat": null,
       "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-08",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
-    },
-    {
-      "name": "Khushi",
-      "showId": "hum-khushi",
-      "channel": "HUM TV",
-      "time": "19:00",
-      "episode": null,
-      "repeat": null,
-      "sourceUrl": "https://hum.tv/",
-      "sourceLabel": "Official broadcaster"
     },
     {
       "name": "Bayhiss",

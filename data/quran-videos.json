@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:28:31.237164+00:00",
+  "generatedAt": "2026-12-08T18:43:22.312812+00:00",
   "sources": [
     {
       "id": "homebased",
@@ -24,6 +24,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "83o5AhfmotM",
+      "title": "Quran ka Lafzi Roman Urdu Tarjma | 5 Khoobiyaon wala | Understand Al-Qur'an Academy",
+      "channelId": "understand",
+      "channel": "Understand Al-Quran Official",
+      "language": "English / Urdu",
+      "topic": "meaning",
+      "date": "2026-12-08",
+      "source": "publisher YouTube Data API"
+    },
     {
       "id": "ZEEa3QvvqCY",
       "title": "\"I Overthink Everything and End Up Doing Nothing\" | Deeper Look: Surah Al-Hashr | Nouman Ali Khan",
@@ -1505,6 +1515,6 @@
       "source": "verified official teaching upload"
     }
   ],
-  "count": 148,
+  "count": 149,
   "errors": []
 }
