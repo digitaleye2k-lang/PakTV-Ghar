@@ -2,6 +2,38 @@
   "hum-khushi": {
     "episodes": [
       {
+        "title": "Khushi - Episode 85 Highlights - Dec 2026 [ Mariam Ejaz, Summiya Bukhsh & Ahin Babar] - HUM TV",
+        "episode": 85,
+        "id": "tvi-PsdSjgQ",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Khushi - 2nd Last Ep 85 [Eng Sub] 06 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 85,
+        "id": "Ybj9oRXMerY",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Khushi - Recap Episode 84 - [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 84,
+        "id": "Y5sh4KPb-hQ",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Khushi - Episode 84 Highlights - Dec 2026 [ Mariam Ejaz, Summiya Bukhsh & Ahin Babar] - HUM TV",
+        "episode": 84,
+        "id": "-8ue5SeGxGY",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
         "id": "OccvLiJMTOI",
         "title": "Khushi - Episode 82 - [ENG SUB] 03 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
         "episode": 82,
@@ -67,8 +99,204 @@
       }
     ]
   },
+  "hum-aangan": {
+    "episodes": [
+      {
+        "title": "Aangan - Episode 20 - Highlights [ Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain ]",
+        "episode": 20,
+        "id": "DUmx55scxPQ",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      }
+    ]
+  },
+  "hum-mohabbat-mukhtasir": {
+    "episodes": [
+      {
+        "title": "Mohabbat Mukhtasir - Highlights Episode 11 - Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
+        "episode": 11,
+        "id": "IfKcv_RC2Xc",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Mohabbat Mukhtasir - Episode 11 [Eng Sub] 06 Dec 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
+        "episode": 11,
+        "id": "6GiBy8aOzUQ",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Mohabbat Mukhtasir - Flashback Episode 10 - Dec 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
+        "episode": 10,
+        "id": "LN8QVT1tIVU",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "id": "N7fdPP5XqUk",
+        "title": "Mohabbat Mukhtasir - Episode 10 - [Eng Sub] 29th Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
+        "episode": 10,
+        "date": "2026-11-29",
+        "published": "2026-11-29T16:00:38Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/N7fdPP5XqUk/hqdefault.jpg",
+        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
+      }
+    ]
+  },
+  "hum-zehar-e-mohabbat": {
+    "episodes": [
+      {
+        "title": "Zehar-e-Mohabbat - Episode 32 [Eng Sub] - 6th Dec 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
+        "episode": 32,
+        "id": "m0_o5Un2Ams",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Zehar-e-Mohabbat - Episode 31 Highlights - DEC 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
+        "episode": 31,
+        "id": "TtPc8Y_zPGE",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "id": "oivOvzzSLkM",
+        "title": "Zehar-e-Mohabbat - Episode 30 - 29th Nov 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
+        "episode": 30,
+        "date": "2026-11-29",
+        "published": "2026-11-29T17:00:36Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/oivOvzzSLkM/hqdefault.jpg",
+        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
+      }
+    ]
+  },
+  "arydigital-rutba": {
+    "episodes": [
+      {
+        "title": "Rutba Episode 17 | Highlights | Zahid Ahmed | Hiba Bukhari | Talha Chahour | Mehwish Hayat |",
+        "episode": 17,
+        "id": "Zyip4lzbP3A",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-07"
+      },
+      {
+        "id": "bSnRvki-644",
+        "title": "Rutba EP 16 | 30 Nov 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB |",
+        "episode": 16,
+        "date": "2026-11-30",
+        "published": "2026-11-30T16:05:37Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/bSnRvki-644/hqdefault.jpg",
+        "checkedAt": "2026-12-01T05:52:16.461322+00:00"
+      }
+    ]
+  },
+  "arydigital-hey-fam": {
+    "episodes": [
+      {
+        "title": "Hey Fam | EP 24 | BEST MOMENT | Zaviyar Ejaz | Duaa Zahra | Zarrar Khan | ARY Digital",
+        "episode": 24,
+        "id": "KdoNGHXRBkQ",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Hey Fam | EP 24 | BEST SCENE | Zaviyar Ejaz | Duaa Zahra | Zarrar Khan | ARY Digital",
+        "episode": 24,
+        "id": "f8lj5sH_QrM",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Hey Fam  Episode 23 | Best Moment | ARY Digital",
+        "episode": 23,
+        "id": "nHFbDgCR850",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      }
+    ]
+  },
   "arydigital-lagan-lagi": {
     "episodes": [
+      {
+        "title": "Lagan Lagi Episode 32 | Highlights | Saad Qureshi | Hina Chaudhary | ARY Digital Drama",
+        "episode": 32,
+        "id": "ETwPGGzEexk",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Lagan Lagi Ep 32 | BEST MOMENT | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 32,
+        "id": "nsJ7Khems3Y",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Lagan Lagi Ep 32 | BEST SCENE  | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 32,
+        "id": "LsPXf9Q-YCQ",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Lagan Lagi Ep 32 | Best Moment | ARY Digital",
+        "episode": 32,
+        "id": "8EVZWZpoLZM",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Kuch Kehna Hai To Bol Do, Dil Mein Mat Rakho ❤️ | Lagan Lagi Ep 32",
+        "episode": 32,
+        "id": "JK7wnB17iM0",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Lagan Lagi Episode 31 | Best Moment | ARY Digital",
+        "episode": 31,
+        "id": "YddPay6D9eU",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-07"
+      },
       {
         "id": "_itpstucQbs",
         "title": "Lagan Lagi Ep 31 | 3 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
@@ -183,71 +411,51 @@
       }
     ]
   },
-  "harpalgeo-mohabbat": {
+  "arydigital-jeeto-pakistan": {
     "episodes": [
       {
-        "id": "-RQ50xZ5ozw",
-        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
-        "episode": 19,
-        "date": "2026-12-01",
-        "published": "2026-12-01T22:30:19Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
+        "title": "Jeeto Pakistan | 6 DEC 2026 | Fahad Mustafa | ARY Digital",
+        "episode": null,
+        "id": "Xl1vc0VtrS8",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/-RQ50xZ5ozw/hqdefault.jpg",
-        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+        "date": "2026-12-06"
       },
       {
-        "id": "rmJ76jHruEw",
-        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
-        "episode": 19,
-        "date": "2026-12-01",
-        "published": "2026-12-01T21:30:24Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
+        "title": "PICK & DROP CHALLENGE! 😱| JEETO PAKISTAN | FAHAD MUSTAFA | ARY DIGITAL",
+        "episode": null,
+        "id": "1F-EUcvy1d0",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/rmJ76jHruEw/hqdefault.jpg",
-        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+        "date": "2026-12-06"
       },
       {
-        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟐 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
-        "episode": 19,
-        "id": "XdMJ3XdqwIQ",
-        "source": "Har Pal Geo",
+        "title": "HAATH LAGAYA TOU GAME OVER! | JEETO PAKISTAN | FAHAD MUSTAFA | ARY DIGITAL",
+        "episode": null,
+        "id": "RJuiDLPs3xI",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "date": "2026-12-01"
+        "date": "2026-12-06"
       },
       {
-        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟏 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
-        "episode": 19,
-        "id": "EiQJgnSlvdo",
-        "source": "Har Pal Geo",
+        "title": "Mazedaar Challenge! | Jeeto Pakistan | Fahad Mustafa | ARY Digital",
+        "episode": null,
+        "id": "bW4W38iBd1c",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "date": "2026-12-01"
-      },
+        "date": "2026-12-06"
+      }
+    ]
+  },
+  "arydigital-bulbulay": {
+    "episodes": [
       {
-        "id": "eg35SkhV8WY",
-        "title": "Mohabbat Episode 19 [Eng Sub] Feroze Khan - Nawal Saeed | 1st December 2026 - HAR PAL GEO",
-        "episode": 19,
-        "date": "2026-12-01",
-        "published": "2026-12-01T16:00:28Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
+        "title": "Wohi Hua Jiska Dar Tha 😨 | Khoobsurat | Momo | Non Stop Comedy | Bulbulay",
+        "episode": null,
+        "id": "AAUAPcq_Juk",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/eg35SkhV8WY/hqdefault.jpg",
-        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+        "date": "2026-12-06"
       }
     ]
   },
@@ -4890,22 +5098,6 @@
         "checkedAt": "2026-12-07T13:44:56.291445+00:00"
       },
       {
-        "id": "m9I0PHj1yRM",
-        "title": "Dunk Episode 24 [Subtitle Eng] | ARY Digital Drama",
-        "episode": 24,
-        "date": "2021-06-12",
-        "published": "2021-06-12T16:52:08Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/m9I0PHj1yRM/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
         "id": "_TzjfiqLEfA",
         "title": "Dunk Episode 23 [Subtitle Eng] | ARY Digital Drama",
         "episode": 23,
@@ -4984,22 +5176,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8lhQo7sjulg/hqdefault.jpg",
         "checkedAt": "2026-12-07T13:44:56.291445+00:00"
-      },
-      {
-        "id": "2Y16zKVT8H4",
-        "title": "Dunk Episode 17 [Subtitle Eng] | 14th April 2021 | ARY Digital Drama",
-        "episode": 17,
-        "date": "2021-04-14",
-        "published": "2021-04-14T18:18:27Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/2Y16zKVT8H4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
       },
       {
         "id": "2na46CegosE",
@@ -5278,22 +5454,6 @@
         "checkedAt": "2026-12-07T13:44:56.291445+00:00"
       },
       {
-        "id": "zFX80cXTq3s",
-        "title": "Ghisi Piti Mohabbat- Episode 23 Part 1- Presented by Surf Excel [Subtitle Eng]- ARY Digital",
-        "episode": 23,
-        "date": "2021-01-07",
-        "published": "2021-01-07T16:51:47Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/zFX80cXTq3s/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
         "id": "OY9G_49M2Gg",
         "title": "Ghisi Piti Mohabbat Episode 22 Presented by Surf Excel [Subtitle Eng] 31st Dec 2020 - ARY Digital",
         "episode": 22,
@@ -5372,22 +5532,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8YkyKIESD2U/hqdefault.jpg",
         "checkedAt": "2026-12-07T13:44:56.291445+00:00"
-      },
-      {
-        "id": "wlXPWC38Nq8",
-        "title": "Ghisi Piti Mohabbat- Episode 17 - Presented by Surf Excel [Subtitle Eng] - ARY Digital",
-        "episode": 17,
-        "date": "2020-11-26",
-        "published": "2020-11-26T16:03:29Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/wlXPWC38Nq8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
       },
       {
         "id": "G4PBybkquvQ",
@@ -5631,442 +5775,6 @@
       }
     ]
   },
-  "arydigital-ishq-hai": {
-    "episodes": [
-      {
-        "id": "RzLvtO4U_Kg",
-        "title": "Ishq Hai Last Episode 37 | Part 2 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 37,
-        "date": "2021-09-14",
-        "published": "2021-09-14T17:03:19Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/RzLvtO4U_Kg/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "Sv98AXUOS-Q",
-        "title": "Ishq Hai Last Episode 37 | Part 1 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 37,
-        "date": "2021-09-14",
-        "published": "2021-09-14T16:15:10Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Sv98AXUOS-Q/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "HY05mhNjCrg",
-        "title": "Ishq Hai Episode 33 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 33,
-        "date": "2021-09-07",
-        "published": "2021-09-07T16:11:14Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/HY05mhNjCrg/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "-thzmBlYOy8",
-        "title": "Ishq Hai Episode 25 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 25,
-        "date": "2021-08-24",
-        "published": "2021-08-24T16:15:10Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/-thzmBlYOy8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "yc35h8SBV18",
-        "title": "Ishq Hai Episode 24 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 24,
-        "date": "2021-08-17",
-        "published": "2021-08-17T17:33:22Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/yc35h8SBV18/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "z4qBd2g3tJQ",
-        "title": "Ishq Hai Episode 22 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 22,
-        "date": "2021-08-11",
-        "published": "2021-08-11T16:57:08Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/z4qBd2g3tJQ/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "IXsgqvlJ2u0",
-        "title": "Ishq Hai Episode 21 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 21,
-        "date": "2021-08-11",
-        "published": "2021-08-11T16:15:10Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/IXsgqvlJ2u0/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "Bx2mt3N7aC8",
-        "title": "Ishq Hai Episode 20 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 20,
-        "date": "2021-08-10",
-        "published": "2021-08-10T16:57:45Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Bx2mt3N7aC8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "TySpjfSnc_0",
-        "title": "Ishq Hai Episode 19 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 19,
-        "date": "2021-08-10",
-        "published": "2021-08-10T16:15:10Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/TySpjfSnc_0/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "jAyJWHlwEs4",
-        "title": "Ishq Hai Episode 18 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 18,
-        "date": "2021-08-04",
-        "published": "2021-08-04T17:00:12Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/jAyJWHlwEs4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "0_xa70pHJmM",
-        "title": "Ishq Hai Episode 17 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 17,
-        "date": "2021-08-04",
-        "published": "2021-08-04T16:07:09Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/0_xa70pHJmM/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "4BHe8Q5oB88",
-        "title": "Ishq Hai Episode 16 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 16,
-        "date": "2021-08-03",
-        "published": "2021-08-03T17:01:19Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/4BHe8Q5oB88/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "XCkH6JkuEh4",
-        "title": "Ishq Hai Episode 15 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 15,
-        "date": "2021-08-03",
-        "published": "2021-08-03T16:15:09Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/XCkH6JkuEh4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "nyv5yzTehlI",
-        "title": "Ishq Hai Episode 14 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 14,
-        "date": "2021-07-27",
-        "published": "2021-07-27T17:12:24Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/nyv5yzTehlI/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "vTdXgt3xmfY",
-        "title": "Ishq Hai Episode 13 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 13,
-        "date": "2021-07-27",
-        "published": "2021-07-27T16:22:35Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/vTdXgt3xmfY/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "UIGHvKKa__c",
-        "title": "Ishq Hai Episode 12 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 12,
-        "date": "2021-07-20",
-        "published": "2021-07-20T17:06:14Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/UIGHvKKa__c/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "YoSHcKs2IFg",
-        "title": "Ishq Hai Episode 11 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 11,
-        "date": "2021-07-20",
-        "published": "2021-07-20T16:21:46Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/YoSHcKs2IFg/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "WLBWnLdjJl0",
-        "title": "Ishq Hai Episode 10 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 10,
-        "date": "2021-07-13",
-        "published": "2021-07-13T16:55:34Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/WLBWnLdjJl0/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "VWvFkAHBLVM",
-        "title": "Ishq Hai Episode 9 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 9,
-        "date": "2021-07-13",
-        "published": "2021-07-13T16:15:11Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/VWvFkAHBLVM/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "eGbI6gGpWPg",
-        "title": "Ishq Hai Episode 8 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 8,
-        "date": "2021-07-06",
-        "published": "2021-07-06T16:57:40Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/eGbI6gGpWPg/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "IciV2TOCqo8",
-        "title": "Ishq Hai Episode 6 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 6,
-        "date": "2021-06-29",
-        "published": "2021-06-29T16:58:09Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/IciV2TOCqo8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "nQ9dQjAPbG4",
-        "title": "Ishq Hai Episode 5 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 5,
-        "date": "2021-06-29",
-        "published": "2021-06-29T16:14:54Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/nQ9dQjAPbG4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "xZsih0bLLmo",
-        "title": "Ishq Hai Episode 4 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 4,
-        "date": "2021-06-22",
-        "published": "2021-06-22T16:49:45Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/xZsih0bLLmo/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "Do8n5C3k4BU",
-        "title": "Ishq Hai Episode 3 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 3,
-        "date": "2021-06-22",
-        "published": "2021-06-22T16:15:10Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Do8n5C3k4BU/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "JZ9w-pPwK_A",
-        "title": "Ishq Hai Episode 2 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 2,
-        "date": "2021-06-15",
-        "published": "2021-06-15T17:00:08Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/JZ9w-pPwK_A/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "gja8CXTybzw",
-        "title": "ISHQ HAI EPISODE 01 - DANISH TAIMOOR | MINAL KHAN | ARY DIGITAL",
-        "episode": 1,
-        "date": "2024-07-04",
-        "published": "2024-07-04T06:00:26Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/gja8CXTybzw/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      },
-      {
-        "id": "BZNksfmzz_A",
-        "title": "Ishq Hai Episode 1 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
-        "episode": 1,
-        "date": "2021-06-15",
-        "published": "2021-06-15T16:23:14Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/BZNksfmzz_A/hqdefault.jpg",
-        "checkedAt": "2026-11-24T02:17:09.642649+00:00"
-      }
-    ]
-  },
   "arydigital-jaan-e-jahan": {
     "episodes": [
       {
@@ -6083,7 +5791,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/s0vpKgphi6w/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "rUEseZtI3bs",
@@ -6118,6 +5826,22 @@
         "checkedAt": "2026-11-24T13:53:31.540315+00:00"
       },
       {
+        "id": "GYtay4hwtt0",
+        "title": "Jaan e Jahan Episode 38 {Eng Sub} | Hamza Ali Abbasi | Ayeza Khan | 11 May 2024 | ARY Digital",
+        "episode": 38,
+        "date": "2024-05-11",
+        "published": "2024-05-11T16:19:21Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/GYtay4hwtt0/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
         "id": "vmWz5_NHkhc",
         "title": "Jaan e Jahan Episode 37 | {Eng Sub} Hamza Ali Abbasi | Ayeza Khan | 10 May 2024 | ARY Digital",
         "episode": 37,
@@ -6131,7 +5855,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/vmWz5_NHkhc/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "Rh4YY7ZWcl4",
@@ -6147,7 +5871,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Rh4YY7ZWcl4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "By3cbJQAt5E",
@@ -6163,7 +5887,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/By3cbJQAt5E/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "wSwdJDcQsRM",
@@ -6179,7 +5903,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wSwdJDcQsRM/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "0hIktaJYGJM",
@@ -6195,7 +5919,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0hIktaJYGJM/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "mu8cRcZI_10",
@@ -6211,7 +5935,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/mu8cRcZI_10/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "I3dvJpMVBfg",
@@ -6243,7 +5967,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kgNk4_xCsR4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "V98DAtBNYUo",
@@ -6259,7 +5983,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/V98DAtBNYUo/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "bWajYImpoMw",
@@ -6275,7 +5999,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/bWajYImpoMw/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "GYv6PX6-Oys",
+        "title": "Jaan e Jahan Episode 24 {Eng Sub} Hamza Ali Abbasi | Ayeza Khan | 9 March 2024 | ARY Digital",
+        "episode": 24,
+        "date": "2024-03-09",
+        "published": "2024-03-09T16:10:00Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/GYv6PX6-Oys/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "jnWYAS5v5a0",
@@ -6291,7 +6031,39 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/jnWYAS5v5a0/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "DB7t4avS4Vw",
+        "title": "Jaan e Jahan Episode 22 (Eng Sub) | Hamza Ali Abbasi | Ayeza Khan | 2 March 2024 | ARY Digital",
+        "episode": 22,
+        "date": "2024-03-02",
+        "published": "2024-03-02T16:00:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/DB7t4avS4Vw/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "7Iy3LO6NTpQ",
+        "title": "Jaan e Jahan Episode 21 (Eng Sub) | Hamza Ali Abbasi | Ayeza Khan | 1 March 2024 | ARY Digital",
+        "episode": 21,
+        "date": "2024-03-01",
+        "published": "2024-03-01T16:05:00Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/7Iy3LO6NTpQ/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "9r4fmrbFyL4",
@@ -6307,7 +6079,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/9r4fmrbFyL4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "lCEjDOpfdPg",
@@ -6323,7 +6095,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/lCEjDOpfdPg/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "3_sPbIhqayw",
+        "title": "Jaan e Jahan Episode 18 (Eng Sub) | Hamza Ali Abbasi | Ayeza Khan | 17 February 2024 | ARY Digital",
+        "episode": 18,
+        "date": "2024-02-17",
+        "published": "2024-02-17T16:02:06Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/3_sPbIhqayw/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "pMET2WBU2-A",
@@ -6339,7 +6127,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/pMET2WBU2-A/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "-YiP2vFUki8",
@@ -6355,7 +6143,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-YiP2vFUki8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "RiFhAGMtANo",
@@ -6371,7 +6159,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/RiFhAGMtANo/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "Alf0xBTulb0",
@@ -6387,7 +6175,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Alf0xBTulb0/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "XUThKVE_I4Y",
@@ -6403,7 +6191,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/XUThKVE_I4Y/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "X2-wVKDc3eQ",
@@ -6419,7 +6207,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/X2-wVKDc3eQ/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "tep4JVxOyKk",
@@ -6451,7 +6239,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zTABrkCGWCI/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "Fq0RQJJokF4",
@@ -6467,7 +6255,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Fq0RQJJokF4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "LjxHlmeKTPc",
@@ -6499,7 +6287,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kjdRmho84cI/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "uVbhBdmLP-8",
@@ -6531,7 +6319,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/w2tmmuaCD-8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "7WFKc4ihNeM",
@@ -6563,7 +6351,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/q1rWoFIi_xI/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "agktzm-WTIg",
@@ -6579,7 +6367,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/agktzm-WTIg/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "w14APWbqbcM",
@@ -6595,7 +6383,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/w14APWbqbcM/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       }
     ]
   },
@@ -6615,7 +6403,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Bu0sQ93Kc48/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "v3PUkqGFI-M",
@@ -6631,7 +6419,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/v3PUkqGFI-M/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "OtHd8uDQb-k",
@@ -6647,7 +6435,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OtHd8uDQb-k/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "1wROpBTsobk",
@@ -6663,7 +6451,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/1wROpBTsobk/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "2th0MaNPDdQ",
@@ -6679,7 +6467,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/2th0MaNPDdQ/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "T5UZhHlJYZ8",
@@ -6695,7 +6483,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/T5UZhHlJYZ8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "lhZBNTrryXY",
@@ -6711,7 +6499,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/lhZBNTrryXY/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "PO2lEZW0Ft4",
@@ -6727,7 +6515,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/PO2lEZW0Ft4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "ZtlPyd7w01s",
@@ -6743,7 +6531,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ZtlPyd7w01s/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "y6fcCuz9Lgw",
@@ -6759,7 +6547,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/y6fcCuz9Lgw/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "cRRqXxXLutU",
@@ -6775,7 +6563,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/cRRqXxXLutU/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "hpHn7mvadmc",
@@ -6791,7 +6579,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/hpHn7mvadmc/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "soWQaXiC3MI",
@@ -6823,7 +6611,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/VBiSeFTjwmY/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "zefTuQoI_W0",
+        "title": "Jalan Episode 12 - Presented by Ariel | 2nd September 2020 | ARY Digital Drama",
+        "episode": 12,
+        "date": "2020-09-02",
+        "published": "2020-09-02T16:23:39Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/zefTuQoI_W0/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "zkoGnWpFjHo",
@@ -6839,7 +6643,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zkoGnWpFjHo/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "UfVyxUZzsK8",
@@ -6871,7 +6675,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/EQ9VWq9Zr-Y/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "bWLnDzUgDis",
+        "title": "Jalan Episode 6 - Presented by Ariel [Subtitle Eng] - 22nd July 2020 - ARY Digital",
+        "episode": 6,
+        "date": "2020-07-22",
+        "published": "2020-07-22T15:48:42Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/bWLnDzUgDis/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "9RnlU60Clvo",
@@ -6887,7 +6707,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/9RnlU60Clvo/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "1E61U_hNlMQ",
@@ -6903,7 +6723,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/1E61U_hNlMQ/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "aF40tK46-lA",
@@ -6919,7 +6739,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/aF40tK46-lA/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "-gsx6TE94BU",
@@ -6935,7 +6755,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-gsx6TE94BU/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "zW-sE08pZuE",
@@ -6951,7 +6771,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zW-sE08pZuE/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       }
     ]
   },
@@ -6971,7 +6791,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/EiNlWJfXKlU/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "MH2-06CZZDc",
@@ -6987,7 +6807,55 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/MH2-06CZZDc/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "lv5_uKvxfXo",
+        "title": "Kabhi Main Kabhi Tum Episode 29 | Fahad Mustafa | Hania Aamir | 15 Oct 2024 (Eng Sub) | ARY Digital",
+        "episode": 29,
+        "date": "2024-10-15",
+        "published": "2024-10-15T16:00:08Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/lv5_uKvxfXo/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "rUKxY6_eujE",
+        "title": "Kabhi Main Kabhi Tum Episode 27 | Fahad Mustafa | Hania Aamir | 8 Oct 2024 (Eng Sub)  | ARY Digital",
+        "episode": 27,
+        "date": "2024-10-08",
+        "published": "2024-10-08T16:00:07Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/rUKxY6_eujE/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "Lo3cR2NnKpc",
+        "title": "Kabhi Main Kabhi Tum Episode 26 | Fahad Mustafa | Hania Aamir | 7 Oct 2024 (Eng Sub) | ARY Digital",
+        "episode": 26,
+        "date": "2024-10-07",
+        "published": "2024-10-07T16:00:23Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/Lo3cR2NnKpc/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "Tk1n_9mAkj4",
@@ -7003,7 +6871,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/Tk1n_9mAkj4/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "KoIF6nNh51Y",
@@ -7019,7 +6887,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/KoIF6nNh51Y/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "T6j2bi-Za9E",
@@ -7067,7 +6935,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/hPF8twsmzsg/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "cXslaKL0Ltc",
@@ -7083,7 +6951,23 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/cXslaKL0Ltc/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "C6eSmWvSFxM",
+        "title": "Kabhi Main Kabhi Tum Episode 18 | Fahad Mustafa | Hania Aamir | 3 Sep 2024 (Eng Sub) ARY Digital",
+        "episode": 18,
+        "date": "2024-09-03",
+        "published": "2024-09-03T16:00:08Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/C6eSmWvSFxM/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "ASYV7uX1nV8",
@@ -7099,7 +6983,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/ASYV7uX1nV8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "kJbSj113Zs8",
@@ -7115,7 +6999,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/kJbSj113Zs8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "Rv5mGPt5Fdc",
@@ -7131,7 +7015,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/Rv5mGPt5Fdc/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "A_gA2bT7ukE",
@@ -7147,7 +7031,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/A_gA2bT7ukE/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "1QSHG4Mw36w",
@@ -7163,7 +7047,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/1QSHG4Mw36w/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "qeqRKbF4Cwk",
@@ -7179,7 +7063,23 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/qeqRKbF4Cwk/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "UADPQ5uHC30",
+        "title": "Kabhi Main Kabhi Tum Episode 11 | Fahad Mustafa | Hania Aamir | 12 August 2024 (Eng Sub) ARY Digital",
+        "episode": 11,
+        "date": "2024-08-12",
+        "published": "2024-08-12T16:05:08Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/UADPQ5uHC30/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "Krda9nJnaX0",
@@ -7195,7 +7095,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/Krda9nJnaX0/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "Ntq96WdJl4w",
@@ -7211,7 +7111,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/Ntq96WdJl4w/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "xmSkEX-SaiU",
@@ -7227,7 +7127,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/xmSkEX-SaiU/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "yM9MHWkrXdw",
@@ -7243,7 +7143,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/yM9MHWkrXdw/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "av9BiY6pb7M",
@@ -7259,7 +7159,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/av9BiY6pb7M/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "f1FobBUfz1s",
@@ -7275,7 +7175,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/f1FobBUfz1s/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       },
       {
         "id": "V3WOyOa20oQ",
@@ -7323,7 +7223,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/MyLZnzEcnG8/hqdefault.jpg",
-        "checkedAt": "2026-11-24T13:53:31.540315+00:00"
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       }
     ]
   },
@@ -26847,23 +26747,55 @@
       }
     ]
   },
-  "arydigital-rutba": {
+  "harpalgeo-mohabbat": {
     "episodes": [
       {
-        "id": "bSnRvki-644",
-        "title": "Rutba EP 16 | 30 Nov 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB |",
-        "episode": 16,
-        "date": "2026-11-30",
-        "published": "2026-11-30T16:05:37Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
+        "id": "-RQ50xZ5ozw",
+        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T22:30:19Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
         "sourceType": "youtube_api",
         "kind": "youtube",
         "embeddable": true,
         "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/bSnRvki-644/hqdefault.jpg",
-        "checkedAt": "2026-12-01T05:52:16.461322+00:00"
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/-RQ50xZ5ozw/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      },
+      {
+        "id": "rmJ76jHruEw",
+        "title": "Mohabbat Episode 19 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T21:30:24Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/rmJ76jHruEw/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
+      },
+      {
+        "id": "eg35SkhV8WY",
+        "title": "Mohabbat Episode 19 [Eng Sub] Feroze Khan - Nawal Saeed | 1st December 2026 - HAR PAL GEO",
+        "episode": 19,
+        "date": "2026-12-01",
+        "published": "2026-12-01T16:00:28Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/eg35SkhV8WY/hqdefault.jpg",
+        "checkedAt": "2026-12-02T02:55:43.334101+00:00"
       }
     ]
   },
@@ -26884,46 +26816,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6xPzMoQ32Ys/hqdefault.jpg",
         "checkedAt": "2026-12-03T02:34:53.695521+00:00"
-      }
-    ]
-  },
-  "hum-mohabbat-mukhtasir": {
-    "episodes": [
-      {
-        "id": "N7fdPP5XqUk",
-        "title": "Mohabbat Mukhtasir - Episode 10 - [Eng Sub] 29th Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
-        "episode": 10,
-        "date": "2026-11-29",
-        "published": "2026-11-29T16:00:38Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/N7fdPP5XqUk/hqdefault.jpg",
-        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
-      }
-    ]
-  },
-  "hum-zehar-e-mohabbat": {
-    "episodes": [
-      {
-        "id": "oivOvzzSLkM",
-        "title": "Zehar-e-Mohabbat - Episode 30 - 29th Nov 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
-        "episode": 30,
-        "date": "2026-11-29",
-        "published": "2026-11-29T17:00:36Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/oivOvzzSLkM/hqdefault.jpg",
-        "checkedAt": "2026-12-04T14:59:33.314138+00:00"
       }
     ]
   },
@@ -27360,6 +27252,506 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wleg4Az3p80/hqdefault.jpg",
         "checkedAt": "2026-12-07T13:44:56.291445+00:00"
+      }
+    ]
+  },
+  "arydigital-ishq-hai": {
+    "episodes": [
+      {
+        "id": "PENuoZP2Ywc",
+        "title": "ISHQ HAI LAST EPISODE 38 - DANISH TAIMOOR | MINAL KHAN | ARY DIGITAL",
+        "episode": 38,
+        "date": "2024-07-29",
+        "published": "2024-07-29T07:30:09Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/PENuoZP2Ywc/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "RzLvtO4U_Kg",
+        "title": "Ishq Hai Last Episode 37 | Part 2 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 37,
+        "date": "2021-09-14",
+        "published": "2021-09-14T17:03:19Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/RzLvtO4U_Kg/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "Sv98AXUOS-Q",
+        "title": "Ishq Hai Last Episode 37 | Part 1 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 37,
+        "date": "2021-09-14",
+        "published": "2021-09-14T16:15:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Sv98AXUOS-Q/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "8f_kXgPhW9k",
+        "title": "Ishq Hai Episode 35 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 35,
+        "date": "2021-09-08",
+        "published": "2021-09-08T16:30:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/8f_kXgPhW9k/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "Hbp5iIrfXtw",
+        "title": "Ishq Hai Episode 29 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 29,
+        "date": "2021-08-31",
+        "published": "2021-08-31T16:15:09Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Hbp5iIrfXtw/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "U0geS4dS2sQ",
+        "title": "Ishq Hai Episode 28 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 28,
+        "date": "2021-08-25",
+        "published": "2021-08-25T17:56:44Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/U0geS4dS2sQ/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "jK-jRHWjM7M",
+        "title": "Ishq Hai Episode 26 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 26,
+        "date": "2021-08-24",
+        "published": "2021-08-24T17:07:19Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/jK-jRHWjM7M/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "-thzmBlYOy8",
+        "title": "Ishq Hai Episode 25 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 25,
+        "date": "2021-08-24",
+        "published": "2021-08-24T16:15:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/-thzmBlYOy8/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "yc35h8SBV18",
+        "title": "Ishq Hai Episode 24 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 24,
+        "date": "2021-08-17",
+        "published": "2021-08-17T17:33:22Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/yc35h8SBV18/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "z4qBd2g3tJQ",
+        "title": "Ishq Hai Episode 22 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 22,
+        "date": "2021-08-11",
+        "published": "2021-08-11T16:57:08Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/z4qBd2g3tJQ/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "IXsgqvlJ2u0",
+        "title": "Ishq Hai Episode 21 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 21,
+        "date": "2021-08-11",
+        "published": "2021-08-11T16:15:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/IXsgqvlJ2u0/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "Bx2mt3N7aC8",
+        "title": "Ishq Hai Episode 20 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 20,
+        "date": "2021-08-10",
+        "published": "2021-08-10T16:57:45Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Bx2mt3N7aC8/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "TySpjfSnc_0",
+        "title": "Ishq Hai Episode 19 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 19,
+        "date": "2021-08-10",
+        "published": "2021-08-10T16:15:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/TySpjfSnc_0/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "jAyJWHlwEs4",
+        "title": "Ishq Hai Episode 18 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 18,
+        "date": "2021-08-04",
+        "published": "2021-08-04T17:00:12Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/jAyJWHlwEs4/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "4BHe8Q5oB88",
+        "title": "Ishq Hai Episode 16 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 16,
+        "date": "2021-08-03",
+        "published": "2021-08-03T17:01:19Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/4BHe8Q5oB88/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "XCkH6JkuEh4",
+        "title": "Ishq Hai Episode 15 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 15,
+        "date": "2021-08-03",
+        "published": "2021-08-03T16:15:09Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/XCkH6JkuEh4/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "nyv5yzTehlI",
+        "title": "Ishq Hai Episode 14 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 14,
+        "date": "2021-07-27",
+        "published": "2021-07-27T17:12:24Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/nyv5yzTehlI/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "vTdXgt3xmfY",
+        "title": "Ishq Hai Episode 13 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 13,
+        "date": "2021-07-27",
+        "published": "2021-07-27T16:22:35Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/vTdXgt3xmfY/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "UIGHvKKa__c",
+        "title": "Ishq Hai Episode 12 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 12,
+        "date": "2021-07-20",
+        "published": "2021-07-20T17:06:14Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/UIGHvKKa__c/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "YoSHcKs2IFg",
+        "title": "Ishq Hai Episode 11 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 11,
+        "date": "2021-07-20",
+        "published": "2021-07-20T16:21:46Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/YoSHcKs2IFg/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "WLBWnLdjJl0",
+        "title": "Ishq Hai Episode 10 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 10,
+        "date": "2021-07-13",
+        "published": "2021-07-13T16:55:34Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/WLBWnLdjJl0/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "VWvFkAHBLVM",
+        "title": "Ishq Hai Episode 9 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 9,
+        "date": "2021-07-13",
+        "published": "2021-07-13T16:15:11Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/VWvFkAHBLVM/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "eGbI6gGpWPg",
+        "title": "Ishq Hai Episode 8 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 8,
+        "date": "2021-07-06",
+        "published": "2021-07-06T16:57:40Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/eGbI6gGpWPg/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "lFMJE8qC1Js",
+        "title": "Ishq Hai Episode 7 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 7,
+        "date": "2021-07-06",
+        "published": "2021-07-06T16:12:36Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/lFMJE8qC1Js/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "IciV2TOCqo8",
+        "title": "Ishq Hai Episode 6 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 6,
+        "date": "2021-06-29",
+        "published": "2021-06-29T16:58:09Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/IciV2TOCqo8/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "nQ9dQjAPbG4",
+        "title": "Ishq Hai Episode 5 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 5,
+        "date": "2021-06-29",
+        "published": "2021-06-29T16:14:54Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/nQ9dQjAPbG4/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "xZsih0bLLmo",
+        "title": "Ishq Hai Episode 4 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 4,
+        "date": "2021-06-22",
+        "published": "2021-06-22T16:49:45Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/xZsih0bLLmo/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "Do8n5C3k4BU",
+        "title": "Ishq Hai Episode 3 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 3,
+        "date": "2021-06-22",
+        "published": "2021-06-22T16:15:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Do8n5C3k4BU/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "JZ9w-pPwK_A",
+        "title": "Ishq Hai Episode 2 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 2,
+        "date": "2021-06-15",
+        "published": "2021-06-15T17:00:08Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/JZ9w-pPwK_A/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "gja8CXTybzw",
+        "title": "ISHQ HAI EPISODE 01 - DANISH TAIMOOR | MINAL KHAN | ARY DIGITAL",
+        "episode": 1,
+        "date": "2024-07-04",
+        "published": "2024-07-04T06:00:26Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/gja8CXTybzw/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
+      },
+      {
+        "id": "BZNksfmzz_A",
+        "title": "Ishq Hai Episode 1 | Eng Sub | Danish Taimoor | Minal Khan | ARY Digital Drama",
+        "episode": 1,
+        "date": "2021-06-15",
+        "published": "2021-06-15T16:23:14Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/BZNksfmzz_A/hqdefault.jpg",
+        "checkedAt": "2026-12-08T04:27:52.709412+00:00"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:45:47.377231+00:00",
+  "generatedAt": "2026-12-08T04:28:31.237164+00:00",
   "sources": [
     {
       "id": "homebased",
@@ -24,6 +24,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "ZEEa3QvvqCY",
+      "title": "\"I Overthink Everything and End Up Doing Nothing\" | Deeper Look: Surah Al-Hashr | Nouman Ali Khan",
+      "channelId": "bayyinah",
+      "channel": "Nouman Ali Khan - Official - Bayyinah",
+      "language": "English / Urdu",
+      "topic": "meaning",
+      "date": "2026-12-07",
+      "source": "publisher YouTube Data API"
+    },
     {
       "id": "g8guCt9DAug",
       "title": "Learn 50% of Quranic words in 20 hours | Understand Al-Quran & Salah - the Easy Way",
@@ -1495,6 +1505,6 @@
       "source": "verified official teaching upload"
     }
   ],
-  "count": 147,
+  "count": 148,
   "errors": []
 }
