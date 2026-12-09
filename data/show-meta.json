@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:54:34.075504+05:00",
+  "generatedAt": "2026-12-10T02:17:27.045714+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,6 +17,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 21,
+        "time": "16:30",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-10"
       }
     },
     "harpalgeo-nashtar": {
@@ -35,6 +42,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 41,
+        "time": "11:30",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-10"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -85,11 +99,11 @@
         "embeddable": true
       },
       "tvToday": {
-        "number": 37,
+        "number": 38,
         "time": "20:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       }
     },
     "hum-aangan": {
@@ -121,11 +135,11 @@
         "embeddable": true
       },
       "tvToday": {
-        "number": 56,
+        "number": 57,
         "time": "21:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       }
     },
     "hum-bombay-tailors": {
