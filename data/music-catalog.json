@@ -1,20 +1,32 @@
 {
-  "generatedAt": "2026-12-08T18:43:14.482245+00:00",
+  "generatedAt": "2026-12-09T05:54:29.844897+00:00",
   "source": "verified_publisher_uploads_and_official_starters",
-  "count": 723,
+  "count": 724,
   "publishers": {
-    "natashabaig": 93,
+    "emipakistan": 258,
+    "natashabaig": 92,
     "cokestudio": 130,
-    "emipakistan": 257,
     "talhaanjum": 69,
     "abdulhannan": 38,
     "hasanraheem": 66,
     "bayaan": 30,
-    "youngstunners": 38,
+    "youngstunners": 39,
     "jaubi": 1,
     "sajjadali": 1
   },
   "videos": [
+    {
+      "id": "lX-99SCcmgY",
+      "title": "Eak Pal Bhi Na Rehna | Mehdi Hassan | Legendary Voice | Evergreen Love Song | EMI Pakistan",
+      "channel": "EMI Pakistan",
+      "channelId": "emipakistan",
+      "category": "music",
+      "genre": "Golden Classics",
+      "published": "2026-12-08T14:45:23Z",
+      "date": "2026-12-08",
+      "embeddable": true,
+      "durationSeconds": 344
+    },
     {
       "id": "Mvk3oV76WxU",
       "title": "Ya Ali Mushkil Kusha - Agha Khan Museum Toronto | Natasha Baig Live",
@@ -8644,16 +8656,16 @@
       "durationSeconds": 255
     },
     {
-      "id": "_lyz5gdtOa4",
-      "title": "Ya Moula | Natasha Baig ft. YBQ - Burushaski Song 2017",
-      "channel": "Natasha Baig",
-      "channelId": "natashabaig",
+      "id": "n8R-W9Lsrzk",
+      "title": "NOHookUps - Young Stunners - Official Audio",
+      "channel": "Young Stunners",
+      "channelId": "youngstunners",
       "category": "music",
-      "genre": "Covers & Sufi",
-      "published": "2017-07-11T09:22:06Z",
-      "date": "2017-07-11",
+      "genre": "Hip-Hop & Rap",
+      "published": "2017-07-22T21:06:59Z",
+      "date": "2017-07-22",
       "embeddable": true,
-      "durationSeconds": 265
+      "durationSeconds": 261
     },
     {
       "id": "kw4tT7SCmaY",
