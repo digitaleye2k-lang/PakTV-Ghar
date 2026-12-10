@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "weekday": "Thursday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-10T02:17:23.346691+05:00",
+  "generatedAt": "2026-12-10T14:49:30.408832+05:00",
   "items": [
     {
       "name": "Nashtar",
@@ -223,16 +223,6 @@
       "repeat": null,
       "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-10",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
-    },
-    {
-      "name": "ZARA SI MOHABBAT",
-      "showId": null,
-      "channel": "HUM TV",
-      "time": "19:00",
-      "episode": null,
-      "repeat": null,
-      "sourceUrl": "https://hum.tv/",
-      "sourceLabel": "Official broadcaster"
     },
     {
       "name": "Bayhiss",
