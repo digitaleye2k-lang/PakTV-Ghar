@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:54:49.360747+05:00",
+  "generatedAt": "2026-12-13T11:00:01.359959+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,13 +17,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 21,
-        "time": "16:30",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-12"
       }
     },
     "harpalgeo-nashtar": {
@@ -44,11 +37,11 @@
         "embeddable": true
       },
       "tvToday": {
-        "number": 43,
+        "number": 44,
         "time": "20:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -97,13 +90,6 @@
         "availableGB": false,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 38,
-        "time": "00:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-12"
       }
     },
     "hum-aangan": {
@@ -135,11 +121,11 @@
         "embeddable": true
       },
       "tvToday": {
-        "number": 59,
+        "number": 60,
         "time": "21:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     "hum-bombay-tailors": {
@@ -1622,10 +1608,10 @@
       "latestPublisherLabel": "Highest full episode listed on broadcaster website",
       "latestPublisherSource": "https://harpalgeo.tv/program/Siyani",
       "latestUpload": {
-        "number": 112,
-        "id": "urgYqxqSUfk",
-        "title": "Siyani Mega Ep 112 - [Eng Sub] - Anmol Baloch - Mohsin Abbas Haider -Saniya Shamshad - 4th Dec 2022",
-        "date": "2022-12-04",
+        "number": 108,
+        "id": "tiHYfPWoVTs",
+        "title": "Siyani Episode 108 - [Eng Sub]- Anmol Baloch - Mohsin Abbas Haider - Saniya Shamshad - 1st Dec 2022",
+        "date": "2022-12-01",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
