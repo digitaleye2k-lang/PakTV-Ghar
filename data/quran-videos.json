@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:53:25.918132+00:00",
+  "generatedAt": "2026-12-14T14:26:23.168858+00:00",
   "sources": [
     {
       "id": "homebased",
@@ -24,6 +24,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "SvEO-z2AeRU",
+      "title": "01 - Memorise Juz's names on Fingertips | Kids Series | Juz Names memorisation | Juz 1 to 5",
+      "channelId": "understand",
+      "channel": "Understand Al-Quran Official",
+      "language": "English / Urdu",
+      "topic": "recitation",
+      "date": "2026-12-14",
+      "source": "publisher YouTube Data API"
+    },
     {
       "id": "83o5AhfmotM",
       "title": "Quran ka Lafzi Roman Urdu Tarjma | 5 Khoobiyaon wala | Understand Al-Qur'an Academy",
@@ -1515,6 +1525,6 @@
       "source": "verified official teaching upload"
     }
   ],
-  "count": 149,
+  "count": 150,
   "errors": []
 }

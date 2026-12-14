@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:53:22.898564+05:00",
+  "generatedAt": "2026-12-14T19:26:20.231688+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -42,6 +42,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 44,
+        "time": "01:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-14"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -875,10 +882,10 @@
     "hum-chupke-chupke": {
       "lastAttempt": "2026-12-11T10:57:58.200820+05:00",
       "latestUpload": {
-        "number": 24,
-        "id": "OrjAOpvunHs",
-        "title": "Chupke Chupke Episode 24 | Digitally Presented by Mezan & Powered by Master Paints | HUM TV | Drama",
-        "date": "2021-05-07",
+        "number": 27,
+        "id": "_hBhDMPPHPk",
+        "title": "Chupke Chupke Episode 27 | Digitally Presented by Mezan & Powered by Master Paints | HUM TV | Drama",
+        "date": "2021-05-10",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
@@ -916,8 +923,8 @@
         "title": "Diyar e Dil Episode 32 HUM TV Drama",
         "date": "2020-08-22",
         "source": "Official YouTube upload",
-        "availableGB": true,
-        "availablePK": true,
+        "availableGB": false,
+        "availablePK": false,
         "embeddable": true
       },
       "poster": "https://i.ytimg.com/vi/MECejw5F6wU/hqdefault.jpg",

@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "weekday": "Monday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-14T02:53:03.695750+05:00",
+  "generatedAt": "2026-12-14T19:26:15.332710+05:00",
   "items": [
     {
       "name": "Mohabbat",
@@ -341,7 +341,7 @@
     "harpalgeo": "official"
   },
   "errors": [
-    "HUM TV: TimeoutError",
+    "HUM TV: HTTPError",
     "ARY Digital: No scheduled entries in retrieved page"
   ],
   "note": "Schedule entries are TV slots, not proof episodes were uploaded. Times and reruns can change."
