@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:26:23.168858+00:00",
+  "generatedAt": "2026-12-15T12:05:02.191927+00:00",
   "sources": [
     {
       "id": "homebased",
@@ -25,12 +25,42 @@
   ],
   "videos": [
     {
+      "id": "BgdKVXcshGQ",
+      "title": "02 - Memorise Juz's names on Fingertips | Kids Series | Juz Names memorisation | Juz 6 to 10",
+      "channelId": "understand",
+      "channel": "Understand Al-Quran Official",
+      "language": "English / Urdu",
+      "topic": "recitation",
+      "date": "2026-12-15",
+      "source": "publisher YouTube Data API"
+    },
+    {
       "id": "SvEO-z2AeRU",
       "title": "01 - Memorise Juz's names on Fingertips | Kids Series | Juz Names memorisation | Juz 1 to 5",
       "channelId": "understand",
       "channel": "Understand Al-Quran Official",
       "language": "English / Urdu",
       "topic": "recitation",
+      "date": "2026-12-14",
+      "source": "publisher YouTube Data API"
+    },
+    {
+      "id": "7zxvU3XF7Sk",
+      "title": "We Stand in Prayer Barely Aware | Deeper Look: Surah Al-Hashr | Nouman Ali Khan",
+      "channelId": "bayyinah",
+      "channel": "Nouman Ali Khan - Official - Bayyinah",
+      "language": "English / Urdu",
+      "topic": "meaning",
+      "date": "2026-12-14",
+      "source": "publisher YouTube Data API"
+    },
+    {
+      "id": "5IWQAb72KX4",
+      "title": "The Power Of The Quran Is Beyond Us",
+      "channelId": "bayyinah",
+      "channel": "Nouman Ali Khan - Official - Bayyinah",
+      "language": "English / Urdu",
+      "topic": "general",
       "date": "2026-12-14",
       "source": "publisher YouTube Data API"
     },
@@ -1525,6 +1555,6 @@
       "source": "verified official teaching upload"
     }
   ],
-  "count": 150,
+  "count": 153,
   "errors": []
 }
