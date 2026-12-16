@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:00:10.126640+00:00",
+  "generatedAt": "2026-12-16T17:23:21.487633+00:00",
   "sources": [
     {
       "id": "homebased",
@@ -24,6 +24,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "JDHrzRo9Cro",
+      "title": "03 - Memorise Juz's names on Fingertips | Kids Series | Juz Names memorisation | Juz 11 to 15",
+      "channelId": "understand",
+      "channel": "Understand Al-Quran Official",
+      "language": "English / Urdu",
+      "topic": "recitation",
+      "date": "2026-12-16",
+      "source": "publisher YouTube Data API"
+    },
+    {
+      "id": "5eRkednXUqA",
+      "title": "The Two Sides Of Your Relationship With The Quran",
+      "channelId": "bayyinah",
+      "channel": "Nouman Ali Khan - Official - Bayyinah",
+      "language": "English / Urdu",
+      "topic": "general",
+      "date": "2026-12-16",
+      "source": "publisher YouTube Data API"
+    },
     {
       "id": "BgdKVXcshGQ",
       "title": "02 - Memorise Juz's names on Fingertips | Kids Series | Juz Names memorisation | Juz 6 to 10",
@@ -1555,6 +1575,6 @@
       "source": "verified official teaching upload"
     }
   ],
-  "count": 153,
+  "count": 155,
   "errors": []
 }
