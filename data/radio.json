@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:05:09.878011Z",
+  "updatedAt": "2026-12-16T06:00:15.984985Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -125,17 +125,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "828fb723-869a-45bb-80b1-e295d2c7dd15",
-      "name": "FM 101 Karachi",
-      "city": "Sindh",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8048/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "ea24a46f-5bb4-4d28-9a72-c2145981a741",
       "name": "Radio Pakistan Quetta MW",
       "city": "Balochistan",
@@ -144,6 +133,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 64,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "828fb723-869a-45bb-80b1-e295d2c7dd15",
+      "name": "FM 101 Karachi",
+      "city": "Sindh",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8048/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {

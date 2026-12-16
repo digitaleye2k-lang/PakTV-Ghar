@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:04:58.623878+05:00",
+  "generatedAt": "2026-12-16T11:00:07.762330+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,13 +17,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 23,
-        "time": "20:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-15"
       }
     },
     "harpalgeo-nashtar": {
@@ -42,6 +35,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 44,
+        "time": "04:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-16"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -92,11 +92,11 @@
         "embeddable": true
       },
       "tvToday": {
-        "number": 38,
-        "time": "00:00",
+        "number": 39,
+        "time": "20:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     },
     "hum-aangan": {
@@ -118,21 +118,21 @@
       "poster": "https://harpalgeo.tv/assets/uploads/programs/641_9919269_programs.jpg",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 54,
-        "id": "PSijvlHsc74",
-        "title": "Bano Episode 54 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 7th December 2026 | HAR PAL GEO",
-        "date": "2026-12-07",
+        "number": 62,
+        "id": "sa7LO_h-ChA",
+        "title": "Bano Episode 62 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟐 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
+        "date": "2026-12-16",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
       },
       "tvToday": {
-        "number": 62,
+        "number": 63,
         "time": "21:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     },
     "hum-bombay-tailors": {
@@ -1328,9 +1328,9 @@
     "hum-mann-mayal": {
       "lastAttempt": "2026-12-11T10:57:58.700052+05:00",
       "latestUpload": {
-        "number": 31,
-        "id": "SfsHJefmCug",
-        "title": "Mann Mayal Episode 31 HUM TV Drama",
+        "number": 32,
+        "id": "14wo7UNycVA",
+        "title": "Mann Mayal Episode 32 HUM TV Drama",
         "date": "2020-01-30",
         "source": "Official YouTube upload",
         "availableGB": true,
