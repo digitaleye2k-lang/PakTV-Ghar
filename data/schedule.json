@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "weekday": "Thursday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-17T05:18:18.937207+05:00",
+  "generatedAt": "2026-12-17T15:00:52.657370+05:00",
   "items": [
     {
       "name": "Nashtar",
@@ -225,6 +225,16 @@
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
+      "name": "ZARA SI MOHABBAT",
+      "showId": null,
+      "channel": "HUM TV",
+      "time": "19:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://hum.tv/",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
       "name": "Bayhiss",
       "showId": null,
       "channel": "Har Pal Geo",
@@ -245,8 +255,8 @@
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
-      "name": "Gulbahar",
-      "showId": "hum-gulbahar",
+      "name": "MUNAWWARA KA KHADIM",
+      "showId": null,
       "channel": "HUM TV",
       "time": "20:00",
       "episode": null,
