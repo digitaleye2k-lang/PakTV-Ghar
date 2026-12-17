@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:57:27.728069+05:00",
+  "generatedAt": "2026-12-18T03:14:04.057976+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,13 +17,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 23,
-        "time": "16:30",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-17"
       }
     },
     "harpalgeo-nashtar": {
@@ -42,13 +35,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 44,
-        "time": "11:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-17"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -89,21 +75,14 @@
       "latestPublisherLabel": "Highest full episode listed on broadcaster website",
       "latestPublisherSource": "https://harpalgeo.tv/program/Khafa",
       "latestUpload": {
-        "number": 34,
-        "id": "OeW4bIiL2i4",
-        "title": "Khafa Episode 34 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 26th Nov 2026 | HAR PAL GEO",
-        "date": "2026-11-26",
+        "number": 40,
+        "id": "RZrf0VAqKiw",
+        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "date": "2026-12-17",
         "source": "Official YouTube upload",
-        "availableGB": false,
+        "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 40,
-        "time": "20:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-17"
       }
     },
     "hum-aangan": {
@@ -125,21 +104,14 @@
       "poster": "https://harpalgeo.tv/assets/uploads/programs/641_9919269_programs.jpg",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 62,
-        "id": "sa7LO_h-ChA",
-        "title": "Bano Episode 62 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟐 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
-        "date": "2026-12-16",
+        "number": 64,
+        "id": "1U63-UXJK7k",
+        "title": "Bano 2nd Last Episode 64 Part 02 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 17th Dec 2026",
+        "date": "2026-12-17",
         "source": "Official YouTube upload",
-        "availableGB": true,
+        "availableGB": false,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 64,
-        "time": "21:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-17"
       }
     },
     "hum-bombay-tailors": {
