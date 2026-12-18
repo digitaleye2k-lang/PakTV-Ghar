@@ -18,14 +18,6 @@
         "date": "2026-12-15"
       },
       {
-        "title": "Lagan Lagi Ep 38 | 14 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 38,
-        "id": "d1fVXG2LRow",
-        "source": "ARY Digital",
-        "kind": "youtube",
-        "date": "2026-12-14"
-      },
-      {
         "id": "_itpstucQbs",
         "title": "Lagan Lagi Ep 31 | 3 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
         "episode": 31,
@@ -28148,6 +28140,66 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/pKvd92RR0sg/hqdefault.jpg",
         "checkedAt": "2026-12-18T05:34:03.775326+00:00"
+      }
+    ]
+  },
+  "hum-bombay-tailors": {
+    "episodes": [
+      {
+        "id": "6xPzMoQ32Ys",
+        "title": "Bombay Tailors - Last Episode 35 - [ENG SUB] 9th Nov 2026 [ Anika Zulfikar & Ali Ansari ] - HUM TV",
+        "episode": 35,
+        "date": "2026-11-09",
+        "published": "2026-11-09T17:00:07Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/6xPzMoQ32Ys/hqdefault.jpg",
+        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+      }
+    ]
+  },
+  "hum-gulbahar": {
+    "episodes": [
+      {
+        "id": "UEEXSMgIApM",
+        "title": "Gulbahar - Last Episode 25 - [ENG SUB] 10th Dec 2026 [ Sanam Saeed, Emmad Irfani & Komal Meer ]",
+        "episode": 25,
+        "date": "2026-12-10",
+        "published": "2026-12-10T16:00:34Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/UEEXSMgIApM/hqdefault.jpg",
+        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+      }
+    ]
+  },
+  "hum-khushi": {
+    "episodes": [
+      {
+        "id": "ahhLsNlZfoY",
+        "title": "Khushi - Last Ep 86 [Eng Sub] 07 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 86,
+        "date": "2026-12-07",
+        "published": "2026-12-07T15:00:24Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/ahhLsNlZfoY/hqdefault.jpg",
+        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
       }
     ]
   }

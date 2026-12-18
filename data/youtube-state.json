@@ -1,6 +1,6 @@
 {
-  "quotaDay": "2026-12-17",
-  "dailySearches": 32,
+  "quotaDay": "2026-12-18",
+  "dailySearches": 8,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -27757,8 +27757,62 @@
         "thumbnail": "https://i.ytimg.com/vi/pKvd92RR0sg/hqdefault.jpg",
         "checkedAt": "2026-12-18T05:34:03.775326+00:00"
       }
+    ],
+    "hum-bombay-tailors": [
+      {
+        "id": "6xPzMoQ32Ys",
+        "title": "Bombay Tailors - Last Episode 35 - [ENG SUB] 9th Nov 2026 [ Anika Zulfikar & Ali Ansari ] - HUM TV",
+        "episode": 35,
+        "date": "2026-11-09",
+        "published": "2026-11-09T17:00:07Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/6xPzMoQ32Ys/hqdefault.jpg",
+        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+      }
+    ],
+    "hum-gulbahar": [
+      {
+        "id": "UEEXSMgIApM",
+        "title": "Gulbahar - Last Episode 25 - [ENG SUB] 10th Dec 2026 [ Sanam Saeed, Emmad Irfani & Komal Meer ]",
+        "episode": 25,
+        "date": "2026-12-10",
+        "published": "2026-12-10T16:00:34Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/UEEXSMgIApM/hqdefault.jpg",
+        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+      }
+    ],
+    "hum-khushi": [
+      {
+        "id": "ahhLsNlZfoY",
+        "title": "Khushi - Last Ep 86 [Eng Sub] 07 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
+        "episode": 86,
+        "date": "2026-12-07",
+        "published": "2026-12-07T15:00:24Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/ahhLsNlZfoY/hqdefault.jpg",
+        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+      }
     ]
   },
-  "cursor": 12,
+  "cursor": 16,
   "apiValidated": true
 }
