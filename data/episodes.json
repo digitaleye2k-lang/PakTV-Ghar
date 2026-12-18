@@ -26,14 +26,6 @@
         "date": "2026-12-14"
       },
       {
-        "title": "Lagan Lagi Ep 38 | 14 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 38,
-        "id": "wgTH3hyJhR8",
-        "source": "ARY Digital",
-        "kind": "youtube",
-        "date": "2026-12-14"
-      },
-      {
         "id": "_itpstucQbs",
         "title": "Lagan Lagi Ep 31 | 3 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
         "episode": 31,
@@ -263,6 +255,58 @@
       }
     ]
   },
+  "harpalgeo-khafa": {
+    "episodes": [
+      {
+        "id": "RZrf0VAqKiw",
+        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 40,
+        "date": "2026-12-17",
+        "published": "2026-12-17T21:30:00Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/RZrf0VAqKiw/hqdefault.jpg",
+        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+      },
+      {
+        "id": "4hrWj-AWx0c",
+        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟐 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 40,
+        "date": "2026-12-17",
+        "published": "2026-12-17T20:30:20Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/4hrWj-AWx0c/hqdefault.jpg",
+        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+      },
+      {
+        "id": "2O_qmHLn5HY",
+        "title": "Khafa Episode 40 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 17th Dec 2026 | HAR PAL GEO",
+        "episode": 40,
+        "date": "2026-12-17",
+        "published": "2026-12-17T16:00:25Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/2O_qmHLn5HY/hqdefault.jpg",
+        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+      }
+    ]
+  },
   "harpalgeo-bano": {
     "episodes": [
       {
@@ -412,74 +456,6 @@
         "source": "ARY Digital",
         "kind": "youtube",
         "date": "2026-12-14"
-      }
-    ]
-  },
-  "hum-khushi": {
-    "episodes": [
-      {
-        "id": "OccvLiJMTOI",
-        "title": "Khushi - Episode 82 - [ENG SUB] 03 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
-        "episode": 82,
-        "date": "2026-12-03",
-        "published": "2026-12-03T15:00:00Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/OccvLiJMTOI/hqdefault.jpg",
-        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
-      },
-      {
-        "id": "VhUkzxIUkoc",
-        "title": "Khushi - Episode 81 - [ENG SUB] 02 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
-        "episode": 81,
-        "date": "2026-12-02",
-        "published": "2026-12-02T15:00:21Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/VhUkzxIUkoc/hqdefault.jpg",
-        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
-      },
-      {
-        "id": "ScM-CA1u988",
-        "title": "Khushi - Episode 80 - [ENG SUB] 01 Dec 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
-        "episode": 80,
-        "date": "2026-12-01",
-        "published": "2026-12-01T15:00:04Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/ScM-CA1u988/hqdefault.jpg",
-        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
-      },
-      {
-        "id": "-bzjc7fIJUQ",
-        "title": "Khushi - Episode 79 - [ENG SUB] 30th Nov 2026 [Sumaiyya Bukhsh, Mariam Ejaz, & Arslan Khan] - HUM TV",
-        "episode": 79,
-        "date": "2026-11-30",
-        "published": "2026-11-30T15:00:12Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/-bzjc7fIJUQ/hqdefault.jpg",
-        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
       }
     ]
   },
@@ -10036,26 +10012,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kbJ0_aO-2w0/hqdefault.jpg",
         "checkedAt": "2026-12-06T00:12:36.771798+00:00"
-      }
-    ]
-  },
-  "hum-mohabbat-mukhtasir": {
-    "episodes": [
-      {
-        "id": "N7fdPP5XqUk",
-        "title": "Mohabbat Mukhtasir - Episode 10 - [Eng Sub] 29th Nov 2026 - [ Usama Khan & Madiha Imam ] HUM TV",
-        "episode": 10,
-        "date": "2026-11-29",
-        "published": "2026-11-29T16:00:38Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/N7fdPP5XqUk/hqdefault.jpg",
-        "checkedAt": "2026-12-04T04:30:02.223669+00:00"
       }
     ]
   },
@@ -28139,14 +28095,14 @@
       }
     ]
   },
-  "harpalgeo-khafa": {
+  "harpalgeo-uswa": {
     "episodes": [
       {
-        "id": "RZrf0VAqKiw",
-        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
-        "episode": 40,
-        "date": "2026-12-17",
-        "published": "2026-12-17T21:30:00Z",
+        "id": "txp-YOoDTys",
+        "title": "Uswah Last Episode 61 [Eng Sub] Omer Shahzad - Saniya Shamshad - Haroon Shahid | 23rd November 2026",
+        "episode": 61,
+        "date": "2026-11-23",
+        "published": "2026-11-23T15:00:24Z",
         "source": "Har Pal Geo",
         "channelId": "harpalgeo",
         "sourceType": "youtube_api",
@@ -28154,15 +28110,15 @@
         "embeddable": true,
         "availableGB": true,
         "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/RZrf0VAqKiw/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+        "thumbnail": "https://i.ytimg.com/vi/txp-YOoDTys/hqdefault.jpg",
+        "checkedAt": "2026-12-18T05:34:03.775326+00:00"
       },
       {
-        "id": "4hrWj-AWx0c",
-        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟐 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
-        "episode": 40,
-        "date": "2026-12-17",
-        "published": "2026-12-17T20:30:20Z",
+        "id": "93v_9OBOUwM",
+        "title": "Uswah 2nd Last Episode 60 [Eng Sub] Omer Shahzad - Saniya Shamshad - Haroon Shahid | 22nd Nov 2026",
+        "episode": 60,
+        "date": "2026-11-22",
+        "published": "2026-11-22T15:00:38Z",
         "source": "Har Pal Geo",
         "channelId": "harpalgeo",
         "sourceType": "youtube_api",
@@ -28170,24 +28126,28 @@
         "embeddable": true,
         "availableGB": true,
         "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/4hrWj-AWx0c/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
-      },
+        "thumbnail": "https://i.ytimg.com/vi/93v_9OBOUwM/hqdefault.jpg",
+        "checkedAt": "2026-12-18T05:34:03.775326+00:00"
+      }
+    ]
+  },
+  "hum-aangan": {
+    "episodes": [
       {
-        "id": "2O_qmHLn5HY",
-        "title": "Khafa Episode 40 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 17th Dec 2026 | HAR PAL GEO",
-        "episode": 40,
-        "date": "2026-12-17",
-        "published": "2026-12-17T16:00:25Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
+        "id": "pKvd92RR0sg",
+        "title": "Aangan - Episode 22 - [Eng Sub] 12th Dec 2026 [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
+        "episode": 22,
+        "date": "2026-12-12",
+        "published": "2026-12-12T16:00:18Z",
+        "source": "HUM TV",
+        "channelId": "hum",
         "sourceType": "youtube_api",
         "kind": "youtube",
         "embeddable": true,
         "availableGB": true,
         "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/2O_qmHLn5HY/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+        "thumbnail": "https://i.ytimg.com/vi/pKvd92RR0sg/hqdefault.jpg",
+        "checkedAt": "2026-12-18T05:34:03.775326+00:00"
       }
     ]
   }

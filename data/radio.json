@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:14:14.309856Z",
+  "updatedAt": "2026-12-18T05:34:27.804093Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -202,17 +202,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "47efdce4-809f-4cd3-8e3c-85a2eabce1ef",
-      "name": "Radio One FM 91",
-      "city": "Pakistan",
-      "genre": "islamabad,karachi,lahore,pakistan fm radio,radio one fm91",
-      "stream": "https://cc.vmakerhost.com/proxy/karachi?mp=/stream",
-      "homepage": "https://fm91.com.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "d41946b4-342a-4b9a-b0e5-f86f017980ea",
       "name": "FM 101 Mithi",
       "city": "Sindh",
@@ -265,6 +254,17 @@
       "homepage": "https://www.radio.gov.pk/live-streaming",
       "codec": "MP3",
       "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
+      "name": "Radio Pakistan Multan",
+      "city": "Pakistan",
+      "genre": "🇵🇰",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "codec": "MP3",
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {

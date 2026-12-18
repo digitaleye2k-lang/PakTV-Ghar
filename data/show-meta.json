@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:14:04.057976+05:00",
+  "generatedAt": "2026-12-18T10:34:17.794136+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,6 +17,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 23,
+        "time": "04:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-18"
       }
     },
     "harpalgeo-nashtar": {
@@ -35,6 +42,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 44,
+        "time": "00:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-18"
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
@@ -83,16 +97,23 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 40,
+        "time": "01:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-18"
       }
     },
     "hum-aangan": {
       "poster": "https://humenglish341f88e60e.blob.core.windows.net/humenglish/Hum_Tv/uploads/2026/09/Aangan-500.jpg.jpg",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 15,
-        "id": "5RRWNhZ3LwA",
-        "title": "Aangan - Episode 15 [Eng Sub] - 20th Nov 2026 [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
-        "date": "2026-11-20",
+        "number": 22,
+        "id": "pKvd92RR0sg",
+        "title": "Aangan - Episode 22 - [Eng Sub] 12th Dec 2026 [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
+        "date": "2026-12-12",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
@@ -112,6 +133,13 @@
         "availableGB": false,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 65,
+        "time": "21:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-18"
       }
     },
     "hum-bombay-tailors": {
