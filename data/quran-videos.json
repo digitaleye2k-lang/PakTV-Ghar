@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:58:12.948562+00:00",
+  "generatedAt": "2026-12-18T19:49:57.182582+00:00",
   "sources": [
     {
       "id": "homebased",
@@ -24,6 +24,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "SvlRYo5flmo",
+      "title": "05 - Memorise Juz's names on Fingertips | Juz 21 to 25 | Kids Series | Juz Names memorisation",
+      "channelId": "understand",
+      "channel": "Understand Al-Quran Official",
+      "language": "English / Urdu",
+      "topic": "recitation",
+      "date": "2026-12-18",
+      "source": "publisher YouTube Data API"
+    },
     {
       "id": "3y6vjBKFDK4",
       "title": "04 - Memorise Juz's names on Fingertips | Juz 16 to 20 | Kids Series | Juz Names memorisation",
@@ -76,7 +86,7 @@
     },
     {
       "id": "7zxvU3XF7Sk",
-      "title": "We Stand in Prayer Barely Aware | Deeper Look: Surah Al-Hashr | Nouman Ali Khan",
+      "title": "You Can Carry What a Mountain Cannot | Deeper Look: Surah Al-Hashr | Nouman Ali Khan",
       "channelId": "bayyinah",
       "channel": "Nouman Ali Khan - Official - Bayyinah",
       "language": "English / Urdu",
@@ -1585,6 +1595,6 @@
       "source": "verified official teaching upload"
     }
   ],
-  "count": 156,
+  "count": 157,
   "errors": []
 }
