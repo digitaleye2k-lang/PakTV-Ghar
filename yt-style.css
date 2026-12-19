@@ -121,3 +121,13 @@ html body,html body .app-shell,html body .content-area,html body main#mainConten
 .library-tools .chip,.library-tools .chips button{background:#272727!important;border:0!important;color:#f1f1f1!important;border-radius:8px!important}
 .library-tools .chip.active,.library-tools .chips button.active{background:#f1f1f1!important;color:#0f0f0f!important}
 .series-card,.show-card{background:#181818!important;border:0!important;border-radius:12px!important;box-shadow:none!important}
+
+/* Slim footer: full disclaimer lives on disclaimer.html */
+.legal-footer{background:transparent!important;border:0!important;box-shadow:none!important;padding:24px 16px 90px!important;margin:0!important}
+.legal-footer-inner h2,.legal-footer-inner>p:not(.legal-footer-actions){display:none!important}
+.legal-footer-actions{text-align:center;color:#aaa;font-size:13px}
+.legal-footer-actions a,.legal-footer-actions button{color:#aaa!important;background:none;border:0;font:inherit;cursor:pointer}
+
+/* Today page: neutral cards */
+.schedule-card{background:#1a1a1a!important;border:1px solid #2a2a2a!important;box-shadow:none!important}
+.schedule-artwork,.schedule-artwork-fallback{background:#272727!important;border-color:#333!important}

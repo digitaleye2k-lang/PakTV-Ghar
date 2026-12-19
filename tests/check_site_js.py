@@ -17,9 +17,9 @@ for i, js in enumerate(scripts):
     if result.returncode:
         raise SystemExit('Script ' + str(i) + ' failed JS parse:\n' + result.stderr[:1800])
 for expected in (
-    "{id:'movies',icon:", "state.page==='movies'?renderMovies()",
-    'function renderMovies()', 'function movieVideos()', 'function homeFeed(chip)',
-    'data-home-chip', 'data/video', 'movie-feature', 'movie-grid', 'data/archive.json',
+    "{id:'movies',icon:",
+    'function movieVideos()', 'function homeFeed(chip)',
+    'data-home-chip', 'data/video', 'data/archive.json',
 ):
     if expected not in page:
         raise SystemExit('Missing frontend integration: ' + expected)

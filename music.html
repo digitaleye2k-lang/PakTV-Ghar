@@ -1,78 +1,98 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#123b35">
-<meta name="description" content="PakTV Ghar Music — Pakistani classics, qawwali, ghazals, folk, pop, rock, jazz fusion, hip-hop and DJ-curated YouTube playlists.">
-<title>Music & DJ Studio | PakTV Ghar</title>
-<link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./music.css"><link rel="stylesheet" href="./dj-studio.css?v=carousel8">
-<link rel="stylesheet" href="./ads-standalone.css">
-<link rel="stylesheet" href="./cookie-consent.css">
-<link rel="stylesheet" href="./dj-visuals.css?v=2"><link rel="stylesheet" href="./pkg-originals.css?v=3">
-<link rel="stylesheet" href="./yt-music.css"></head><body data-paktv-auto-ads="yes">
-<a class="skip" href="#musicContent">Skip to music</a>
-<header class="music-nav"><a class="music-brand" href="./index.html">PakTV <strong>Ghar</strong><span>♪ MUSIC</span></a>
-<nav aria-label="Website navigation"><a href="./index.html">Home</a><a href="./movies.html">Movies</a><a href="./dramas.html">TV Shows</a><a href="./comedy.html">Comedy</a><a href="./news.html">News</a><a href="https://retroworld.eu.cc/" target="_blank" rel="noopener noreferrer">🎮 Games</a></nav></header>
-<main id="musicContent">
-<section class="music-hero">
-<div class="hero-copy"><p class="eyebrow">PAKTV GHAR PRESENTS · DESI DJ LOUNGE</p>
-<h1>Pakistan's <em>Soundtrack.</em></h1><p>From timeless classics and soulful ghazals to qawwali, folk, indie, rock, jazz fusion and Urdu rap. Explore real releases from original Pakistani artists and music publishers.</p>
-<div class="hero-badges"><span>🎧 Original music videos</span><span>💚 Curated DJ playlists</span><span>🔁 Updated from official channels</span></div>
-<a class="primary" href="#musicTabs">Explore Music ↓</a></div>
-<div class="hero-disc" aria-hidden="true"><div class="disc-ring"><span>♪</span></div><div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="turntable-caption">THE DESI DJ DECK</span></div>
-</section>
-<nav class="music-subtabs" id="musicTabs" aria-label="Music sections"><a href="#music" data-music-tab="music" aria-current="page">🎵 Music</a><a href="#radio" data-music-tab="radio">📻 Radio Stations</a><a href="#djs" data-music-tab="djs">🎧 Virtual DJs</a><a href="#originals" data-music-tab="originals">⭐ PKG Originals</a></nav>
-<div id="originals" class="music-tab-panel" data-panel="originals" hidden><section class="pkg-originals section-wrap" aria-labelledby="pkgOriginalsTitle"><div class="pkg-originals-intro"><span class="eyebrow">⭐ EXCLUSIVELY AT PAKTV GHAR</span><h2 id="pkgOriginalsTitle">PKG Originals <span lang="ur">اصل نغمے</span></h2><p>Our own collection of original Urdu and Pakistani-inspired music. From soulful qawwali and ghazals to heartfelt melodies and upbeat rhythms, explore a different sound of PakTV Ghar.</p><span class="pkg-originals-count">8 playable originals · 3 new recordings awaiting upload</span></div><div class="pkg-originals-deck"><div class="pkg-originals-host"><video id="pkgOriginalDjVideo" muted playsinline loop preload="metadata" poster="" aria-label="PKG Originals DJ host video"><source src="./assets/Djs/PKG-Originals-DJ.mp4?v=c2c51cb5" type="video/mp4"></video><div class="pkg-originals-host-fallback" id="pkgOriginalDjFallback"><span>🎙️</span><strong>PKG Originals DJ</strong><small>Your host for original songs</small></div><span class="pkg-originals-host-label">🎧 PKG ORIGINALS DJ</span></div><div class="pkg-originals-player"><span class="eyebrow">NOW PLAYING · PKG ORIGINALS</span><h3 id="pkgOriginalTitle">Choose an original song</h3><p id="pkgOriginalArtist">PakTV Ghar Originals</p><audio id="pkgOriginalAudio" preload="none" aria-label="PKG Originals audio player"></audio><div class="pkg-originals-controls"><button type="button" id="pkgOriginalPrevious" aria-label="Previous original song">⏮</button><button type="button" id="pkgOriginalPlay" aria-label="Play or pause original song">▶ Play</button><button type="button" id="pkgOriginalNext" aria-label="Next original song">⏭</button><button type="button" id="pkgOriginalShuffle" aria-pressed="false">🔀 Shuffle off</button></div><label class="pkg-originals-volume">Volume <input id="pkgOriginalVolume" type="range" min="0" max="100" value="55" aria-label="Original music volume"></label><p id="pkgOriginalStatus" role="status">Select a track to start listening. Nothing plays automatically.</p></div></div><div class="pkg-originals-list-header"><h3>Original song collection</h3><p>Play your favourite, or enjoy the songs in sequence.</p></div><div id="pkgOriginalTracks" class="pkg-originals-tracks"></div><p class="pkg-originals-rights"></p></section></div><div id="radio" class="music-tab-panel" data-panel="radio" hidden>
-<section class="radio-studio section-wrap" id="pakistanRadio" aria-labelledby="radioHeading"><div class="dj-visual-controls" aria-label="Ambient animation settings"><label class="dj-visual-toggle"><input type="checkbox" class="dj-visual-enabled"> Gentle visuals</label><label>Style <select class="dj-visual-style" aria-label="Visual style"><option value="glow">Soft glow</option><option value="waves">Slow waves</option><option value="stars">Floating lights</option><option value="bars">Spectrum bars</option><option value="rings">Pulse rings</option><option value="particles">Particles</option><option value="aurora">Aurora</option></select></label></div>
- <div class="section-head"><div><span class="eyebrow">📡 ON AIR FROM PAKISTAN</span>
- <h2 id="radioHeading">Pakistan Live Radio</h2>
- <p>Explore free-to-listen Pakistani radio streams and official stations. No sound plays until you press Listen.</p></div>
- <span class="section-pill">🔴 LIVE STATIONS</span></div>
- <div class="radio-console">
-  <div class="radio-now"><div class="radio-light" aria-hidden="true">📻</div><div class="radio-now-info">
-   <span class="eyebrow">THE DESI RADIO DIAL</span><h3 id="radioNowTitle">Choose a station</h3>
-   <p id="radioNowDetail">FM music, talk, culture and local broadcasts from Pakistan.</p></div></div>
-  <div class="radio-audio-control">
-   <audio id="radioAudio" controls preload="none" aria-label="Live Pakistan radio stream"></audio>
-   <button type="button" id="radioStop" disabled>■ Stop radio</button>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08090e">
+  <!-- AdSense site ownership verification; vendor script only loads after Google Ads consent. -->
+  <meta name="google-adsense-account" content="ca-pub-7935805760564580">
+  <meta name="description" content="Official Pakistani drama programmes and episodes.">
+  <title>Music | PakTV Ghar — پاک ٹی وی گھر</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./site-main.css?v=story1">
+
+
+  <link rel="stylesheet" href="./cinema.css">
+  <link rel="stylesheet" href="./drama-ambience.css?v=3">
+  <link rel="stylesheet" href="./spotlight.css">
+  <link rel="stylesheet" href="./movies.css">
+  <link rel="stylesheet" href="./cookie-consent.css">
+  <link rel="stylesheet" href="./paktv-green.css">
+  <link rel="stylesheet" href="./ratings.css">
+  <link rel="stylesheet" href="./yt-style.css?v=3">
+</head>
+<body data-main-page="music">
+<div class="app-shell">
+  <aside class="sidebar" aria-label="Main navigation">
+    <a href="./index.html" class="brand" id="brandLink" aria-label="PakTV Ghar home">
+      <span class="brand-icon" aria-hidden="true">▶</span>
+      <span><strong>PakTV <em>Ghar</em></strong><small lang="ur">پاک ٹی وی گھر</small></span>
+    </a>
+    <div class="sidebar-label">YOUR ENTERTAINMENT</div>
+    <nav class="main-nav" id="sideNav"></nav>
+  </aside>
+
+  <div class="content-area">
+    <header class="topbar" aria-label="Search and account preferences">
+      <a href="#home" class="mobile-brand" aria-label="PakTV Ghar home"><span class="brand-icon" aria-hidden="true">▶</span><strong>PakTV <em>Ghar</em></strong></a>
+      <div class="topbar-search">
+        <label class="search-shell" for="searchInput">
+          <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></span>
+          <input id="searchInput" type="search" autocomplete="off" aria-label="Search Pakistani dramas, movies, news, shows or YouTubers" placeholder="Search dramas, movies, videos & more..." />
+          <span class="search-shortcut" aria-hidden="true">/</span>
+        </label>
+      </div>
+      <div class="topbar-actions" role="group" aria-label="Quick settings">
+        <button type="button" class="header-action header-privacy" data-privacy-settings aria-label="Manage privacy and cookie settings" title="Privacy &amp; cookies">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span class="header-action-label">Privacy</span>
+        </button>
+        <button type="button" id="languageButton" class="header-action header-language" aria-label="Change language between English and Urdu" title="Switch language">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+          <span class="header-action-label">EN / اردو</span>
+        </button>
+      </div>
+    </header>
+    <main id="mainContent" tabindex="-1"></main>
+    <footer class="site-footer legal-footer" aria-label="Copyright and content disclaimer">
+      <div class="legal-footer-inner">
+        <h2>Copyright &amp; Content Disclaimer</h2>
+        <p>PakTV Ghar is an independent programme directory. <strong>We do not host, upload or store TV shows or video files on our servers.</strong> Videos are linked to or embedded from third-party services, including their original broadcasters and YouTube channels. Content, trademarks and related rights belong to their respective owners. We are not affiliated with or endorsed by those channels or platforms.</p>
+        <p>Explore our other website: <a href="https://retroworld.eu.cc/" target="_blank" rel="noopener noreferrer">RetroWorld ↗</a></p>
+        <p class="legal-footer-actions"><a href="./disclaimer.html">Copyright disclaimer ↗</a> &nbsp;·&nbsp; <a href="./privacy.html">Privacy &amp; Cookies Policy ↗</a> &nbsp;·&nbsp; <button type="button" class="cookie-settings-footer" data-privacy-settings>Cookie settings</button></p>
+      </div>
+    </footer>
   </div>
-  <p id="radioPlayerStatus" role="status" class="radio-player-status">Tap a station to listen. Streaming availability depends on the broadcaster and your location.</p>
- </div>
- <div class="radio-filter-bar"><label for="radioSearch">Find a radio station</label>
-  <input id="radioSearch" type="search" placeholder="FM 101, Lahore, Karachi, folk..." autocomplete="off">
-  <span id="radioCount" aria-live="polite">Checking stations…</span></div>
- <div id="radioStations" class="radio-grid" aria-live="polite"></div>
- <p id="radioStatus" role="status" class="radio-status">Checking the latest Pakistani radio directory…</p>
- <p class="radio-note">Radio programmes are provided by independent stations. The stream directory is community-maintained, may be temporarily offline or blocked by the broadcaster, and is not part of the DJ song playlists. <a href="https://www.radio.gov.pk/live-streaming" rel="noopener noreferrer" target="_blank">Official Radio Pakistan channels ↗</a></p>
-</section>
 </div>
-<div id="music" class="music-tab-panel" data-panel="music">
-<section class="studio" aria-label="Music player and queue">
-<div class="studio-main"><div class="dj-visual-controls" aria-label="Ambient animation settings"><label class="dj-visual-toggle"><input type="checkbox" class="dj-visual-enabled"> Gentle visuals</label><label>Style <select class="dj-visual-style" aria-label="Visual style"><option value="glow">Soft glow</option><option value="waves">Slow waves</option><option value="stars">Floating lights</option><option value="bars">Spectrum bars</option><option value="rings">Pulse rings</option><option value="particles">Particles</option><option value="aurora">Aurora</option></select></label></div><div class="studio-label"><span class="pulse"></span> <span id="djStatus">DJ DECK · READY</span></div>
-<h2 id="nowTitle">Choose your next favourite</h2><p id="nowArtist">Pick a genre, playlist, or song below.</p>
-<div id="musicPlayer" class="music-player"><div class="deck-placeholder"><span aria-hidden="true">🎶</span><p>Press Play on a track to start listening</p></div></div>
-<div class="player-controls"><button id="playerPrevious" type="button" disabled aria-label="Previous track">⏮ Previous</button><button id="playerNext" type="button" disabled aria-label="Next track">Next ⏭</button><button id="playerShuffle" type="button" aria-pressed="false">🔀 Shuffle off</button><a id="openTrack" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" hidden>Open this video ↗</a></div>
-<p class="player-note">Tracks remain on the artists' original YouTube channels. Playback and country availability are controlled by each publisher. Playing a song connects to YouTube.</p></div>
-<aside class="dj-queue" aria-labelledby="djQueueTitle"><div class="dj-queue-head"><span class="eyebrow">YOUR DJ QUEUE</span><h3 id="djQueueTitle">Up next</h3><span id="queueCount">No songs queued</span></div><ol id="queueList" aria-live="polite"></ol></aside>
-</section>
+
+<nav class="mobile-tabs" id="mobileNav" aria-label="Mobile navigation"></nav>
+
+<div class="player-overlay" id="playerOverlay" hidden>
+  <div class="player-backdrop" data-close="1"></div>
+  <section class="player-panel" role="dialog" aria-modal="true" aria-labelledby="playerTitle">
+    <div class="player-toolbar"><span class="eyebrow">NOW WATCHING <span class="live-dot">●</span> ORIGINAL YOUTUBE VIDEO</span><button type="button" class="close-player" id="closePlayer" aria-label="Close video player">✕ <span>Close</span></button></div>
+    <div class="drama-ambience" aria-hidden="true"><div class="drama-ambience-track"><span class="drama-ambience-kicker">NOW SHOWING</span><span class="drama-ambience-title" id="dramaGlowTitle">Pakistani Drama</span></div><div class="drama-ambience-track"><span class="drama-ambience-kicker">ON AIR FROM</span><span class="drama-ambience-channel" id="dramaGlowChannel">PakTV Ghar</span></div></div>
+    <div class="video-box" id="videoBox"></div>
+    <div class="player-details">
+      <div><div class="player-source" id="playerSource"></div><h2 id="playerTitle"></h2><p id="playerSubtitle"></p></div>
+      <div class="player-actions"><button class="action-button" id="playerFav" type="button">♡ Save</button><a class="action-button primary-action" id="openYouTube" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">↗ Open on YouTube</a></div>
+    </div>
+    <div id="playbackNotice" class="playback-notice" hidden role="status"></div>
+  </section>
 </div>
-<div id="djs" class="music-tab-panel" data-panel="djs" hidden>
-<section class="virtual-dj-section section-wrap" aria-labelledby="virtualDJHeading"><div class="section-head"><div><span class="eyebrow">THE PAKTV GHAR VIRTUAL DJ CREW</span><h2 id="virtualDJHeading">Meet your five DJs.</h2><p>Each DJ curates up to 10 tracks from the available verified artist uploads. Select a set to send it to the music deck.</p></div></div><div id="virtualDJCards" class="virtual-dj-cards"></div><p id="virtualDJStatus" class="music-status" role="status"></p></section>
-<section id="djSets" class="section-wrap" aria-labelledby="setHeading"><div class="section-head"><div><span class="eyebrow">PAKTV GHAR DJ SELECTS</span><h2 id="setHeading">Pick your mood.</h2><p>Editorial music sets assembled from the available, identified publisher tracks—no fabricated songs.</p></div><span class="section-pill">🎛️ DJ CURATED</span></div><div id="playlistCards" class="dj-sets"></div></section>
-</div>
-<div class="music-tab-panel" data-panel="catalogue" data-parent-tab="music">
-<section class="section-wrap" aria-labelledby="genreTitle"><div class="section-head"><div><span class="eyebrow">FROM GOLDEN ERA TO NEW SCHOOL</span><h2 id="genreTitle">Choose your sound.</h2><p>Browse Pakistani indie music, acoustic performances and covers alongside classic genres. Tags are best-effort based on publisher and release metadata.</p></div></div>
-<div id="genreFilters" class="genres" role="group" aria-label="Filter music by genre"></div>
-<div class="catalogue-top"><h3 id="musicResultTitle">Latest Pakistani music</h3><label class="music-search">Find a song or artist <input id="musicSearch" type="search" placeholder="Song, artist or title..." autocomplete="off"></label></div>
-<div id="musicGrid" class="music-grid" aria-live="polite"></div>
-<p id="musicStatus" class="music-status" role="status">Checking the Pakistani music archive…</p>
-<button id="showMoreMusic" class="load-more" type="button" hidden>Show more music ↓</button>
-</section>
-</div>
-<div class="music-outro"><span aria-hidden="true">💿</span><div><h2>Keep the music playing.</h2><p>Explore the full PakTV Ghar entertainment world—films, dramas and sports.</p></div><a href="./index.html">Back to PakTV Ghar →</a></div>
-</main>
-<footer><span>PakTV Ghar Music · The Desi DJ Lounge</span><span>Curated listening · original artists keep their YouTube views</span><a href="./privacy.html">Privacy</a><a href="./index.html">Home</a><button class="cookie-settings-footer" type="button" data-privacy-settings>Cookie &amp; ad settings</button>
-</footer>
-<script src="./music.js?v=catalog2" defer></script><script src="./pkg-originals.js?v=3" defer></script><script src="./dj-studio.js?v=originals9" defer></script>
-<script src="./radio.js" defer></script><script src="./dj-visuals.js?v=2" defer></script>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- GitHub Pages: live listings are refreshed periodically by GitHub Actions; no Python web server is needed. -->
+<script src="./site-catalog.js"></script>
+<script src="./site-app.js?v=quran1"></script>
+<script src="./drama-ambience.js?v=3" defer></script>
+
+
 <script src="./cookie-consent.js?v=adsense3" defer></script>
-</body></html>
+<script src="./community-config.js" defer></script>
+<script src="./ratings.js" defer></script>
+</body>
+</html>

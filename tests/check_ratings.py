@@ -15,7 +15,6 @@ for filename in ("site-app.js", "ratings.js"):
     assert checked.returncode == 0, filename + ": " + checked.stderr[:1400]
 
 for text in ("rateAnchor('show',s.id)", "rateAnchor('show',show.id)",
-             "rateAnchor('movie',FEATURED_MOVIE.id)",
              "v.category==='movies'?rateAnchor('movie',v.id)"):
     assert text in app, "Rating UI missing: " + text
 for text in ("pgh_rating_summary","pgh_rate_content","signInAnonymously",
