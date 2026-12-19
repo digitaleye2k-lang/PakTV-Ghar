@@ -70,7 +70,7 @@ def main():
             print('Dailymotion', username, 'failed:', exc, file=sys.stderr)
     cutoff = (datetime.now(timezone.utc) - timedelta(days=RETENTION_DAYS)).strftime('%Y-%m-%dT%H:%M:%SZ')
     merged = {v['id']: v for v in old if v.get('published', '') >= cutoff}
-    merged.update({v['id']: v for v in fresh})
+    merged.update({v['id']: v for v in fresh if v['published'] >= cutoff})
     per, out = {}, []
     for v in sorted(merged.values(), key=lambda v: v['published'], reverse=True):
         per[v['channelId']] = per.get(v['channelId'], 0) + 1
