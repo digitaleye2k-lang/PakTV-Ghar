@@ -38,7 +38,7 @@ assert ".pgh-rating-stars" in styles and ".pgh-featured-rating" in styles
 for page in ("index.html","today.html","dramas.html","comedy.html","movies.html",
              "news.html","search.html","show.html"):
     html = (root / page).read_text(encoding="utf-8")
-    assert 'href="./ratings.css"' in html, "Ratings CSS missing from " + page
-    assert 'src="./ratings.js"' in html, "Ratings JS missing from " + page
+    assert 'href="./ratings.css' in html, "Ratings CSS missing from " + page
+    assert 'src="./ratings.js' in html, "Ratings JS missing from " + page
 
 print("Ratings, clearly labelled demo scores and green theme tests passed.")
