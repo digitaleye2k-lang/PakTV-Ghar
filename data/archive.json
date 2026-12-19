@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T21:39:18.579663+00:00",
+  "generatedAt": "2026-12-19T21:49:29.323566+00:00",
   "dateTimezone": "UTC",
-  "cursor": 18,
-  "musicCursor": 12,
+  "cursor": 24,
+  "musicCursor": 0,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -302,42 +302,42 @@
       "uploadsId": "UUZMKZS3L9GfhcFkMyBRoVFg",
       "handle": "kidslandofficial",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-18T12:57:53.370863+00:00"
+      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
     },
     "kidsmadani": {
       "youtubeId": "UCsNSt0fxMniSH9XHaNneZfw",
       "uploadsId": "UUsNSt0fxMniSH9XHaNneZfw",
       "handle": "kidsmadanichannel",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-18T12:57:53.370863+00:00"
+      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
     },
     "salamkids": {
       "youtubeId": "UC_4moTH4Pmatx5ogzCLxUtA",
       "uploadsId": "UU_4moTH4Pmatx5ogzCLxUtA",
       "handle": "salamkidstvofficial",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-18T12:57:53.370863+00:00"
+      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
     },
     "urdukidsstudio": {
       "youtubeId": "UCxqHh4UJsNqiwk_aaMI9HBg",
       "uploadsId": "UUxqHh4UJsNqiwk_aaMI9HBg",
       "handle": "urdukidsstudio",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-18T12:57:53.370863+00:00"
+      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
     },
     "shirazi": {
       "youtubeId": "UC8YddK8DXYyry_LWY4NksgA",
       "uploadsId": "UU8YddK8DXYyry_LWY4NksgA",
       "handle": "shirazi786",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-18T12:57:53.370863+00:00"
+      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
     },
     "haimparishay": {
       "youtubeId": "UC6jgnXHUJ4eDjrvHJNtAUYg",
       "uploadsId": "UU6jgnXHUJ4eDjrvHJNtAUYg",
       "handle": "HaimParishayKhan",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-18T19:49:23.905478+00:00"
+      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
     },
     "waggleworkshop": {
       "youtubeId": "UCDf7-AujhJJkMF1Cg5iT-Pw",
@@ -428,14 +428,14 @@
       "uploadsId": "UUaQvtCweOs1RpgFIO3-ezMA",
       "handle": "hasanraheem",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-19T21:39:18.579663+00:00"
+      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
     },
     "natashabaig": {
       "youtubeId": "UCfoMcYBhl7LM23G6tziMEYw",
       "uploadsId": "UUfoMcYBhl7LM23G6tziMEYw",
       "handle": "NatashaBaigOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-19T21:39:18.579663+00:00"
+      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
     }
   },
   "videos": [
@@ -3752,6 +3752,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "LN4omy2OtQs",
+      "title": "Quaid Ki Kahani, Dadi Amma Ki Zubani | Episode 04 | London #QuaideAzam #Quaid150 #QuaidKiKahani",
+      "channel": "Salam Kids TV",
+      "channelId": "salamkids",
+      "youtubeChannelId": "UC_4moTH4Pmatx5ogzCLxUtA",
+      "category": "kids",
+      "genre": "Rhymes & poems",
+      "date": "2026-12-19",
+      "published": "2026-12-19T12:23:16Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 178,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/LN4omy2OtQs/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
       "id": "OtbFNSuBj38",
       "title": "Co-Chairman Of Khaleej Times Meets Chief Minister Of Punjab | Dawn Headlines 5 PM",
       "channel": "Dawn News",
@@ -3803,6 +3821,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/U60QZWKd4Jc/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "6w4MiFyCfHk",
+      "title": "Quaid Ki Kahani, Dadi Amma Ki Zubani | Episode 03 | Nai Zindagi Ki Tayyari",
+      "channel": "Salam Kids TV",
+      "channelId": "salamkids",
+      "youtubeChannelId": "UC_4moTH4Pmatx5ogzCLxUtA",
+      "category": "kids",
+      "genre": "Rhymes & poems",
+      "date": "2026-12-19",
+      "published": "2026-12-19T12:15:47Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 143,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/6w4MiFyCfHk/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -66266,42 +66302,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "R7ekNQk2jz0",
-      "title": "Village Style Chicken Pulao With Mix Vegetables | Aloo Matar Gajar Ghobi Ka Mazedar Pulao",
-      "channel": "Village Food Secrets",
-      "channelId": "villagefood",
-      "youtubeChannelId": "UCQexaAjPn3-1MCE4DmBK3Tg",
-      "category": "vloggers",
-      "genre": "Food & recipes",
-      "date": "2026-11-25",
-      "published": "2026-11-25T10:52:41Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 485,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/R7ekNQk2jz0/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "B_ERKNnk2LY",
-      "title": "Pakistan me corruption ki taraqqi ke waiqiyat, Rishwat nizam ka hissa?",
-      "channel": "Geo Classics",
-      "channelId": "geoclassics",
-      "youtubeChannelId": "UCLUfX9--VscMEKnIE6thhbg",
-      "category": "comedy",
-      "genre": "Comedy & satire",
-      "date": "2026-11-25",
-      "published": "2026-11-25T10:30:24Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 583,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/B_ERKNnk2LY/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "u7eXcP2Kgno",
       "title": "96: ORIGINS - Talha Anjum - Troublesome 96'",
       "channel": "Talha Anjum",
@@ -79640,6 +79640,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable",
+  "lastError": "Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
