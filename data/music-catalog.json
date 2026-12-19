@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T21:17:39.807971+00:00",
+  "generatedAt": "2026-12-19T21:20:18.729100+00:00",
   "source": "verified_publisher_uploads_and_official_starters",
-  "count": 739,
+  "count": 741,
   "publishers": {
     "natashabaig": 102,
     "emipakistan": 259,
@@ -9,7 +9,7 @@
     "talhaanjum": 69,
     "abdulhannan": 38,
     "hasanraheem": 66,
-    "bayaan": 30,
+    "bayaan": 32,
     "youngstunners": 41,
     "jaubi": 3,
     "sajjadali": 1
@@ -8859,6 +8859,18 @@
       "durationSeconds": 188
     },
     {
+      "id": "mzASNgboXc8",
+      "title": "Bayaan - Farda (Official Video)",
+      "channel": "Bayaan",
+      "channelId": "bayaan",
+      "category": "music",
+      "genre": "Indie & Alternative",
+      "published": "2015-12-06T15:35:46Z",
+      "date": "2015-12-06",
+      "embeddable": true,
+      "durationSeconds": 271
+    },
+    {
       "id": "a18py61_F_w",
       "title": "Tajdar-e-Haram · Atif Aslam · Coke Studio Season 8",
       "channel": "Coke Studio Pakistan",
@@ -8868,6 +8880,18 @@
       "published": "2015-08-15T00:00:00Z",
       "date": "2015-08-15",
       "embeddable": true
+    },
+    {
+      "id": "umsrQSA2iOM",
+      "title": "Bayaan - Nahin Milta (Official Video)",
+      "channel": "Bayaan",
+      "channelId": "bayaan",
+      "category": "music",
+      "genre": "Indie & Alternative",
+      "published": "2015-05-17T08:02:58Z",
+      "date": "2015-05-17",
+      "embeddable": true,
+      "durationSeconds": 303
     },
     {
       "id": "FkLFz2RzRhQ",
