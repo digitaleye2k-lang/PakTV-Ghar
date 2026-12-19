@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T21:20:08.119398+00:00",
+  "generatedAt": "2026-12-19T21:27:34.009499+00:00",
   "dateTimezone": "UTC",
-  "cursor": 72,
-  "musicCursor": 12,
+  "cursor": 2,
+  "musicCursor": 0,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -183,14 +183,14 @@
       "uploadsId": "UUMhx-uS3O-G_6_lTrYmDKLw",
       "handle": "RubyKaKitchen",
       "checkedAt": "2026-10-12T17:34:39.493333+00:00",
-      "lastFetchedAt": "2026-12-17T17:57:13.970710+00:00"
+      "lastFetchedAt": "2026-12-19T21:27:34.009499+00:00"
     },
     "ijazfood": {
       "youtubeId": "UCc1BSASBDsE_XYOTxD9SNmA",
       "uploadsId": "UUc1BSASBDsE_XYOTxD9SNmA",
       "handle": "IjazAnsariFoodSecrets",
       "checkedAt": "2026-10-12T17:34:39.493333+00:00",
-      "lastFetchedAt": "2026-12-17T17:57:13.970710+00:00"
+      "lastFetchedAt": "2026-12-19T21:27:34.009499+00:00"
     },
     "greentv": {
       "youtubeId": "UCF2ltLX1dnPa6-L1paPaMzw",
@@ -372,7 +372,7 @@
       "uploadsId": "UUM1VesJtJ9vTXcMLLr_FfdQ",
       "handle": "cokestudio",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-19T21:17:20.995469+00:00"
+      "lastFetchedAt": "2026-12-19T21:27:34.009499+00:00"
     },
     "emipakistan": {
       "youtubeId": "UC52h_LCatoUs6ycLjT9V8bQ",
@@ -428,14 +428,14 @@
       "uploadsId": "UUaQvtCweOs1RpgFIO3-ezMA",
       "handle": "hasanraheem",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-19T21:05:45.297698+00:00"
+      "lastFetchedAt": "2026-12-19T21:27:34.009499+00:00"
     },
     "natashabaig": {
       "youtubeId": "UCfoMcYBhl7LM23G6tziMEYw",
       "uploadsId": "UUfoMcYBhl7LM23G6tziMEYw",
       "handle": "NatashaBaigOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-19T21:05:45.297698+00:00"
+      "lastFetchedAt": "2026-12-19T21:27:34.009499+00:00"
     }
   },
   "videos": [
@@ -6992,6 +6992,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "NZEfTcRzcxk",
+      "title": "Gajar Ka Halwa Recipe By ijaz Ansari | Bakery Style Gajar Ka Halwa Banana ka tarika |",
+      "channel": "Ijaz Ansari Food Secrets",
+      "channelId": "ijazfood",
+      "youtubeChannelId": "UCc1BSASBDsE_XYOTxD9SNmA",
+      "category": "vloggers",
+      "genre": "Food & recipes",
+      "date": "2026-12-19",
+      "published": "2026-12-19T02:00:32Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 355,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/NZEfTcRzcxk/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
       "id": "2oF7mmpsUdo",
       "title": "7 AM Latest News Headlines #breakingnews #latestnews #headlines #newsheadlines #shorts",
       "channel": "ARY News",
@@ -12284,6 +12302,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "5Wyu7fHYc4U",
+      "title": "Nashtha Tayar Hai! Afghani Nashta Recipe in Urdu Hindi - RKK",
+      "channel": "Ruby Ka Kitchen",
+      "channelId": "ruby",
+      "youtubeChannelId": "UCMhx-uS3O-G_6_lTrYmDKLw",
+      "category": "vloggers",
+      "genre": "Food & recipes",
+      "date": "2026-12-18",
+      "published": "2026-12-18T10:15:10Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 410,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/5Wyu7fHYc4U/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
       "id": "KvWUdwJXCaw",
       "title": "Itni Aasaan Maut Nahi Dunga Tum Dono Ko!! | Raja London Ka | Express TV",
       "channel": "Express TV",
@@ -12785,6 +12821,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/7WnQz7Km-gY/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "Xnqgg8bcrbs",
+      "title": "Chicken Soup Recipe By ijaz Ansari | Restaurant Style Chicken Soup Banana ka tarika |",
+      "channel": "Ijaz Ansari Food Secrets",
+      "channelId": "ijazfood",
+      "youtubeChannelId": "UCc1BSASBDsE_XYOTxD9SNmA",
+      "category": "vloggers",
+      "genre": "Food & recipes",
+      "date": "2026-12-18",
+      "published": "2026-12-18T02:00:25Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 512,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/Xnqgg8bcrbs/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -66248,60 +66302,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "_NKs6vDb8f8",
-      "title": "We Must Develop Our Local Coaches and Broaden Our Mindset! |  Experts | A Sports",
-      "channel": "A Sports",
-      "channelId": "asports",
-      "youtubeChannelId": "UCCLdGxMC4fwkaQ4AIcL7Z8w",
-      "category": "sports",
-      "genre": "Sports TV & news",
-      "date": "2026-11-25",
-      "published": "2026-11-25T10:30:18Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 138,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/_NKs6vDb8f8/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "hmUxblNEn0s",
-      "title": "Atif Aslam apna phone number kyu badalty hain #atifaslam #nadiakhan #morningshow #shorts",
-      "channel": "Geo Classics",
-      "channelId": "geoclassics",
-      "youtubeChannelId": "UCLUfX9--VscMEKnIE6thhbg",
-      "category": "comedy",
-      "genre": "Comedy & satire",
-      "date": "2026-11-25",
-      "published": "2026-11-25T10:00:17Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 141,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/hmUxblNEn0s/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "Fw55K22Q-O0",
-      "title": "Barbarossa S01 | Promo | PTV Home",
-      "channel": "PTV Home",
-      "channelId": "ptvhome",
-      "youtubeChannelId": "UCMfwlaPLGMn44BKvHv15yzA",
-      "category": "dramas",
-      "genre": "Classic & family dramas",
-      "date": "2026-11-25",
-      "published": "2026-11-25T10:00:09Z",
-      "description": "Witness an epic tale of bravery, ambition, and adventure! ⚔️🔥 **Barbarossa Season 1** brings you thrilling battles, powerful rivalries, and a gripping journey through history. Tune in every Tuesday and Thursday at 7:00 PM, only on PTV Home.",
-      "durationSeconds": 111,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/Fw55K22Q-O0/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "u7eXcP2Kgno",
       "title": "96: ORIGINS - Talha Anjum - Troublesome 96'",
       "channel": "Talha Anjum",
@@ -79640,6 +79640,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Asad Toor: channel unavailable; Siddique Jaan: channel unavailable",
+  "lastError": "Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable; HUM TV Comedy: channel unavailable; Mazaaq Raat: channel unavailable; NESCAFÉ Basement: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
