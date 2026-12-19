@@ -138,6 +138,7 @@ const NAV = [
  {id:'movies',icon:'🎞️',en:'Movies',ur:'فلمیں'},
  {id:'comedy',icon:'😄',en:'Comedy',ur:'مزاح'},
  {id:'music',icon:'🎵',en:'Music',ur:'موسیقی',href:'./music.html'},
+ {id:'sports',icon:'🏏',en:'Sports',ur:'کھیل'},
  {id:'news',icon:'📡',en:'News',ur:'خبریں'},
  {id:'games',icon:'🎮',en:'Games',ur:'گیمز',href:'https://retroworld.eu.cc/',external:true}
 ];
@@ -153,7 +154,7 @@ const thumb=id=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`
 const fromChannel=id=>CHANNELS.find(c=>c.id===id);
 const catVideos=cat=>uniqueVideos([...state.archiveVideos,...state.feed,...SEED_VIDEOS].filter(v=>!cat||v.category===cat)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''));
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!/^[\w-]{11}$/.test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={home:'./index.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={home:'./index.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -268,9 +269,9 @@ function balancedRecent(items,limit=8){
   }
   return chosen;
 }
-const HOME_CHIPS=[['all','All'],['dramas','TV Shows'],['movies','Movies'],['comedy','Comedy'],['music','Music'],['news','News']];
+const HOME_CHIPS=[['all','All'],['dramas','TV Shows'],['movies','Movies'],['comedy','Comedy'],['music','Music'],['sports','Sports'],['news','News']];
 function homeFeed(chip){
-  const lists=chip==='all'?['dramas','movies','comedy','music','news']:[chip];
+  const lists=chip==='all'?['dramas','movies','comedy','music','sports','news']:[chip];
   const per=lists.map(cat=>cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false));
   const out=[],seen=new Set();
   for(let i=0;out.length<60;i++){
@@ -697,45 +698,78 @@ document.addEventListener('click',e=>{
 });
 
 state.page=locationPage();bindEvents();setInterval(()=>{if(state.currentVideo&&state.ytPlayer)saveWatchPosition()},15000);paint();if(state.page==='dashboard'&&location.hash==='#myFavourites')requestAnimationFrame(()=>el('myFavourites')?.scrollIntoView({block:'start'}));refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery();if(state.page==='show')loadEpisodes(0);setInterval(()=>{refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery()},15*60*1000);
-/* YouTube-style watch page extras: like/dislike, comments, up next (stored on this device) */
+/* YouTube-style watch page extras: shared likes/dislikes and comments via Supabase, plus up next */
 (function(){
-  const votes=()=>safeGet('pgh_votes',{})||{}, allComments=()=>safeGet('pgh_comments',{})||{};
-  function renderComments(id){
-    const list=(allComments()[id]||[]);
-    el('commentsHead').textContent=list.length+(list.length===1?' Comment':' Comments');
-    el('commentList').innerHTML=list.map(c=>'<div class="comment"><div class="comment-avatar">'+escapeHTML((c.n||'A')[0].toUpperCase())+'</div><div><b>'+escapeHTML(c.n||'Anonymous')+'</b> <span>'+escapeHTML(c.d)+'</span><p>'+escapeHTML(c.t)+'</p></div></div>').join('');
+  let dbPromise=null,social=null;
+  function getDb(){
+    if(dbPromise)return dbPromise;
+    dbPromise=(async()=>{
+      const cfg=window.PAKTV_COMMUNITY_CONFIG||{};
+      if(!/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(cfg.supabaseUrl||'')||!cfg.publishableKey)throw Error('not configured');
+      if(!window.supabase?.createClient){
+        await new Promise((ok,bad)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';sc.async=true;sc.onload=ok;sc.onerror=()=>bad(Error('sdk'));document.head.append(sc)});
+      }
+      return window.supabase.createClient(cfg.supabaseUrl,cfg.publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}});
+    })();
+    dbPromise.catch(()=>{dbPromise=null});
+    return dbPromise;
   }
-  function renderVotes(id){
-    const v=votes()[id];
-    const l=el('likeBtn'),d=el('dislikeBtn');
-    l.classList.toggle('on',v==='like');d.classList.toggle('on',v==='dislike');
-    l.setAttribute('aria-pressed',v==='like');d.setAttribute('aria-pressed',v==='dislike');
-    l.querySelector('span').textContent=v==='like'?'Liked':'Like';d.querySelector('span').textContent=v==='dislike'?'Disliked':'Dislike';
+  async function guestDb(){
+    const db=await getDb();
+    const {data}=await db.auth.getSession();
+    if(!data?.session?.access_token){const r=await db.auth.signInAnonymously();if(r.error)throw r.error}
+    return db;
+  }
+  const note=(t,bad)=>{const n=el('commentNote');if(n){n.textContent=t;n.classList.toggle('bad',!!bad)}};
+  const ago=iso=>{const m=Math.max(0,(Date.now()-new Date(iso))/60000);if(m<1)return 'just now';if(m<60)return Math.floor(m)+' min ago';if(m<1440)return Math.floor(m/60)+' h ago';return Math.floor(m/1440)+' d ago'};
+  function render(){
+    if(!social)return;
+    const y=social.yours,l=el('likeBtn'),d=el('dislikeBtn');
+    l.classList.toggle('on',y===1);d.classList.toggle('on',y===-1);
+    l.setAttribute('aria-pressed',y===1);d.setAttribute('aria-pressed',y===-1);
+    l.querySelector('span').textContent=String(social.likes||0);d.querySelector('span').textContent=String(social.dislikes||0);
+    const list=social.comments||[];
+    el('commentsHead').textContent=list.length+(list.length===1?' Comment':' Comments');
+    el('commentList').innerHTML=list.map(c=>'<div class="comment"><div class="comment-avatar">'+escapeHTML((c.name||'A')[0].toUpperCase())+'</div><div><b>'+escapeHTML(c.name||'Anonymous')+'</b> <span>'+escapeHTML(ago(c.at))+'</span><p>'+escapeHTML(c.body)+'</p>'+(c.mine?'<button type="button" class="comment-del" data-del-comment="'+c.id+'">Delete</button>':'')+'</div></div>').join('');
+  }
+  async function call(fn,args,quiet){
+    const v=state.currentVideo;if(!v)return;
+    try{
+      const db=fn==='pgh_video_social'?await getDb():await guestDb();
+      const {data,error}=await db.rpc(fn,{p_video:v.id,...args});
+      if(error)throw error;
+      if(state.currentVideo?.id===v.id){social=data;render();if(!quiet)note('')}
+    }catch(e){
+      const msg=String(e?.message||'');
+      if(!quiet)note(/wait|limit|not allowed|Links|Too many/i.test(msg)?msg:'Could not reach comments right now. Please try again.',true);
+    }
   }
   function renderUpNext(v){
     const pool=uniqueVideos([...catVideos(v.category||'dramas'),...homeFeed('all')]).filter(x=>x.id!==v.id&&x.embeddable!==false).slice(0,14);
     el('upNext').innerHTML='<h3>Up next</h3>'+pool.map(videoCard).join('');
   }
   function extras(v){
-    renderVotes(v.id);renderComments(v.id);renderUpNext(v);
-    el('commentText').value='';
-    const p=document.querySelector('#playerOverlay .player-panel');if(p)p.scrollTop=0;
-    el('playerOverlay').scrollTop=0;
+    social={likes:0,dislikes:0,yours:null,comments:[]};render();note('');
+    el('commentsHead').textContent='Comments';
+    renderUpNext(v);el('commentText').value='';
+    const p=document.querySelector('#playerOverlay .player-panel');if(p)p.scrollTop=0;el('playerOverlay').scrollTop=0;
+    call('pgh_video_social',{},true);
   }
   const orig=watchVideo;
   watchVideo=function(v,resume){orig(v,resume);extras(v)};
   document.addEventListener('click',e=>{
     const v=state.currentVideo;if(!v)return;
     const b=e.target.closest('#likeBtn,#dislikeBtn');
-    if(b){const m=votes(),want=b.id==='likeBtn'?'like':'dislike';if(m[v.id]===want)delete m[v.id];else m[v.id]=want;safeSet('pgh_votes',m);renderVotes(v.id);return}
-    if(e.target.closest('#shareBtn')){const url=videoURL(v.id);(navigator.clipboard?.writeText(url)||Promise.reject()).then(()=>toast('Link copied')).catch(()=>window.open(url,'_blank','noopener'));return}
+    if(b){const want=b.id==='likeBtn'?1:-1;call('pgh_video_vote',{p_vote:social?.yours===want?0:want});return}
+    const del=e.target.closest('[data-del-comment]');
+    if(del){call('pgh_video_comment_delete',{p_id:Number(del.dataset.delComment)});return}
+    if(e.target.closest('#shareBtn')){const url=videoURL(v.id);(navigator.clipboard?.writeText(url)||Promise.reject()).then(()=>toast('Link copied')).catch(()=>window.open(url,'_blank','noopener'));}
   });
   document.addEventListener('submit',e=>{
     if(e.target.id!=='commentForm')return;e.preventDefault();
-    const v=state.currentVideo,t=el('commentText').value.trim();if(!v||!t)return;
+    const t=el('commentText').value.trim();if(!state.currentVideo||!t)return;
     const n=el('commentName').value.trim().slice(0,30);safeSet('pgh_commentName',n);
-    const m=allComments();m[v.id]=[{n,t:t.slice(0,500),d:new Date().toLocaleDateString('en-GB')},...(m[v.id]||[])].slice(0,100);
-    safeSet('pgh_comments',m);el('commentText').value='';renderComments(v.id);
+    call('pgh_video_comment',{p_name:n,p_body:t}).then(()=>{if(!el('commentNote').classList.contains('bad'))el('commentText').value=''});
   });
   document.addEventListener('DOMContentLoaded',()=>{const n=el('commentName');if(n)n.value=safeGet('pgh_commentName','')||''});
 })();

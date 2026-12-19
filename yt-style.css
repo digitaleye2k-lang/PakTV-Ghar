@@ -176,3 +176,4 @@ html body,html body .app-shell,html body .content-area,html body main#mainConten
 .up-next .video-body{display:block!important;overflow:hidden}
 .up-next .video-body h3{max-height:2.7em}
 .up-next .video-meta{margin-top:6px;display:flex;justify-content:space-between;color:#aaa}
+.comment-note.bad{color:#ff7b7b}.comment-del{background:none;border:0;color:#888;font-size:12px;cursor:pointer;padding:4px 0}.comment-del:hover{color:#f1f1f1}
