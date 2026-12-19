@@ -1,6 +1,6 @@
 {
-  "quotaDay": "2026-12-18",
-  "dailySearches": 24,
+  "quotaDay": "2026-12-19",
+  "dailySearches": 8,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -34,58 +34,6 @@
     }
   },
   "entries": {
-    "arydigital-toota-huwa-dil": [
-      {
-        "id": "EeBtW9QO-ek",
-        "title": "Toota Huwa Dil Last Episode 83 | 19 Sep 2026 | ENG SUB | Nazish Jahangir | Agha Ali | ARY Digital",
-        "episode": 83,
-        "date": "2026-09-19",
-        "published": "2026-09-19T15:00:22Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/EeBtW9QO-ek/hqdefault.jpg",
-        "checkedAt": "2026-12-05T07:58:57.925537+00:00"
-      }
-    ],
-    "harpalgeo-beti-ka-ghar-konsa": [
-      {
-        "id": "_kbFqp2nfmM",
-        "title": "Beti Ka Ghar Konsa Last Episode 65 [Eng Sub] Humayoun Ashraf - Momal Sheikh | 22nd September 2026",
-        "episode": 65,
-        "date": "2026-09-22",
-        "published": "2026-09-22T15:00:39Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/_kbFqp2nfmM/hqdefault.jpg",
-        "checkedAt": "2026-12-05T07:58:57.925537+00:00"
-      },
-      {
-        "id": "yxYz6Y2Kyyo",
-        "title": "Beti Ka Ghar Konsa 2nd Last Episode 64 [Eng Sub] Humayoun Ashraf - Momal Sheikh | 21st Sep 2026",
-        "episode": 64,
-        "date": "2026-09-21",
-        "published": "2026-09-21T15:00:17Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/yxYz6Y2Kyyo/hqdefault.jpg",
-        "checkedAt": "2026-12-05T07:58:57.925537+00:00"
-      }
-    ],
     "harpalgeo-pehli-barish": [
       {
         "id": "vbSfVB_VkrM",
@@ -9310,40 +9258,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/f4p4uLc4u-k/hqdefault.jpg",
         "checkedAt": "2026-12-06T07:46:37.046449+00:00"
-      }
-    ],
-    "harpalgeo-humrahi": [
-      {
-        "id": "7MI7S4KsaXE",
-        "title": "Humrahi Last Episode 41 [Eng Sub] Presented by Happilac Paints & Sunsilk | 15th August 2026",
-        "episode": 41,
-        "date": "2026-08-15",
-        "published": "2026-08-15T16:02:42Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/7MI7S4KsaXE/hqdefault.jpg",
-        "checkedAt": "2026-12-05T07:58:57.925537+00:00"
-      },
-      {
-        "id": "NCXN9Y4tObg",
-        "title": "Humrahi 2nd Last Episode 40 [Eng Sub] Presented by Happilac Paints & Sunsilk | 14th August 2026",
-        "episode": 40,
-        "date": "2026-08-14",
-        "published": "2026-08-14T16:00:11Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/NCXN9Y4tObg/hqdefault.jpg",
-        "checkedAt": "2026-12-05T07:58:57.925537+00:00"
       }
     ],
     "hum-hadd": [
@@ -27809,8 +27723,96 @@
         "thumbnail": "https://i.ytimg.com/vi/frN7IdIbEsI/hqdefault.jpg",
         "checkedAt": "2026-12-19T00:38:33.150691+00:00"
       }
+    ],
+    "arydigital-mirza-ki-heer": [
+      {
+        "id": "JVflRbjyA3U",
+        "title": "Mirza Ki Heer Last EP 41 | 10 Sep 2026 | Hina Afridi | Ali Raza | ENG SUB | ARY Digital",
+        "episode": 41,
+        "date": "2026-09-10",
+        "published": "2026-09-10T16:09:44Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/JVflRbjyA3U/hqdefault.jpg",
+        "checkedAt": "2026-12-19T09:22:50.469972+00:00"
+      }
+    ],
+    "arydigital-toota-huwa-dil": [
+      {
+        "id": "EeBtW9QO-ek",
+        "title": "Toota Huwa Dil Last Episode 83 | 19 Sep 2026 | ENG SUB | Nazish Jahangir | Agha Ali | ARY Digital",
+        "episode": 83,
+        "date": "2026-09-19",
+        "published": "2026-09-19T15:00:22Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/EeBtW9QO-ek/hqdefault.jpg",
+        "checkedAt": "2026-12-19T09:22:50.469972+00:00"
+      }
+    ],
+    "harpalgeo-beti-ka-ghar-konsa": [
+      {
+        "id": "_kbFqp2nfmM",
+        "title": "Beti Ka Ghar Konsa Last Episode 65 [Eng Sub] Humayoun Ashraf - Momal Sheikh | 22nd September 2026",
+        "episode": 65,
+        "date": "2026-09-22",
+        "published": "2026-09-22T15:00:39Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/_kbFqp2nfmM/hqdefault.jpg",
+        "checkedAt": "2026-12-19T09:22:50.469972+00:00"
+      },
+      {
+        "id": "yxYz6Y2Kyyo",
+        "title": "Beti Ka Ghar Konsa 2nd Last Episode 64 [Eng Sub] Humayoun Ashraf - Momal Sheikh | 21st Sep 2026",
+        "episode": 64,
+        "date": "2026-09-21",
+        "published": "2026-09-21T15:00:17Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/yxYz6Y2Kyyo/hqdefault.jpg",
+        "checkedAt": "2026-12-19T09:22:50.469972+00:00"
+      }
+    ],
+    "harpalgeo-humrahi": [
+      {
+        "id": "7MI7S4KsaXE",
+        "title": "Humrahi Last Episode 41 [Eng Sub] Presented by Happilac Paints & Sunsilk | 15th August 2026",
+        "episode": 41,
+        "date": "2026-08-15",
+        "published": "2026-08-15T16:02:42Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/7MI7S4KsaXE/hqdefault.jpg",
+        "checkedAt": "2026-12-19T09:22:50.469972+00:00"
+      }
     ]
   },
-  "cursor": 24,
+  "cursor": 28,
   "apiValidated": true
 }
