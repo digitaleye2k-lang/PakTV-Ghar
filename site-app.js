@@ -133,6 +133,7 @@ const EXTRA_PROGRAMMES=[
 for(const programme of EXTRA_PROGRAMMES)if(!LIBRARY.some(s=>s.id===programme.id))LIBRARY.push(programme);
 const NAV = [
  {id:'home',icon:'⌂',en:'Home',ur:'ہوم'},
+ {id:'latest',icon:'🆕',en:'Latest',ur:'تازہ ترین'},
  {id:'dramas',icon:'📺',en:'TV Shows',ur:'ٹی وی'},
  {id:'movies',icon:'🎞️',en:'Movies',ur:'فلمیں'},
  {id:'comedy',icon:'😄',en:'Comedy',ur:'مزاح'},
@@ -140,7 +141,7 @@ const NAV = [
  {id:'news',icon:'📡',en:'News',ur:'خبریں'},
  {id:'games',icon:'🎮',en:'Games',ur:'گیمز',href:'https://retroworld.eu.cc/',external:true}
 ];
-const CATEGORY_LABELS={music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
+const CATEGORY_LABELS={latest:'Latest',music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
 const el=id=>document.getElementById(id);
 const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeGet=(key,fallback)=>{try{const x=JSON.parse(localStorage.getItem(key));return x??fallback}catch{return fallback}};
@@ -152,7 +153,7 @@ const thumb=id=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`
 const fromChannel=id=>CHANNELS.find(c=>c.id===id);
 const catVideos=cat=>uniqueVideos([...state.archiveVideos,...state.feed,...SEED_VIDEOS].filter(v=>!cat||v.category===cat)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''));
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!/^[\w-]{11}$/.test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={home:'./index.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={home:'./index.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -309,7 +310,8 @@ function movieVideos(){
   return uniqueVideos([...verified,...FEATURED_MOVIES]).sort((a,b)=>
     (b.published||b.date||'').localeCompare(a.published||a.date||''));
 }
-function categoryList(cat){return cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false)}
+function latestVideos(){const d=v=>v.published||v.date||'';return uniqueVideos([...catVideos('dramas'),...movieVideos(),...catVideos('comedy')].filter(v=>v.embeddable!==false&&/^\d{4}-/.test(d(v)))).sort((a,b)=>d(b).localeCompare(d(a)))}
+function categoryList(cat){return cat==='latest'?latestVideos():cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false)}
 function renderCategory(cat){
   const list=categoryList(cat);
   const chans=[...new Set(list.map(v=>v.channel).filter(Boolean))].slice(0,14);
@@ -695,5 +697,46 @@ document.addEventListener('click',e=>{
 });
 
 state.page=locationPage();bindEvents();setInterval(()=>{if(state.currentVideo&&state.ytPlayer)saveWatchPosition()},15000);paint();if(state.page==='dashboard'&&location.hash==='#myFavourites')requestAnimationFrame(()=>el('myFavourites')?.scrollIntoView({block:'start'}));refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery();if(state.page==='show')loadEpisodes(0);setInterval(()=>{refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery()},15*60*1000);
+/* YouTube-style watch page extras: like/dislike, comments, up next (stored on this device) */
+(function(){
+  const votes=()=>safeGet('pgh_votes',{})||{}, allComments=()=>safeGet('pgh_comments',{})||{};
+  function renderComments(id){
+    const list=(allComments()[id]||[]);
+    el('commentsHead').textContent=list.length+(list.length===1?' Comment':' Comments');
+    el('commentList').innerHTML=list.map(c=>'<div class="comment"><div class="comment-avatar">'+escapeHTML((c.n||'A')[0].toUpperCase())+'</div><div><b>'+escapeHTML(c.n||'Anonymous')+'</b> <span>'+escapeHTML(c.d)+'</span><p>'+escapeHTML(c.t)+'</p></div></div>').join('');
+  }
+  function renderVotes(id){
+    const v=votes()[id];
+    const l=el('likeBtn'),d=el('dislikeBtn');
+    l.classList.toggle('on',v==='like');d.classList.toggle('on',v==='dislike');
+    l.setAttribute('aria-pressed',v==='like');d.setAttribute('aria-pressed',v==='dislike');
+    l.querySelector('span').textContent=v==='like'?'Liked':'Like';d.querySelector('span').textContent=v==='dislike'?'Disliked':'Dislike';
+  }
+  function renderUpNext(v){
+    const pool=uniqueVideos([...catVideos(v.category||'dramas'),...homeFeed('all')]).filter(x=>x.id!==v.id&&x.embeddable!==false).slice(0,14);
+    el('upNext').innerHTML='<h3>Up next</h3>'+pool.map(videoCard).join('');
+  }
+  function extras(v){
+    renderVotes(v.id);renderComments(v.id);renderUpNext(v);
+    el('commentText').value='';
+    const p=document.querySelector('#playerOverlay .player-panel');if(p)p.scrollTop=0;
+    el('playerOverlay').scrollTop=0;
+  }
+  const orig=watchVideo;
+  watchVideo=function(v,resume){orig(v,resume);extras(v)};
+  document.addEventListener('click',e=>{
+    const v=state.currentVideo;if(!v)return;
+    const b=e.target.closest('#likeBtn,#dislikeBtn');
+    if(b){const m=votes(),want=b.id==='likeBtn'?'like':'dislike';if(m[v.id]===want)delete m[v.id];else m[v.id]=want;safeSet('pgh_votes',m);renderVotes(v.id);return}
+    if(e.target.closest('#shareBtn')){const url=videoURL(v.id);(navigator.clipboard?.writeText(url)||Promise.reject()).then(()=>toast('Link copied')).catch(()=>window.open(url,'_blank','noopener'));return}
+  });
+  document.addEventListener('submit',e=>{
+    if(e.target.id!=='commentForm')return;e.preventDefault();
+    const v=state.currentVideo,t=el('commentText').value.trim();if(!v||!t)return;
+    const n=el('commentName').value.trim().slice(0,30);safeSet('pgh_commentName',n);
+    const m=allComments();m[v.id]=[{n,t:t.slice(0,500),d:new Date().toLocaleDateString('en-GB')},...(m[v.id]||[])].slice(0,100);
+    safeSet('pgh_comments',m);el('commentText').value='';renderComments(v.id);
+  });
+  document.addEventListener('DOMContentLoaded',()=>{const n=el('commentName');if(n)n.value=safeGet('pgh_commentName','')||''});
 })();
-
+})();
