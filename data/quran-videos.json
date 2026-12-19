@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:23:19.978126+00:00",
+  "generatedAt": "2026-12-19T17:11:19.955012+00:00",
   "sources": [
     {
       "id": "homebased",
@@ -24,6 +24,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "qwYCBh4h51w",
+      "title": "06 - Memorise Juz's names on Fingertips | Juz 26 to 30 | Kids Series | Juz Names memorisation",
+      "channelId": "understand",
+      "channel": "Understand Al-Quran Official",
+      "language": "English / Urdu",
+      "topic": "recitation",
+      "date": "2026-12-19",
+      "source": "publisher YouTube Data API"
+    },
+    {
+      "id": "XKXtpFy2viQ",
+      "title": "QURAN QUIZ COMPETITION l ANNUAL DAY PROGRAM l UNDERSTAND THE TEACHINGS OF THE QURAN",
+      "channelId": "understand",
+      "channel": "Understand Al-Quran Official",
+      "language": "English / Urdu",
+      "topic": "meaning",
+      "date": "2026-12-19",
+      "source": "publisher YouTube Data API"
+    },
     {
       "id": "SvlRYo5flmo",
       "title": "05 - Memorise Juz's names on Fingertips | Juz 21 to 25 | Kids Series | Juz Names memorisation",
@@ -1595,6 +1615,6 @@
       "source": "verified official teaching upload"
     }
   ],
-  "count": 157,
+  "count": 159,
   "errors": []
 }
