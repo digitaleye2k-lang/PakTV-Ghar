@@ -36,9 +36,6 @@
     document.head.appendChild(script);
   }
   function init(){
-    // No advertising manager, tracker or optional ad scripts on children's pages.
-    const name=String(window.location?.pathname||"").split("/").pop();
-    if(/^kids\.html$/i.test(name))return;
     const saved=choice();
     const root=document.createElement("div");
     root.innerHTML=[

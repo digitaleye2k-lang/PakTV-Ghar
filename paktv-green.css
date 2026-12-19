@@ -24,15 +24,6 @@ html{background:#0c171e}body{background:radial-gradient(ellipse at 82% 6%,#1a443
 .notice-box{background:#1a3c33;border-color:#438166;color:#ebf8f0}
 .legal-footer{background:linear-gradient(135deg,#112823,#16332f);border-color:#3c6d58}
 .legal-footer a{color:#ffd194}
-.home-briefing .brief-panel{background:linear-gradient(150deg,#193d36,#122c2c);border-color:#386c56}
-.home-briefing .brief-news-tabs button{background:#183b34;border-color:#48846b;color:#d4f1e0}
-.home-briefing .brief-news-tabs button[aria-selected=true]{background:#4ec494;border-color:#4ec494;color:#09251b}
-.home-briefing .brief-weather-city,.home-briefing .brief-empty{background:#132f2d;border-color:#3a6e58}
-.home-briefing .brief-market-row,.home-briefing .brief-news-item{border-color:#3c6659}
-.home-briefing .brief-news-item a{color:#f5fff7}
-.home-briefing .brief-news-item a:hover{color:#ffd394}
-.home-briefing .brief-kicker{color:#8be1b6}
-.home-briefing .brief-freshness{background:#1d463c;border-color:#4c8969;color:#e5f6e9}
 @media(max-width:680px){.pakistan-flag{padding:6px 8px}.pakistan-flag .flag{font-size:20px}.pakistan-flag .flag-text{display:none}}
 
 /* Extra Sports tab: preserve access to all items on shorter screens. */

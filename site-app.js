@@ -133,27 +133,19 @@ const EXTRA_PROGRAMMES=[
 for(const programme of EXTRA_PROGRAMMES)if(!LIBRARY.some(s=>s.id===programme.id))LIBRARY.push(programme);
 const NAV = [
  {id:'home',icon:'⌂',en:'Home',ur:'ہوم'},
- {id:'today',icon:'📅',en:'On Today',ur:'آج ٹی وی پر'},
- {id:'dramas',icon:'🎬',en:'Dramas',ur:'ڈرامے'},
+ {id:'dramas',icon:'📺',en:'TV Shows',ur:'ٹی وی'},
  {id:'movies',icon:'🎞️',en:'Movies',ur:'فلمیں'},
- {id:'comedy',icon:'😄',en:'Comedy & Satire',ur:'مزاح'},
+ {id:'comedy',icon:'😄',en:'Comedy',ur:'مزاح'},
+ {id:'music',icon:'🎵',en:'Music',ur:'موسیقی',href:'./music.html'},
  {id:'news',icon:'📡',en:'News',ur:'خبریں'},
- {id:'sports',icon:'🏏',en:'Sports',ur:'کھیل'},
- {id:'music',icon:'🎵',en:'Music & DJ',ur:'موسیقی',href:'./music.html'},
- {id:'kids',icon:'🌈',en:'Kids',ur:'بچے',href:'./kids.html'},
- {id:'games',icon:'🎮',en:'Games',ur:'گیمز',href:'https://retroworld.eu.cc/',external:true}, 
- {id:'talk',icon:'🎙️',en:'Talk Shows',ur:'ٹاک شوز'},
- {id:'vloggers',icon:'📹',en:'YouTubers',ur:'یوٹیوبرز'},
- {id:'archive',icon:'🗓️',en:'Video Archive',ur:'پرانے ویڈیوز'},
- {id:'dashboard',icon:'🏡',en:'My PakTV Ghar',ur:'میرا پاک ٹی وی گھر'},
- {id:'quran',icon:'📖',en:'Learn Quran',ur:'قرآن سیکھیں',href:'./learn-quran.html'}
+ {id:'games',icon:'🎮',en:'Games',ur:'گیمز',href:'https://retroworld.eu.cc/',external:true}
 ];
 const CATEGORY_LABELS={dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
 const el=id=>document.getElementById(id);
 const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeGet=(key,fallback)=>{try{const x=JSON.parse(localStorage.getItem(key));return x??fallback}catch{return fallback}};
 const safeSet=(key,x)=>{try{localStorage.setItem(key,JSON.stringify(x))}catch{}};
-const state={page:'home',query:'',language:safeGet('pgh_lang','en'),favoriteVideos:safeGet('pgh_video_favs',[]),savedVideoData:safeGet('pgh_video_data',{}),favoriteChannels:safeGet('pgh_channel_favs',[]),favoriteShows:safeGet('pgh_show_favs',[]),libraryFilter:'featured',networkFilter:'all',visibleShows:30,schedule:null,scheduleLoading:true,showMeta:{},showMetaLoaded:false,episodeList:[],episodeLoading:false,episodeLoadedFor:'',episodePage:0,history:safeGet('pgh_history',[]),historyData:safeGet('pgh_history_data',{}),watchProgress:safeGet('pgh_watch_progress',{}),dashboardPrefs:safeGet('pgh_dashboard_topics',[]),resumeVideoId:null,currentVideo:null,backend:false,apiMode:'',feed:[],archiveVideos:[],archiveLoaded:false,archiveError:false,archivePeriod:'all',archiveCategory:'all',archiveChannel:'all',archiveGenre:'all',creatorGenre:'all',movieSearch:'',archiveDate:'',archiveQuery:'',archiveLimit:30,visibleVideos:24,feedTried:false,feedLoading:false,searchResults:[],searchLoading:false,searchMode:'',searchMessage:'',searchRequest:0,ytPlayer:null,ytLoaded:false,searchTimer:null,toastTimer:null};
+const state={page:'home',homeChip:'all',query:'',language:safeGet('pgh_lang','en'),favoriteVideos:safeGet('pgh_video_favs',[]),savedVideoData:safeGet('pgh_video_data',{}),favoriteChannels:safeGet('pgh_channel_favs',[]),favoriteShows:safeGet('pgh_show_favs',[]),libraryFilter:'featured',networkFilter:'all',visibleShows:30,schedule:null,scheduleLoading:true,showMeta:{},showMetaLoaded:false,episodeList:[],episodeLoading:false,episodeLoadedFor:'',episodePage:0,history:safeGet('pgh_history',[]),historyData:safeGet('pgh_history_data',{}),watchProgress:safeGet('pgh_watch_progress',{}),dashboardPrefs:safeGet('pgh_dashboard_topics',[]),resumeVideoId:null,currentVideo:null,backend:false,apiMode:'',feed:[],archiveVideos:[],archiveLoaded:false,archiveError:false,archivePeriod:'all',archiveCategory:'all',archiveChannel:'all',archiveGenre:'all',creatorGenre:'all',movieSearch:'',archiveDate:'',archiveQuery:'',archiveLimit:30,visibleVideos:24,feedTried:false,feedLoading:false,searchResults:[],searchLoading:false,searchMode:'',searchMessage:'',searchRequest:0,ytPlayer:null,ytLoaded:false,searchTimer:null,toastTimer:null};
 const videoURL=id=>`https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
 const channelURL=c=>`https://www.youtube.com/@${encodeURIComponent(c.handle)}`;
 const thumb=id=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`;
@@ -161,9 +153,8 @@ const fromChannel=id=>CHANNELS.find(c=>c.id===id);
 const catVideos=cat=>uniqueVideos([...state.archiveVideos,...state.feed,...SEED_VIDEOS].filter(v=>!cat||v.category===cat)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''));
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!/^[\w-]{11}$/.test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
 const PAGE_FILES={home:'./index.html',today:'./today.html',dramas:'./dramas.html',
- movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',sports:'./sports.html',
- talk:'./talk.html',vloggers:'./vloggers.html',archive:'./archive.html',
- favourites:'./favourites.html',dashboard:'./my-paktv.html',search:'./search.html'};
+ movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
+ favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
 function locationPage(){
  const filename=location.pathname.split('/').pop().toLowerCase();
@@ -236,208 +227,6 @@ function channelCard(c){const fav=state.favoriteChannels.includes(c.id);return `
 function showCard(show){const channel=fromChannel(show.channelId);return `<article class="channel-card"><div class="channel-top"><div class="channel-avatar" style="--avatar-bg:linear-gradient(135deg,#ae7a67,#595491)">${show.icon}</div><div><h3>${escapeHTML(show.name)}</h3><span>${escapeHTML(show.channel)}</span></div></div><p class="channel-desc">${escapeHTML(show.description)}</p><div class="channel-actions"><button class="small-button accent" data-show="${show.id}" type="button">⌕ Find episodes</button>${channel?`<a class="small-button" href="${channelURL(channel)}" target="_blank" rel="noopener noreferrer">↗ Channel</a>`:''}</div></article>`}
 // Featured drama carousel uses artwork already indexed from official TV sources.
 // The current slide is changed without repainting the rest of the site.
-const SPOTLIGHT_IDS=[
-  'hum-khushi','arydigital-izzat','harpalgeo-mohabbat',
-  'arydigital-rutba','harpalgeo-nashtar','hum-aangan',
-  'arydigital-main-tera','hum-hurmat'
-];
-const SPOTLIGHT_INTERVAL=7500;
-let spotlightIndex=0;
-let spotlightTimer=null;
-let spotlightPaused=false;
-let spotlightHovered=false;
-let spotlightFocused=false;
-const spotlightReducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
-function spotlightChoices(){
-  // The homepage showcases the whole site, not just dramas.
-  // All artwork is owner-supplied or from indexed original publishers.
-  const pick=cat=>catVideos(cat).find(v=>/^[A-Za-z0-9_-]{11}$/.test(v.id||''));
-  const drama=SPOTLIGHT_IDS.map(id=>LIBRARY.find(show=>show.id===id))
-    .find(show=>show&&/^https:\/\//.test(state.showMeta[show.id]?.poster||''))||
-    LIBRARY.find(show=>show.type==='drama'&&/^https:\/\//.test(state.showMeta[show.id]?.poster||''));
-  const news=pick('news'),sports=pick('sports'),comedy=pick('comedy'),vlog=pick('vloggers');
-  const out=[];
-  if(drama)out.push({name:drama.name,poster:state.showMeta[drama.id].poster,
-    subtitle:networkName[drama.network]||'Official broadcaster',label:'TV SHOW SPOTLIGHT',
-    description:'Browse drama episodes, official broadcaster sources and viewer ratings.',
-    kind:'show',id:drama.id,href:routeURL('dramas'),action:'Explore this show →'});
-  const latestMusic=catVideos('music').find(v=>/^[A-Za-z0-9_-]{11}$/.test(v.id||''));
-  out.push({name:'Pakistani Music · DJ Lounge',
-    poster:latestMusic?thumb(latestMusic.id):'./assets/music-decks.svg',
-    subtitle:'Qawwali · Ghazal · Rap · Jazz · Pop',
-    label:'NEW MUSIC & DJ PLAYLISTS',
-    description:'Discover Pakistani classics, soulful qawwali, pop, indie, jazz fusion and Urdu rap, with DJ-style music sets.',
-    href:'./music.html',action:'Enter the Music Lounge 🎧'});
-  out.push(
-    {name:'Pakistani Movies · Cinema & classics',poster:'./assets/movie-headline-1.webp',
-      subtitle:'Films · classics · full movies',label:'FILM NIGHT',
-      description:'Discover Pakistani cinema, browse classic film collections and rate your favourite movies.',
-      href:routeURL('movies'),action:'Browse Pakistani movies →'});
-  if(sports)out.push({name:'Pakistani Sports · Cricket & beyond',poster:thumb(sports.id),
-    subtitle:sports.channel||'Pakistan sports broadcasters',label:'SPORTS HIGHLIGHTS',
-    description:'Catch sports videos, cricket highlights, match coverage and creator commentary.',
-    href:routeURL('sports'),action:'Explore sports →'});
-  out.push(
-    {name:'Kids Corner · Watch & learn',poster:thumb('Nth08aCKl4g'),
-      subtitle:'Cartoons · rhymes · learning videos',label:'KIDS CORNER',
-      description:'Pakistani cartoons, Urdu rhymes and family-friendly learning videos, chosen with parents in mind.',
-      href:'./kids.html',action:'Visit Kids Corner 🌈'});
-  if(news)out.push({name:'News from Pakistan & the world',poster:thumb(news.id),
-    subtitle:'Headlines · English / اردو',label:'STAY INFORMED',
-    description:'Follow Pakistani and world headlines, choose Urdu or English, and catch up with trusted publisher updates.',
-    href:routeURL('news'),action:'Read & watch the news →'});
-  if(comedy)out.push({name:'Pakistani Comedy & laughs',poster:thumb(comedy.id),
-    subtitle:comedy.channel||'Comedy and entertainment',label:'TIME FOR A LAUGH',
-    description:'From comedy classics to current satire, find funny clips and familiar performers.',
-    href:routeURL('comedy'),action:'Watch comedy →'});
-  if(vlog)out.push({name:'Pakistani Creators & Vloggers',poster:thumb(vlog.id),
-    subtitle:vlog.channel||'Pakistani creators',label:'MEET THE CREATORS',
-    description:'Discover food, travel, family videos and the stories creators share every day.',
-    href:routeURL('vloggers'),action:'Explore creators →'});
-  out.push({name:'RetroWorld · Play retro games',poster:'https://retroworld.eu.cc/dust-and-iron-news.jpg',
-    subtitle:'Our sister website',label:'MORE TO EXPLORE',
-    description:'Looking for games? Visit our other website, RetroWorld, for more fun.',
-    href:'https://retroworld.eu.cc/',action:'Visit RetroWorld ↗'});
-  return out;
-}
-function spotlightFallback(){
-  return '<div class="spotlight-slide is-active" aria-hidden="false">'+
-    '<div class="spotlight-art"><img class="spotlight-backdrop" src="./assets/movie-headline-1.webp" alt=""></div>'+
-    '<div class="spotlight-shade"></div><div class="spotlight-slide-inner">'+
-    '<span class="spotlight-kicker">✦ PAKTV GHAR · EXPLORE</span><h1>Every story.<br>One beautiful place.</h1>'+
-    '<p class="spotlight-description">Discover dramas, films, sports, music and kids.</p>'+
-    '<div class="spotlight-buttons"><a class="btn-primary" href="'+routeURL('movies')+'">Explore movies →</a></div></div></div>';
-}
-function hero(){
-  const choices=spotlightChoices();
-  spotlightIndex=choices.length?spotlightIndex%choices.length:0;
-  const slideMarkup=choices.length?choices.map((slide,i)=>{
-    const active=i===spotlightIndex;
-    const background=slide.poster;
-    const isExternal=/^https?:\/\//.test(slide.href||'');
-    const action=slide.kind==='show'
-      ?'<button class="btn-primary" type="button" data-series="'+escapeHTML(slide.id)+'">'+escapeHTML(slide.action)+'</button>'
-      :'<a class="btn-primary" href="'+escapeHTML(slide.href)+'"'+(isExternal?' target="_blank" rel="noopener noreferrer"':'')+'>'+escapeHTML(slide.action)+'</a>';
-    return '<article class="spotlight-slide'+(active?' is-active':'')+(slide.logo?' spotlight-logo-slide':'')+
-      '" data-spotlight-slide="'+i+'" aria-hidden="'+(!active)+'"'+(active?'':' inert')+'>'+
-      '<div class="spotlight-art"><img class="spotlight-backdrop" src="'+escapeHTML(background)+'" alt="" '+
-      (i===0?'fetchpriority="high" loading="eager"':'loading="lazy"')+
-      ' decoding="async" onerror="this.style.opacity=0">'+
-      '<img class="spotlight-feature-art" src="'+escapeHTML(background)+'" alt="" '+
-      (i===0?'loading="eager"':'loading="lazy"')+
-      ' decoding="async" onerror="this.style.display=\'none\'"></div>'+
-      '<div class="spotlight-shade"></div><div class="spotlight-slide-inner">'+
-      '<span class="spotlight-kicker"><span>✦ PAKTV GHAR</span> '+escapeHTML(slide.label)+'</span>'+
-      '<h1>'+escapeHTML(slide.name)+'</h1>'+
-      '<div class="spotlight-meta"><span>'+escapeHTML(slide.subtitle)+'</span><span>Discover more →</span></div>'+
-      '<p class="spotlight-description">'+escapeHTML(slide.description)+'</p>'+
-      '<div class="spotlight-buttons">'+action+
-      '</div>'+
-      '</div></article>';
-  }).join(''):spotlightFallback();
-  const count=choices.length;
-  return '<section class="spotlight-section" aria-label="Explore PakTV Ghar featured sections">'+
-    '<div class="spotlight-topline"><span class="spotlight-title">PakTV Ghar · The Spotlight</span>'+
-    '<span class="spotlight-channel-count">TV · MOVIES · SPORTS · KIDS · MORE</span></div>'+
-    '<div id="spotlightCarousel" class="spotlight-stage'+(spotlightPaused||spotlightReducedMotion.matches?' is-paused':'')+
-    '" aria-roledescription="carousel" aria-label="Featured Pakistani videos, pages and new features" tabindex="0">'+
-    '<div class="spotlight-glimmer" aria-hidden="true"></div>'+slideMarkup+
-    '<div class="spotlight-sheen" aria-hidden="true"></div>'+
-    (count>1?'<div class="spotlight-controls"><div class="spotlight-control-left">'+
-      '<span class="spotlight-counter" aria-label="Slide number"><strong data-spotlight-count>'+(spotlightIndex+1)+
-      '</strong> / '+count+'</span><div class="spotlight-dots" aria-label="Choose featured section">'+
-      choices.map((slide,i)=>'<button class="spotlight-dot'+(i===spotlightIndex?' is-active':'')+
-      '" type="button" data-spotlight-index="'+i+'" aria-label="Show '+escapeHTML(slide.name)+
-      '" aria-pressed="'+(i===spotlightIndex)+'"></button>').join('')+
-      '</div></div><div class="spotlight-buttons-right">'+
-      '<button class="spotlight-nav" type="button" data-spotlight-move="-1" aria-label="Previous feature">‹</button>'+
-      '<button class="spotlight-pause" type="button" data-spotlight-pause aria-label="'+(spotlightPaused?'Play slideshow':'Pause slideshow')+
-      '" aria-pressed="'+spotlightPaused+'">'+(spotlightPaused?'▶':'Ⅱ')+'</button>'+
-      '<button class="spotlight-nav" type="button" data-spotlight-move="1" aria-label="Next feature">›</button>'+
-      '</div></div>':'')+'</div>'+
-    (count>1?'<div class="spotlight-mini-track" role="group" aria-label="Featured section previews">'+
-      choices.map((slide,i)=>'<button type="button" class="spotlight-mini'+(i===spotlightIndex?' is-active':'')+
-      '" data-spotlight-index="'+i+'" aria-pressed="'+(i===spotlightIndex)+'" aria-label="Show '+escapeHTML(slide.name)+'">'+
-      '<img src="'+escapeHTML(slide.poster)+'" alt="" loading="lazy" decoding="async">'+
-      '<span><strong>'+escapeHTML(slide.name)+'</strong><small>'+escapeHTML(slide.subtitle)+'</small></span></button>').join('')+
-      '</div>':'')+'</section>';
-}
-function updateSpotlight(index){
-  const hero=document.getElementById('spotlightCarousel');
-  if(!hero)return;
-  const slides=Array.from(hero.querySelectorAll('[data-spotlight-slide]'));
-  if(slides.length<2)return;
-  spotlightIndex=(Number(index)%slides.length+slides.length)%slides.length;
-  slides.forEach((slide,i)=>{
-    const active=i===spotlightIndex;
-    slide.classList.toggle('is-active',active);
-    slide.setAttribute('aria-hidden',String(!active));
-    slide.inert=!active;
-  });
-  document.querySelectorAll('[data-spotlight-index]').forEach(dot=>{
-    const active=Number(dot.dataset.spotlightIndex)===spotlightIndex;
-    dot.classList.toggle('is-active',active);
-    dot.setAttribute('aria-pressed',String(active));
-  });
-  const count=hero.querySelector('[data-spotlight-count]');
-  if(count)count.textContent=String(spotlightIndex+1);
-  updateSpotlightTimer();
-}
-function updateSpotlightTimer(){
-  clearTimeout(spotlightTimer);
-  spotlightTimer=null;
-  const carousel=document.getElementById('spotlightCarousel');
-  if(!carousel||state.page!=='home')return;
-  const stop=spotlightPaused||spotlightHovered||spotlightFocused||
-    spotlightReducedMotion.matches||document.hidden;
-  carousel.classList.toggle('is-paused',stop);
-  if(stop||carousel.querySelectorAll('[data-spotlight-slide]').length<2)return;
-  spotlightTimer=setTimeout(()=>updateSpotlight(spotlightIndex+1),SPOTLIGHT_INTERVAL);
-}
-function initSpotlightEvents(){
-  document.addEventListener('click',event=>{
-    const index=event.target.closest('[data-spotlight-index]');
-    if(index){updateSpotlight(Number(index.dataset.spotlightIndex));return;}
-    const advance=event.target.closest('[data-spotlight-move]');
-    if(advance){updateSpotlight(spotlightIndex+Number(advance.dataset.spotlightMove));return;}
-    const pause=event.target.closest('[data-spotlight-pause]');
-    if(pause){
-      spotlightPaused=!spotlightPaused;
-      pause.textContent=spotlightPaused?'▶':'Ⅱ';
-      pause.setAttribute('aria-label',spotlightPaused?'Play slideshow':'Pause slideshow');
-      pause.setAttribute('aria-pressed',String(spotlightPaused));
-      updateSpotlightTimer();
-    }
-  });
-  document.addEventListener('keydown',event=>{
-    if(event.target.closest('#spotlightCarousel')&&
-       (event.key==='ArrowLeft'||event.key==='ArrowRight')){
-      event.preventDefault();
-      updateSpotlight(spotlightIndex+(event.key==='ArrowRight'?1:-1));
-    }
-  });
-  document.addEventListener('pointerover',event=>{
-    const panel=event.target.closest('#spotlightCarousel');
-    if(panel&&event.pointerType==='mouse'&&!panel.contains(event.relatedTarget)){
-      spotlightHovered=true;updateSpotlightTimer();
-    }
-  });
-  document.addEventListener('pointerout',event=>{
-    const panel=event.target.closest('#spotlightCarousel');
-    if(panel&&event.pointerType==='mouse'&&!panel.contains(event.relatedTarget)){
-      spotlightHovered=false;updateSpotlightTimer();
-    }
-  });
-  document.addEventListener('focusin',event=>{
-    if(event.target.closest('#spotlightCarousel')){spotlightFocused=true;updateSpotlightTimer();}
-  });
-  document.addEventListener('focusout',event=>{
-    const panel=event.target.closest('#spotlightCarousel');
-    if(panel&&!panel.contains(event.relatedTarget)){spotlightFocused=false;updateSpotlightTimer();}
-  });
-  document.addEventListener('visibilitychange',updateSpotlightTimer);
-  spotlightReducedMotion.addEventListener?.('change',updateSpotlightTimer);
-}
 function cinemaHeading(title,subtitle,link,label){
   return '<div class="cinema-heading"><div><h2>'+escapeHTML(title)+'</h2>'+
     (subtitle?'<p>'+escapeHTML(subtitle)+'</p>':'')+'</div>'+
@@ -478,56 +267,26 @@ function balancedRecent(items,limit=8){
   }
   return chosen;
 }
+const HOME_CHIPS=[['all','All'],['dramas','TV Shows'],['movies','Movies'],['comedy','Comedy'],['music','Music'],['news','News']];
+function homeFeed(chip){
+  const lists=chip==='all'?['dramas','movies','comedy','music','news']:[chip];
+  const per=lists.map(cat=>cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false));
+  const out=[],seen=new Set();
+  for(let i=0;out.length<60;i++){
+    let any=false;
+    for(const list of per){const v=list[i];if(v){any=true;if(!seen.has(v.id)){seen.add(v.id);out.push(v)}}}
+    if(!any)break;
+  }
+  return out;
+}
 function renderHome(){
-  const fresh=balancedRecent([...state.archiveVideos,...state.feed],12);
-  const recent=new Map([...state.archiveVideos,...state.feed].map(v=>[v.id,v]));
-  const drama=LIBRARY.filter(x=>x.type==='drama');
-  const highlights=[...drama.filter(s=>s.status==='airing'&&state.showMeta[s.id]?.poster),
-    ...drama.filter(s=>['airing','recent','upcoming'].includes(s.status))];
-  const posterIds=new Set();
-  const spotlight=highlights.filter(x=>!posterIds.has(x.id)&&posterIds.add(x.id)).slice(0,16);
-  const moreNetworks=drama.filter(s=>['greentv','ptvhome','expressent'].includes(s.network)).slice(0,18);
-  const watchAgain=state.history.map(id=>recent.get(id)||SEED_VIDEOS.find(v=>v.id===id)||state.savedVideoData[id]).filter(Boolean).slice(0,12);
-  const broadcasterOrder=['greentv','ptvhome','expressent','hum','arydigital','harpalgeo','aajent','samaa','ptvnews','aajnews','geonews','arynews','dunya','expressnews'];
-  const broadcasters=broadcasterOrder.map(id=>CHANNELS.find(x=>x.id===id)).filter(Boolean);
-  const creatorVideos=balancedRecent([...state.archiveVideos,...state.feed].filter(v=>v.category==='vloggers'),10);
-  const talkVideos=balancedRecent([...state.archiveVideos,...state.feed].filter(v=>v.category==='talk'||v.category==='comedy'),10);
-  return '<div class="welcome-line"><span class="welcome">YOUR HOME FOR PAKISTANI ENTERTAINMENT</span>'+
-    '<span class="urdu" lang="ur">پاکستانی ڈرامے، کامیڈی اور خبریں</span></div>'+hero()+
-    '<div class="quick-grid cinema-quick">'+
-    [['dramas','🎬','Dramas'],['movies','🎞️','Movies'],['archive','🗓️','Video archive'],['comedy','😄','Comedy'],['news','📡','News'],['sports','🏏','Sports'],['talk','🎙️','Talk shows'],['vloggers','📹','YouTubers'],['today','📅','TV today']].map(([id,icon,label])=>
-      '<button type="button" class="quick-tile" data-nav="'+id+'"><span class="quick-emoji">'+icon+'</span><span class="quick-name">'+label+'</span></button>').join('')+
-    '<a class="quick-tile community-home-tile" href="./kids.html"><span class="quick-emoji">🌈</span><span class="quick-name">Kids Corner</span></a>'+
-    '<a class="quick-tile community-home-tile" href="./my-paktv.html"><span class="quick-emoji">🏡</span><span class="quick-name">My PakTV Ghar</span></a>'+
-    '<a class="quick-tile community-home-tile" href="./learn-quran.html"><span class="quick-emoji">📖</span><span class="quick-name">Learn Quran</span></a>'+
-    '</div>'+
-    '<section class="quran-home-promo" aria-label="Learn Quran at PakTV Ghar">'+
-      '<div class="quran-home-mark" lang="ar" dir="rtl">ٱقْرَأْ</div>'+
-      '<div class="quran-home-info"><span class="eyebrow">📖 NEW · LEARN QURAN</span><h2>Read, learn and reflect <small lang="ur">قرآن سیکھیں</small></h2><p>Begin with Arabic letters, practise Tajweed, and learn from real Urdu and English teachers. Your lesson progress stays on your device.</p><a href="./learn-quran.html">Start Quran lessons ↗</a></div></section>'+
-    '<div id="homeBriefing" class="home-briefing" aria-label="Latest news, Pakistan weather and world markets"></div>'+
-
-
-
-
-    cinemaVideoRail('Movie night · Full-length films','Publisher films and movie-length TV editions from Pakistani YouTube sources.',movieVideos().slice(0,9),'movies')+
-    cinemaPosterRail('Featured Pakistani dramas','Find your next binge from original broadcasters.',spotlight,'dramas')+
-    '<section class="kids-home-promo"><div><span class="eyebrow">🌈 THE KIDS CORNER</span><h2>Pakistani kids videos, all in one happy place.</h2><p>Cartoons, Urdu rhymes, educational stories and family creators, organised for parents to explore together.</p><a href="./kids.html">Explore Kids Corner ↗</a></div><span class="kids-home-illustration" aria-hidden="true">🪁 🌈 📚</span></section>'+
-    cinemaVideoRail('Kids Corner · Latest uploads','Parent-curated Pakistani cartoons, Urdu poems and family video channels.',balancedRecent([...state.archiveVideos,...state.feed].filter(v=>{
-      if(v.category!=='kids'||typeof v.title!=='string')return false;
-      const meaningful=v.title.replace(/#[a-z0-9_]+/gi,'').replace(/[^a-zA-ZÀ-ÿ\u0600-\u06ff ]/g,'').trim();
-      return meaningful.length>=9&&meaningful.split(/\s+/).length>=2
-        &&!/\b(?:scam|fraud|tragedy|murder|crime|violence|politics|adult|hate|terror|breaking news)\b/i.test(v.title);
-    }),10),'archive')+
-    cinemaVideoRail('Pakistani sports · Cricket & more','New videos from sports broadcasters, PSL and Pakistani cricket creators.',balancedRecent([...state.archiveVideos,...state.feed].filter(v=>v.category==='sports'),10),'sports')+
-    cinemaChannelRail('Explore Pakistan sports channels','Cricket boards, sports broadcasters and cricket analysts.',CHANNELS.filter(x=>x.category==='sports').slice(0,7),'sports')+
-    cinemaVideoRail('Freshly uploaded','New videos from multiple Pakistani channels.',fresh,'archive')+
-    cinemaChannelRail('Discover broadcasters','Now including Green Entertainment, PTV Home, Express TV and SAMAA.',broadcasters,'dramas')+
-    (watchAgain.length?cinemaVideoRail('Continue exploring','Your recently opened videos.',watchAgain,'favourites'):'')+
-    cinemaVideoRail('Political shows & comedy','Interviews, political debate, comedy and current affairs.',talkVideos,'talk')+
-    cinemaVideoRail('Pakistani YouTubers','Creators, food, travel and new perspectives.',creatorVideos,'vloggers')+
-    cinemaVideoRail('Drama classics','Popular starting points on broadcasters’ original channels.',SEED_VIDEOS.filter(x=>x.category==='dramas'), 'dramas')+
-    cinemaVideoRail('News streams','Broadcasters control each live stream’s availability.',SEED_VIDEOS.filter(x=>x.category==='news'),'news')+
-    renderInfo();
+  const chip=HOME_CHIPS.some(c=>c[0]===state.homeChip)?state.homeChip:'all';
+  const videos=homeFeed(chip);
+  const chips=HOME_CHIPS.map(([id,label])=>'<button type="button" class="yt-chip'+(id===chip?' active':'')+'" data-home-chip="'+id+'">'+escapeHTML(label)+'</button>').join('')+
+    '<a class="yt-chip" href="https://retroworld.eu.cc/" target="_blank" rel="noopener noreferrer">Games ↗</a>';
+  return '<div class="yt-chips" role="group" aria-label="Browse by category">'+chips+'</div>'+
+    (videos.length?'<div class="media-grid yt-grid">'+videos.map(videoCard).join('')+'</div>'
+      :'<div class="notice-box">Loading the latest videos…</div>');
 }
 function feedSection(vids){if(vids.length)return `<div class="media-grid">${vids.slice(0,8).map(videoCard).join('')}</div>`;return `<div class="notice-box" id="latestNotice"><span class="status-pill ${state.backend?'live':''}"><span class="mini-dot"></span>${state.feedLoading?'Fetching recent uploads…':state.backend?'Recent official uploads indexed':'Starter library available'}</span> &nbsp; ${state.feedLoading?'Loading videos from official channels.':state.backend?'Recent uploads are temporarily unavailable. You can still browse the channels below.':'New uploads appear after scheduled updates. Browse the official channels if listings are currently unavailable.'}</div>`}
 function renderInfo(){return `<div class="notice-box">💡 <b>Watching from outside Pakistan?</b> YouTube decides which videos play in each country, and individual publishers can disable embeds. If an embedded player is unavailable, use <b>Open on YouTube</b>. For some region-restricted shows, you may consider using a VPN at your own discretion, but access is not guaranteed and local laws and platform terms still apply. <b>VPN use is entirely your responsibility:</b> PakTV Ghar does not provide or configure VPNs, control third-party restrictions, or take responsibility for how you use a VPN.</div>`}
@@ -597,133 +356,6 @@ function renderMovies(){
 }
 
 
-/* Independent TV and Sports landing-page art rails, built from actual broadcaster
-   posters and publisher YouTube previews. Avoid generated or unverified imagery. */
-let sectionHeadlineTimer=null;
-function sectionBanner(type){
-  const officialVideo=v=>v&&/^[A-Za-z0-9_-]{11}$/.test(v.id||'');
-  const vidSlide=(v,topic)=>({
-    image:thumb(v.id),fallback:thumb(v.id),title:v.title,type:'video',id:v.id,
-    source:v.channel||'Official YouTube publisher',
-    desc:topic||'Discover verified videos from Pakistani publishers.'
-  });
-  const showSlide=(show,topic)=>({
-    image:state.showMeta[show.id].poster,
-    fallback:thumb(state.showMeta[show.id].latestUpload?.id||'0Yif1LS-bT4'),
-    title:show.name,type:'show',id:show.id,
-    source:networkName[show.network]||show.channel||'Official TV publisher',
-    desc:topic||'Explore this programme and find available official episodes.'
-  });
-  const staticSlide=(name,image,desc,href,source='PakTV Ghar')=>({
-    title:name,image,fallback:'./assets/movie-headline-1.webp',
-    type:'link',href,desc,source
-  });
-  const group=uniqueVideos([...state.archiveVideos,...state.feed,...SEED_VIDEOS]);
-  const forTopic=topic=>group.filter(v=>officialVideo(v)&&v.category===topic)
-    .sort((a,b)=>String(b.published||b.date||'').localeCompare(String(a.published||a.date||'')));
-  let slides=[];
-  if(type==='dramas'||type==='today'){
-    const entries=LIBRARY.filter(show=>show.type==='drama'&&
-      /^https:\/\//.test(state.showMeta[show.id]?.poster||''));
-    const preferred=SPOTLIGHT_IDS.map(id=>entries.find(s=>s.id===id)).filter(Boolean);
-    const seen=new Set();
-    slides=[...preferred,...entries].filter(show=>!seen.has(show.id)&&seen.add(show.id))
-      .slice(0,5).map(show=>showSlide(show,type==='today'?
-        'Find schedules and official uploads for Pakistani TV programmes.':
-        'Explore official episodes, broadcaster listings and viewer ratings.'));
-    if(!slides.length){
-      slides=[staticSlide('Today on Pakistani TV','./assets/movie-headline-2.webp',
-        'Follow broadcaster schedules and catch up with your favourite Pakistani TV programmes.',routeURL('today'),'Pakistani TV guide')];
-    }
-  }else if(type==='sports'){
-    const all=forTopic('sports'),ids=new Set();
-    const official=all.filter(v=>['pcb','ptvsports','aSports','tenSports'].includes(v.channelId));
-    slides=[...official,...all].filter(v=>!ids.has(v.id)&&ids.add(v.id))
-      .slice(0,5).map(v=>vidSlide(v,'Match highlights, cricket coverage and sports updates from Pakistani sports publishers.'));
-  }else if(['news','talk','comedy','vloggers'].includes(type)){
-    const label=type==='news'?'Pakistan news and verified publisher reports':
-      type==='talk'?'Political talk shows, opinions and interviews':
-      type==='comedy'?'Pakistani comedy clips and satire':'Pakistani creators, travel and everyday stories';
-    slides=forTopic(type).slice(0,5).map(v=>vidSlide(v,label));
-    if(type==='talk'&&slides.length<2){
-      const ids=new Set(slides.map(v=>v.id));
-      slides.push(...LIBRARY.filter(show=>show.type==='talk'&&
-        /^https:\/\//.test(state.showMeta[show.id]?.poster||''))
-        .filter(show=>!ids.has(show.id)).slice(0,3).map(show=>showSlide(show,'Watch political discussion and broadcaster interviews.')));
-    }
-  }else if(type==='archive'){
-    slides=group.filter(officialVideo).sort((a,b)=>String(b.published||b.date||'').localeCompare(String(a.published||a.date||'')))
-      .slice(0,5).map(v=>vidSlide(v,'Browse indexed past programmes, films and Pakistani YouTube uploads.'));
-  }else if(type==='favourites'){
-    const foundShows=LIBRARY.filter(show=>state.favoriteShows.includes(show.id)&&
-      /^https:\/\//.test(state.showMeta[show.id]?.poster||'')).slice(0,3);
-    slides=foundShows.map(show=>showSlide(show,'Your saved programme: continue exploring official episodes.'));
-    const favVideos=group.filter(v=>officialVideo(v)&&state.favoriteVideos.includes(v.id));
-    slides.push(...favVideos.slice(0,5-slides.length).map(v=>vidSlide(v,'Return to this saved video.')));
-    if(!slides.length)slides=[staticSlide('Make a favourites collection','./assets/movie-headline-3.webp',
-      'Save the TV shows, channels and videos you love. Your choices stay on this device.',routeURL('favourites'),'Your collection')];
-  }else if(type==='search'){
-    slides=state.searchResults.filter(officialVideo).slice(0,4).map(v=>vidSlide(v,'Explore results from our indexed Pakistani video library.'));
-    if(!slides.length)slides=[staticSlide('Discover Pakistani programmes','./assets/movie-headline-2.webp',
-      'Search for Pakistani films, TV shows, news, sports and favourite creators.',routeURL('search'),'Search PakTV Ghar')];
-  }else if(type==='show'){
-    const show=LIBRARY.find(x=>x.id===state.selectedShowId);
-    if(show&&/^https:\/\//.test(state.showMeta[show.id]?.poster||''))slides=[showSlide(show)];
-  }
-  if(!slides.length&&type!=='show')slides=[
-    staticSlide('Explore Pakistani TV & more','./assets/movie-headline-1.webp',
-      'Discover fresh videos, programmes and new features across PakTV Ghar.',routeURL('home'),'PakTV Ghar')];
-  if(!slides.length)return '';
-  const labels={dramas:'Pakistani dramas',today:'On Today',sports:'Pakistani sports',news:'Pakistan & world news',talk:'Political talk',comedy:'Pakistani comedy',vloggers:'Pakistani creators',archive:'Video archive',favourites:'Your favourites',search:'Search highlights',show:'Featured programme'};
-  const label=(labels[type]||'PakTV Ghar')+' · Spotlight';
-  return '<section class="section-promo-banner" data-section-banner="'+type+'" aria-label="'+escapeHTML(label)+'">'+
-    slides.map((slide,index)=>'<article class="section-banner-slide'+(index===0?' is-active':'')+'" data-section-slide="'+index+'" aria-hidden="'+(index===0?'false':'true')+'">'+
-      '<img class="section-banner-art" src="'+escapeHTML(slide.image)+'" data-fallback="'+escapeHTML(slide.fallback)+'" alt="" loading="'+(index===0?'eager':'lazy')+'" onerror="this.onerror=null;this.src=this.dataset.fallback">'+
-      '<div class="section-banner-shade"></div><div class="section-banner-copy">'+
-      '<span class="section-banner-kicker">'+escapeHTML(label)+' · '+escapeHTML(slide.source)+'</span>'+
-      '<h2>'+escapeHTML(slide.title)+'</h2><p>'+escapeHTML(slide.desc)+'</p>'+
-      (slide.type==='link'?'<a class="section-banner-action" href="'+escapeHTML(slide.href)+'">Explore this section →</a>':
-        '<button type="button" class="section-banner-action" data-'+(slide.type==='show'?'series':'video')+'="'+escapeHTML(slide.id)+'">'+
-        (slide.type==='show'?'Explore this programme →':'Watch highlights ▶')+'</button>')+
-      '</div></article>').join('')+
-    '<div class="section-banner-controls" role="group" aria-label="'+escapeHTML(label)+' controls">'+
-      '<button type="button" data-banner-move="-1" aria-label="Previous highlight">‹</button>'+
-      '<div class="section-banner-dots">'+slides.map((x,i)=>'<button type="button" data-banner-index="'+i+'" aria-label="Show feature '+(i+1)+'" aria-pressed="'+(i===0?'true':'false')+'">'+(i+1)+'</button>').join('')+'</div>'+
-      '<button type="button" data-banner-move="1" aria-label="Next highlight">›</button>'+
-    '</div></section>';
-}
-function setupSectionHeadlines(){
-  if(sectionHeadlineTimer!==null){clearInterval(sectionHeadlineTimer);sectionHeadlineTimer=null;}
-  const banner=document.querySelector('[data-section-banner]');
-  if(!banner)return;
-  const slides=[...banner.querySelectorAll('[data-section-slide]')],dots=[...banner.querySelectorAll('[data-banner-index]')];
-  if(!slides.length)return;
-  let current=Math.floor(Math.random()*slides.length);
-  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
-  const select=index=>{
-    current=(index+slides.length)%slides.length;
-    for(let i=0;i<slides.length;i++){
-      const yes=i===current;slides[i].classList.toggle('is-active',yes);
-      slides[i].setAttribute('aria-hidden',String(!yes));slides[i].inert=!yes;
-      const im=slides[i].querySelector('img');
-      if(yes&&im){im.loading='eager';}
-    }
-    dots.forEach((dot,i)=>dot.setAttribute('aria-pressed',String(i===current)));
-  };
-  const eligible=()=>!reduce.matches&&!document.hidden&&!banner.matches(':hover')&&!banner.contains(document.activeElement);
-  const cycle=()=>{clearInterval(sectionHeadlineTimer);sectionHeadlineTimer=null;
-    if(slides.length>1&&eligible())sectionHeadlineTimer=setInterval(()=>select(current+1),7700);
-  };
-  for(const dot of dots)dot.addEventListener('click',()=>{select(Number(dot.dataset.bannerIndex));cycle();});
-  banner.querySelectorAll('[data-banner-move]').forEach(btn=>btn.addEventListener('click',()=>{select(current+Number(btn.dataset.bannerMove));cycle();}));
-  banner.addEventListener('mouseenter',cycle);banner.addEventListener('mouseleave',cycle);
-  banner.addEventListener('focusin',cycle);banner.addEventListener('focusout',()=>setTimeout(cycle,0));
-  banner.addEventListener('keydown',event=>{if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
-    event.preventDefault();select(current+(event.key==='ArrowRight'?1:-1));cycle();
-  }});
-  select(current);cycle();
-}
-
 function renderCategory(cat){
 if(cat==='dramas'||cat==='comedy')return renderLibrary(cat);
 const name=CATEGORY_LABELS[cat];const labels={news:'Headlines and current affairs directly from Pakistan.',sports:'Cricket, football, hockey, PSL highlights, Pakistani sports broadcasters and cricket creators. Videos refresh from publisher channels.',talk:'Political debate, interviews and evening shows.',vloggers:'Explore family vlogs, food bloggers, travel creators, journalists and Pakistani YouTube channels.'};
@@ -731,7 +363,6 @@ const catChannels=CHANNELS.filter(c=>c.category===cat&&(cat!=='vloggers'||state.
 const recent=catVideos(cat).filter(v=>cat!=='vloggers'||state.creatorGenre==='all'||v.genre===state.creatorGenre);
 const creators=['all','Food & recipes','Food & travel','Lifestyle & vlogs','Travel & lifestyle','News & commentary','Interviews & commentary'];
 return `<div class="page-title"><span class="eyebrow">YOUR PAKISTANI TV</span><h1>${escapeHTML(name)}</h1><p>${escapeHTML(labels[cat]||'Watch official publisher videos.')}</p></div>
-${sectionBanner(cat)}
 ${cat==='vloggers'?'<div class="creator-genres" role="group" aria-label="YouTuber genres">'+creators.map(g=>'<button type="button" class="chip '+(state.creatorGenre===g?'active':'')+'" data-creator-genre="'+escapeHTML(g)+'">'+escapeHTML(g==='all'?'All creators':g)+'</button>').join('')+'</div>':''}
 ${cat==='sports'?'<div class="notice-box">🏏 Pakistan sports updates are sourced from broadcasters, cricket organisations and sports analysts on YouTube. New uploads appear after scheduled checks; video and regional playback depend on each publisher.</div>':''}
 ${cat==='sports'?`${sectionHead('Sports broadcasters & official cricket channels','Pakistan cricket, PSL, sports news and match coverage.')}<div class="channel-grid">${catChannels.filter(c=>c.genre!=='Sports analysis & creators').map(channelCard).join('')}</div>${sectionHead('Sports creators & analysts','Cricket commentary and independent match analysis.')}<div class="channel-grid">${catChannels.filter(c=>c.genre==='Sports analysis & creators').map(channelCard).join('')}</div>`:''}
@@ -739,128 +370,9 @@ ${cat==='talk'?`${sectionHead('Explore programmes','Open any programme to browse
 ${recent.length?`${sectionHead('Recent videos','Watch here, or open the original YouTube source.')}<div class="media-grid">${recent.slice(0,state.visibleVideos).map(videoCard).join('')}</div>${recent.length>state.visibleVideos?'<div class="load-more"><button type="button" class="btn-secondary" data-video-more>Show more uploads ('+(recent.length-state.visibleVideos)+' remaining) ↓</button></div>':''}`:''}
 ${cat==='sports'?'':`${sectionHead('YouTube channels','Browse and save channels, or open their uploaded videos.')}<div class="channel-grid">${(cat==='talk'?CHANNELS.filter(c=>c.category==='news'):catChannels).map(channelCard).join('')}</div>`}`}
 
-function archiveDateUTC(offset=0){
-  const d=new Date();d.setUTCHours(12,0,0,0);d.setUTCDate(d.getUTCDate()+offset);
-  return d.toISOString().slice(0,10);
-}
-function archiveMatches(v){
-  const day=v.date||((v.published||'').slice(0,10));
-  const period=state.archivePeriod,now=archiveDateUTC(),yesterday=archiveDateUTC(-1);
-  if(period==='today'&&day!==now)return false;
-  if(period==='yesterday'&&day!==yesterday)return false;
-  if(period==='week'&&(!day||day<archiveDateUTC(-7)))return false;
-  if(period==='month'&&(!day||day<archiveDateUTC(-30)))return false;
-  if(period==='older'&&(!day||day>=archiveDateUTC(-30)))return false;
-  if(period==='date'&&(!state.archiveDate||day!==state.archiveDate))return false;
-  if(state.archiveCategory!=='all'&&v.category!==state.archiveCategory)return false;
-  if(state.archiveChannel!=='all'&&v.channelId!==state.archiveChannel)return false;
-  if(state.archiveGenre!=='all'&&v.genre!==state.archiveGenre)return false;
-  if(state.archiveQuery&&!(((v.title||'')+' '+(v.channel||'')).toLowerCase().includes(state.archiveQuery.toLowerCase())))return false;
-  return true;
-}
-function renderArchive(){
-  const all=uniqueVideos([...state.archiveVideos,...state.feed.filter(v=>/^\d{4}-\d{2}-\d{2}$/.test(v.date||''))]);
-  const matched=all.filter(archiveMatches).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''));
-  const availableChannels=CHANNELS.filter(c=>all.some(v=>v.channelId===c.id));
-  const availableGenres=[...new Set(all.map(v=>v.genre).filter(Boolean))].sort();
-  const periods=[['all','All dates'],['today','Today'],['yesterday','Yesterday'],['week','Last 7 days'],['month','Last 30 days'],['older','Older videos'],['date','Choose date']];
-  return '<div class="page-title"><span class="eyebrow">EXPLORE THE VIDEO ARCHIVE</span>'+
-    '<h1>Yesterday &amp; older Pakistani videos</h1>'+
-    '<p>Browse saved uploads from news, political discussions, comedy and YouTubers. Select a date, topic or channel. Video dates are shown in UTC. New channels are indexed gradually.</p></div>'+
-    sectionBanner('archive')+
-    '<div class="archive-toolbar"><div class="chips" role="group" aria-label="Video age">'+
-    periods.map(([id,label])=>'<button type="button" class="chip '+(state.archivePeriod===id?'active':'')+'" data-archive-period="'+id+'">'+label+'</button>').join('')+'</div>'+
-    (state.archivePeriod==='date'?'<label class="archive-field">Upload date (UTC)<input id="archiveDay" type="date" value="'+escapeHTML(state.archiveDate||archiveDateUTC(-1))+'" max="'+archiveDateUTC()+'"></label>':'')+
-    '<div class="archive-filters">'+
-    '<label class="archive-field">Topic<select id="archiveTopic">'+
-    [['all','All topics'],['news','News'],['talk','Political shows'],['comedy','Comedy'],['vloggers','YouTubers'],['dramas','Dramas'],['movies','Full movies']].map(([value,label])=>'<option value="'+value+'"'+(value===state.archiveCategory?' selected':'')+'>'+label+'</option>').join('')+
-    '</select></label><label class="archive-field">Channel<select id="archiveChannel">'+
-    '<option value="all">All channels</option>'+availableChannels.map(c=>'<option value="'+escapeHTML(c.id)+'"'+(state.archiveChannel===c.id?' selected':'')+'>'+escapeHTML(c.name)+'</option>').join('')+
-    '</select></label><label class="archive-field">Creator topic<select id="archiveGenre"><option value="all">All creator topics</option>'+
-    availableGenres.map(g=>'<option value="'+escapeHTML(g)+'"'+(g===state.archiveGenre?' selected':'')+'>'+escapeHTML(g)+'</option>').join('')+
-    '</select></label><label class="archive-field">Find in archive<input id="archiveSearch" type="search" value="'+escapeHTML(state.archiveQuery)+'" placeholder="Search titles or channels"></label></div></div>'+
-    '<p class="archive-count"><b>'+matched.length+'</b> indexed videos match these filters. '+all.length+' total cached videos so far.</p>'+
-    (matched.length?'<div class="media-grid">'+matched.slice(0,state.archiveLimit).map(videoCard).join('')+'</div>':
-      '<div class="notice-box">'+(state.archiveLoaded?
-        'No videos indexed for this selection yet. Choose All dates, browse another channel, or return after the next scheduled update.':
-        'Loading the video archive. Existing recent videos remain available.')+'</div>')+
-    (matched.length>state.archiveLimit?'<div class="load-more"><button class="btn-secondary" type="button" data-archive-more>Show more videos ('+(matched.length-state.archiveLimit)+' remaining) ↓</button></div>':'')+
-    renderInfo();
-}
-
-
-const DASH_TOPICS=[
- {id:'dramas',icon:'🎬',label:'Dramas'},
- {id:'movies',icon:'🎞️',label:'Movies'},
- {id:'music',icon:'🎵',label:'Music'},
- {id:'sports',icon:'🏏',label:'Cricket & Sports'},
- {id:'news',icon:'📡',label:'News'},
- {id:'comedy',icon:'😄',label:'Comedy'},
- {id:'talk',icon:'🎙️',label:'Talk Shows'},
- {id:'vloggers',icon:'📹',label:'YouTubers'}
-];
-function dashboardTime(n){const s=Math.max(0,Math.floor(Number(n)||0));return s>=3600?`${Math.floor(s/3600)}:${String(Math.floor(s/60)%60).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`:`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`}
-function dashboardVideo(id){
- const v=pickVideo(id);if(v)return v;
- const old=state.historyData?.[id];
- return old&&old.id===id&&/^[A-Za-z0-9_-]{11}$/.test(id)?old:null;
-}
-function dashboardPicks(){
- const prefs=Array.isArray(state.dashboardPrefs)?state.dashboardPrefs:[];
- const favCh=new Set(state.favoriteChannels);
- const watched=new Set(state.history), saved=new Set(state.favoriteVideos);
- const liked=LIBRARY.filter(s=>state.favoriteShows.includes(s.id)).map(s=>s.name.toLowerCase());
- const rows=uniqueVideos([...state.feed,...state.archiveVideos,...SEED_VIDEOS])
-   .filter(v=>!watched.has(v.id)&&!saved.has(v.id)).map((v,i)=>{
-   const cat=String(v.category||'').toLowerCase(),name=String(v.title||'').toLowerCase();
-   let score=favCh.has(v.channelId)?12:0;
-   if(prefs.includes(cat))score+=5;
-   if(prefs.includes('music')&&(cat==='music'||/music/i.test(v.genre||'')))score+=5;
-   if(prefs.includes('sports')&&/cricket/i.test(name))score+=4;
-   if(liked.some(title=>title.length>5&&name.includes(title)))score+=9;
-   return {v,i,score};
- });
- const tailored=prefs.length>0||favCh.size>0||liked.length>0;
- return {videos:(tailored?rows.filter(r=>r.score>0).sort((a,b)=>b.score-a.score||a.i-b.i):rows).slice(0,8).map(r=>r.v),tailored};
-}
-function renderMyDashboard(){
- const prefs=Array.isArray(state.dashboardPrefs)?state.dashboardPrefs:[];
- const shows=LIBRARY.filter(s=>state.favoriteShows.includes(s.id));
- const channels=CHANNELS.filter(c=>state.favoriteChannels.includes(c.id));
- const saved=uniqueVideos([...Object.values(state.savedVideoData||{}),...state.archiveVideos,...state.feed,...SEED_VIDEOS])
-   .filter(v=>state.favoriteVideos.includes(v.id));
- const history=(Array.isArray(state.history)?state.history:[]).map(dashboardVideo).filter(Boolean).slice(0,8);
- const picks=dashboardPicks();
- const count=state.favoriteShows.length+state.favoriteChannels.length+state.favoriteVideos.length;
- const progress=state.watchProgress&&typeof state.watchProgress==='object'?state.watchProgress:{};
- return `<div class="pgh-dash">
- <section class="pgh-dash-hero"><div><span class="eyebrow">YOUR OWN ENTERTAINMENT SPACE</span><h1>🏡 My PakTV Ghar <small lang="ur">میرا پاک ٹی وی گھر</small></h1>
- <p>Khush aamdeed! Your favourite Pakistani programmes, recently opened videos and fresh picks for the things you enjoy.</p>
- <span class="pgh-dash-privacy">🔒 Private on this device · No account required</span><a class="pgh-dash-fav-jump" href="#myFavourites">♡ Open my favourites ↓</a></div>
- <div class="pgh-dash-numbers"><div><strong>${count}</strong><span>Favourites</span></div><div><strong>${state.history.length}</strong><span>Recently opened</span></div><div><strong>${prefs.length}</strong><span>Interests</span></div></div></section>
- <section class="pgh-dash-section" id="myFavourites"><div class="pgh-dash-header"><div><span class="eyebrow">YOUR COLLECTION</span><h2>♡ My Favourites</h2><p>All the programmes, videos and channels you've saved with a heart — right here in My PakTV Ghar.</p></div></div>
- ${shows.length?`<h3 class="pgh-dash-subtitle">❤️ Saved programmes</h3><div class="series-grid">${shows.map(seriesCard).join('')}</div>`:''}
- ${saved.length?`<h3 class="pgh-dash-subtitle">🎞️ Saved videos</h3><div class="media-grid">${saved.map(videoCard).join('')}</div>`:''}
- ${channels.length?`<h3 class="pgh-dash-subtitle">📡 Pinned channels</h3><div class="channel-grid">${channels.map(channelCard).join('')}</div>`:''}
- ${!shows.length&&!channels.length&&!saved.length?`<div class="pgh-dash-empty">💛 Nothing saved yet. Tap the heart on any programme, video or channel to keep it close. <a href="./dramas.html">Explore programmes →</a></div>`:''}</section>
- <section class="pgh-dash-section"><div class="pgh-dash-header"><div><span class="eyebrow">MAKE IT YOURS</span><h2>What do you love watching?</h2><p>Select topics to guide recommendations from the latest indexed videos.</p></div>${prefs.length?'<button type="button" class="pgh-dash-simple" data-dash-reset>Reset topics</button>':''}</div>
- <div class="pgh-dash-topics" role="group" aria-label="Favourite topics">${DASH_TOPICS.map(t=>`<button type="button" data-dash-topic="${t.id}" aria-pressed="${prefs.includes(t.id)}"><span>${t.icon}</span>${t.label}</button>`).join('')}</div></section>
- <section class="pgh-dash-section"><div class="pgh-dash-header"><div><span class="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h2>Recently opened</h2><p>Replay your recent choices, or resume at a saved point when YouTube permits it.</p></div>${state.history.length?'<button type="button" data-dash-clear class="pgh-dash-simple">Clear history</button>':''}</div>
- ${history.length?`<div class="pgh-dash-recent">${history.map(v=>{
-  const p=progress[v.id],valid=p&&Number.isFinite(p.seconds)&&Number.isFinite(p.duration)&&p.seconds>15&&p.duration>60&&p.seconds<p.duration-20;
-  const percent=valid?Math.round(p.seconds/p.duration*100):0;
-  return `<article class="pgh-dash-recent-item"><img src="${thumb(v.id)}" alt="" loading="lazy"><div><span>${escapeHTML(v.channel||'YouTube')}</span><h3>${escapeHTML(v.title)}</h3>${valid?`<div class="pgh-dash-progress" role="progressbar" aria-label="Playback progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}"><i style="width:${percent}%"></i></div><small>Saved at ${dashboardTime(p.seconds)} of ${dashboardTime(p.duration)}</small>`:''}<button type="button" ${valid?'data-dash-resume':'data-video'}="${escapeHTML(v.id)}">${valid?'▶ Resume video':'▶ Watch again'}</button></div></article>`;
- }).join('')}</div>`:`<div class="pgh-dash-empty">📺 No videos opened here yet. Start watching and they will appear in this space. <a href="./dramas.html">Explore dramas →</a></div>`}</section>
- <section class="pgh-dash-section"><div class="pgh-dash-header"><div><span class="eyebrow">FRESH FROM ORIGINAL PUBLISHERS</span><h2>${picks.tailored?'Picked for you':'Discover something new'}</h2><p>${picks.tailored?'Based on your topics and favourites, from the recently indexed YouTube feed.':'Choose your interests to personalise this section.'}</p></div></div>
- ${picks.videos.length?`<div class="media-grid">${picks.videos.map(videoCard).join('')}</div>`:`<div class="pgh-dash-empty">There are no matching fresh videos in the current index. <a href="./archive.html">Browse the archive →</a></div>`}</section>
- <section class="pgh-dash-extras"><h2>Explore more of your PakTV Ghar</h2><nav aria-label="Discover more"><a href="./music.html#originals">🎵 PKG Originals</a><a href="./learn-quran.html">📖 Learn Quran</a><a href="./kids.html">🌈 Kids</a></nav></section>
- <p class="pgh-dash-notice">Privacy: This dashboard uses storage in your browser, not an online account. It does not sync across devices. Clearing browser data removes your saved choices. Playback positions depend on information available from the YouTube player.</p>
- </div>`;
-}
-
-function renderFavourites(){const ch=CHANNELS.filter(c=>state.favoriteChannels.includes(c.id));const starred=LIBRARY.filter(s=>state.favoriteShows.includes(s.id));const videos=uniqueVideos([...state.archiveVideos,...SEED_VIDEOS,...state.feed,...state.searchResults,...Object.values(state.savedVideoData)]).filter(v=>state.favoriteVideos.includes(v.id));return `<div class="page-title"><span class="eyebrow">JUST FOR YOU</span><h1>♡ My Favourites</h1><p>Saved on this device. Your favourite channels are always just one tap away.</p></div>${sectionBanner('favourites')}${!ch.length&&!state.favoriteVideos.length&&!starred.length?`<div class="empty-state" style="margin-top:24px"><div class="empty-emoji">💛</div><h3>No favourites yet</h3><p>Tap the heart on any video or channel to make it easy to find next time.</p><button class="btn-primary" data-nav="home" type="button">Discover videos</button></div>`:''}${starred.length?`${sectionHead('Saved programmes','Pick a series and choose an episode.')}<div class="series-grid">${starred.map(seriesCard).join('')}</div>`:''}${ch.length?`${sectionHead('Saved channels','Your easy-access channel list.')}<div class="channel-grid">${ch.map(channelCard).join('')}</div>`:''}${state.favoriteVideos.length?`${sectionHead('Saved videos','Videos you wanted to watch again.')} ${videos.length?`<div class="media-grid">${videos.map(videoCard).join('')}</div>`:`<div class="notice-box">Some saved videos are from a past search. Search for them again to reload their details.</div>`}`:''}`}
+function renderFavourites(){const ch=CHANNELS.filter(c=>state.favoriteChannels.includes(c.id));const starred=LIBRARY.filter(s=>state.favoriteShows.includes(s.id));const videos=uniqueVideos([...state.archiveVideos,...SEED_VIDEOS,...state.feed,...state.searchResults,...Object.values(state.savedVideoData)]).filter(v=>state.favoriteVideos.includes(v.id));return `<div class="page-title"><span class="eyebrow">JUST FOR YOU</span><h1>♡ My Favourites</h1><p>Saved on this device. Your favourite channels are always just one tap away.</p></div>${!ch.length&&!state.favoriteVideos.length&&!starred.length?`<div class="empty-state" style="margin-top:24px"><div class="empty-emoji">💛</div><h3>No favourites yet</h3><p>Tap the heart on any video or channel to make it easy to find next time.</p><button class="btn-primary" data-nav="home" type="button">Discover videos</button></div>`:''}${starred.length?`${sectionHead('Saved programmes','Pick a series and choose an episode.')}<div class="series-grid">${starred.map(seriesCard).join('')}</div>`:''}${ch.length?`${sectionHead('Saved channels','Your easy-access channel list.')}<div class="channel-grid">${ch.map(channelCard).join('')}</div>`:''}${state.favoriteVideos.length?`${sectionHead('Saved videos','Videos you wanted to watch again.')} ${videos.length?`<div class="media-grid">${videos.map(videoCard).join('')}</div>`:`<div class="notice-box">Some saved videos are from a past search. Search for them again to reload their details.</div>`}`:''}`}
 function searchYouTube(q){return `https://www.youtube.com/results?search_query=${encodeURIComponent(q+' Pakistani official')}`}
-function renderSearch(){const q=state.query.trim();const lower=q.toLocaleLowerCase();const videos=uniqueVideos([...state.searchResults,...state.archiveVideos,...state.feed,...SEED_VIDEOS]).filter(v=>!lower||`${v.title} ${v.channel} ${v.description||''}`.toLocaleLowerCase().includes(lower));const channels=CHANNELS.filter(c=>!lower||`${c.name} ${c.description}`.toLocaleLowerCase().includes(lower));const catalogue=LIBRARY.filter(s=>!lower||`${s.name} ${s.network} ${(s.aliases||[]).join(' ')}`.toLocaleLowerCase().includes(lower));const shows=SHOWS.filter(s=>!lower||`${s.name} ${s.channel} ${s.description}`.toLocaleLowerCase().includes(lower));const any=videos.length+channels.length+shows.length+catalogue.length;return `<div class="page-title"><span class="eyebrow">FIND WHAT YOU LOVE</span><h1>Search ${q?`for “<span class="search-term">${escapeHTML(q)}</span>”`:'Pakistani TV'}</h1><p>Look for full drama episodes, talk shows, news, and Pakistani creators — English or Urdu.</p></div>${sectionBanner('search')}
+function renderSearch(){const q=state.query.trim();const lower=q.toLocaleLowerCase();const videos=uniqueVideos([...state.searchResults,...state.archiveVideos,...state.feed,...SEED_VIDEOS]).filter(v=>!lower||`${v.title} ${v.channel} ${v.description||''}`.toLocaleLowerCase().includes(lower));const channels=CHANNELS.filter(c=>!lower||`${c.name} ${c.description}`.toLocaleLowerCase().includes(lower));const catalogue=LIBRARY.filter(s=>!lower||`${s.name} ${s.network} ${(s.aliases||[]).join(' ')}`.toLocaleLowerCase().includes(lower));const shows=SHOWS.filter(s=>!lower||`${s.name} ${s.channel} ${s.description}`.toLocaleLowerCase().includes(lower));const any=videos.length+channels.length+shows.length+catalogue.length;return `<div class="page-title"><span class="eyebrow">FIND WHAT YOU LOVE</span><h1>Search ${q?`for “<span class="search-term">${escapeHTML(q)}</span>”`:'Pakistani TV'}</h1><p>Look for full drama episodes, talk shows, news, and Pakistani creators — English or Urdu.</p></div>
 <div class="search-options"><span class="status-pill ${state.backend?'live':''}"><span class="mini-dot"></span>${state.searchLoading?'Searching…':state.backend?(state.apiMode==='youtube'?'YouTube search enabled':'Official channel feed search'):'Starter catalogue search'}</span>${state.searchLoading?'<span class="spinner"></span>':''}${q?`<a class="btn-secondary" href="${escapeHTML(searchYouTube(q))}" target="_blank" rel="noopener noreferrer">↗ Search all YouTube</a>`:''}</div>
 ${q?`<div class="result-banner">🔎 ${state.searchLoading?'Looking for videos...':`Showing matches from the catalogue${state.searchMode==='youtube'?' and YouTube':''}.`} ${state.searchMessage?`<span>${escapeHTML(state.searchMessage)}</span>`:''}</div>`:''}
 ${catalogue.length?`${sectionHead('Programmes & series',`${catalogue.length} shows found · choose a programme to browse episodes`)}<div class="series-grid">${catalogue.slice(0,60).map(seriesCard).join('')}</div>`:''}
@@ -912,7 +424,7 @@ function setupMovieHeadlines(){
     movieHeadlineTimer=setInterval(()=>show(active+1),7200);
 }
 
-function paint(){renderNav();el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='movies'?renderMovies():state.page==='archive'?renderArchive():state.page==='favourites'?renderFavourites():state.page==='dashboard'?renderMyDashboard():state.page==='search'?renderSearch():renderCategory(state.page);updateSpotlightTimer();setupMovieHeadlines();setupSectionHeadlines();document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
+function paint(){renderNav();el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='movies'?renderMovies():state.page==='favourites'?renderFavourites():state.page==='search'?renderSearch():renderCategory(state.page);setupMovieHeadlines();document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
 function toast(message){el('toast').textContent=message;el('toast').classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el('toast').classList.remove('show'),2200)}
 function favVideo(id){const set=new Set(state.favoriteVideos);const v=pickVideo(id);if(set.has(id)){set.delete(id);delete state.savedVideoData[id]}else{set.add(id);if(v)state.savedVideoData[id]=v}state.favoriteVideos=[...set];safeSet('pgh_video_favs',state.favoriteVideos);safeSet('pgh_video_data',state.savedVideoData);toast(set.has(id)?'Video saved to favourites ♥':'Video removed from favourites');if(state.currentVideo?.id===id)el('playerFav').textContent=set.has(id)?'♥ Saved':'♡ Save';paint()}
 function favChannel(id){const set=new Set(state.favoriteChannels);set.has(id)?set.delete(id):set.add(id);state.favoriteChannels=[...set];safeSet('pgh_channel_favs',state.favoriteChannels);toast(set.has(id)?'Channel added to favourites ♥':'Channel unpinned');paint()}
@@ -976,7 +488,7 @@ function setDramaPlayerAmbience(v){
 }
 function watchVideo(v,resume=false){setDramaPlayerAmbience(v);state.currentVideo=v;state.resumeVideoId=resume?v.id:null;state.history=[v.id,...state.history.filter(x=>x!==v.id)].slice(0,25);safeSet('pgh_history',state.history);state.historyData={...(state.historyData||{}),[v.id]:{id:v.id,title:v.title,channel:v.channel,channelId:v.channelId,category:v.category,date:v.date,description:v.description}};state.historyData=Object.fromEntries(state.history.map(id=>[id,state.historyData[id]]).filter(pair=>pair[1]));safeSet('pgh_history_data',state.historyData);el('playerTitle').textContent=v.title;el('playerSource').textContent=v.channel;el('playerSubtitle').textContent=v.description||'Watching from the original YouTube channel';el('openYouTube').href=videoURL(v.id);el('playerFav').textContent=state.favoriteVideos.includes(v.id)?'♥ Saved':'♡ Save';el('playbackNotice').hidden=true;el('playerOverlay').hidden=false;document.body.style.overflow='hidden';const box=el('videoBox');box.innerHTML='';const frame=document.createElement('iframe');frame.id='youtubeFrame';frame.src=`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(window.location.origin||'')}`;frame.title=v.title;frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';box.appendChild(frame);loadPlayerApi();if(window.YT?.Player)installIframePlayer(v.id);const previousInsight=el('playerOverlay').querySelector('.pgh-story-insight-player');if(previousInsight)previousInsight.remove();if(v.category==='dramas'||v.category==='movies'){const temp=document.createElement('div');temp.innerHTML=storyInsightMarkup(v,true);const details=el('playerOverlay').querySelector('.player-details');if(details&&temp.firstElementChild)details.insertAdjacentElement('afterend',temp.firstElementChild)}el('closePlayer').focus()}
 function closeVideo(){saveWatchPosition();state.resumeVideoId=null;if(state.ytPlayer){try{state.ytPlayer.destroy()}catch{}state.ytPlayer=null}el('videoBox').innerHTML='';el('playerOverlay').hidden=true;document.body.style.overflow='';state.currentVideo=null}
-function openChannelVideos(c){state.archiveChannel=c.id;state.archiveCategory='all';state.archivePeriod='all';state.archiveQuery='';state.archiveLimit=30;navTo('archive')}
+function openChannelVideos(c){window.open('https://www.youtube.com/@'+encodeURIComponent(c.handle)+'/videos','_blank','noopener')}
 function searchShow(show){state.query=show.name;el('searchInput').value=show.name;navTo('search');doSearch(show.query,show.channelId,true)}
 
 async function loadArchive(){
@@ -1008,7 +520,7 @@ async function doSearch(q,channelId='',isShow=false){
  state.searchMode='feeds';state.searchMessage='Matches in recently indexed uploads. For full archives, use Search all YouTube.';paint();
 }
 function changeSearch(input){state.query=input;clearTimeout(state.searchTimer);if(input.trim()){if(state.page!=='search')navTo('search');state.searchTimer=setTimeout(()=>doSearch(input),380)}else{state.searchResults=[];state.searchLoading=false;state.searchRequest++;if(state.page==='search')paint()}}
-function bindEvents(){el('searchInput').addEventListener('input',e=>changeSearch(e.target.value));el('searchInput').addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target.value){e.target.value='';changeSearch('')}});el('topDashboard').addEventListener('click',()=>navTo('dashboard'));el('languageButton').addEventListener('click',()=>{state.language=state.language==='en'?'ur':'en';safeSet('pgh_lang',state.language);paint();toast(state.language==='ur'?'زبان تبدیل ہو گئی':'Language changed')});el('closePlayer').addEventListener('click',closeVideo);el('playerOverlay').addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeVideo()});el('playerFav').addEventListener('click',()=>{if(state.currentVideo)favVideo(state.currentVideo.id)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!el('playerOverlay').hidden)closeVideo();if(e.key==='/'&&document.activeElement?.tagName!=='INPUT'){e.preventDefault();el('searchInput').focus()}});document.addEventListener('click',e=>{const nav=e.target.closest('[data-nav]');if(nav){navTo(nav.dataset.nav);return}const vid=e.target.closest('[data-video]');if(vid){e.preventDefault();const v=pickVideo(vid.dataset.video);if(v)watchVideo(v);return}const vf=e.target.closest('[data-video-fav]');if(vf){favVideo(vf.dataset.videoFav);return}const cf=e.target.closest('[data-channel-fav]');if(cf){favChannel(cf.dataset.channelFav);return}const ch=e.target.closest('[data-channel]');if(ch){const c=fromChannel(ch.dataset.channel);if(c)openChannelVideos(c);return}const sh=e.target.closest('[data-show]');if(sh){const show=SHOWS.find(s=>s.id===sh.dataset.show);if(show)searchShow(show)}});window.addEventListener('hashchange',()=>{const hash=location.hash.slice(1);if(state.page==='dashboard'&&hash==='myFavourites'){el('myFavourites')?.scrollIntoView({block:'start',behavior:'smooth'});return;}if(Object.hasOwn(PAGE_FILES,hash)){navTo(hash);return;}if(hash.startsWith('show-')){window.location.assign('./show.html?id='+encodeURIComponent(hash.slice(5)));return;}state.page=locationPage();paint();window.scrollTo(0,0)})}
+function bindEvents(){el('searchInput').addEventListener('input',e=>changeSearch(e.target.value));el('searchInput').addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target.value){e.target.value='';changeSearch('')}});el('languageButton').addEventListener('click',()=>{state.language=state.language==='en'?'ur':'en';safeSet('pgh_lang',state.language);paint();toast(state.language==='ur'?'زبان تبدیل ہو گئی':'Language changed')});el('closePlayer').addEventListener('click',closeVideo);el('playerOverlay').addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeVideo()});el('playerFav').addEventListener('click',()=>{if(state.currentVideo)favVideo(state.currentVideo.id)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!el('playerOverlay').hidden)closeVideo();if(e.key==='/'&&document.activeElement?.tagName!=='INPUT'){e.preventDefault();el('searchInput').focus()}});document.addEventListener('click',e=>{const chipBtn=e.target.closest('[data-home-chip]');if(chipBtn){state.homeChip=chipBtn.dataset.homeChip;paint();return}const nav=e.target.closest('[data-nav]');if(nav){navTo(nav.dataset.nav);return}const vid=e.target.closest('[data-video]');if(vid){e.preventDefault();const v=pickVideo(vid.dataset.video);if(v)watchVideo(v);return}const vf=e.target.closest('[data-video-fav]');if(vf){favVideo(vf.dataset.videoFav);return}const cf=e.target.closest('[data-channel-fav]');if(cf){favChannel(cf.dataset.channelFav);return}const ch=e.target.closest('[data-channel]');if(ch){const c=fromChannel(ch.dataset.channel);if(c)openChannelVideos(c);return}const sh=e.target.closest('[data-show]');if(sh){const show=SHOWS.find(s=>s.id===sh.dataset.show);if(show)searchShow(show)}});window.addEventListener('hashchange',()=>{const hash=location.hash.slice(1);if(state.page==='dashboard'&&hash==='myFavourites'){el('myFavourites')?.scrollIntoView({block:'start',behavior:'smooth'});return;}if(Object.hasOwn(PAGE_FILES,hash)){navTo(hash);return;}if(hash.startsWith('show-')){window.location.assign('./show.html?id='+encodeURIComponent(hash.slice(5)));return;}state.page=locationPage();paint();window.scrollTo(0,0)})}
 
 // ── Expanded catalogue, verified episode picker, and Pakistan-time programme guide ──
 const networkName={hum:'HUM TV',arydigital:'ARY Digital',harpalgeo:'Har Pal Geo',greentv:'Green Entertainment',ptvhome:'PTV Home',expressent:'Express TV',aajent:'Aaj Entertainment',ptvnews:'PTV News',aajnews:'Aaj TV',samaa:'SAMAA TV',dunya:'Dunya News',geonews:'Geo News',arynews:'ARY News',expressnews:'Express News',pakexperience:'The Pakistan Experience'};
@@ -1070,7 +582,6 @@ function renderLibrary(type){
   return '<div class="page-title"><span class="eyebrow">THE PAKTV COLLECTION</span><h1>'+ (isDrama?'Pakistani Drama Universe':'Comedy &amp; Political Satire')+
     '</h1><p>'+(isDrama?'Explore dramas from HUM, ARY, Geo, Green Entertainment, PTV Home and Express TV.':'Explore comedy, satire and interviews from Pakistani channels.')+
     ' Choose a show to explore verified uploads or search its original broadcaster.</p></div>'+
-    sectionBanner(type)+
     '<div class="library-tools"><div class="chips" role="group" aria-label="Programme era">'+
     [['featured','Spotlight'],['classic','Classics & libraries'],['all','All shows']].map(([id,label])=>'<button type="button" class="chip '+(state.libraryFilter===id?'active':'')+'" data-era="'+id+'">'+label+'</button>').join('')+
     '</div><div class="chips" role="group" aria-label="Broadcaster">'+
@@ -1121,7 +632,7 @@ function scheduleCards(limit=0){
 }
 function scheduleLinks(){return `<div class="source-links"><a href="https://hum.tv/" target="_blank" rel="noopener noreferrer">HUM TV ↗</a><a href="https://arydigital.tv/schedule" target="_blank" rel="noopener noreferrer">ARY Digital ↗</a><a href="https://harpalgeo.tv/schedule" target="_blank" rel="noopener noreferrer">Har Pal Geo ↗</a></div>`}
 function renderTodayMini(){return `${sectionHead('📅 Airing in Pakistan today',nowInPakistan()+' · programme schedule, not uploaded episodes','today','Full TV guide →')}${scheduleCards(6)}`}
-function renderToday(){return `<div class="page-title"><span class="eyebrow">PAKISTAN STANDARD TIME · PKT</span><h1>📅 Today on Pakistani TV</h1><p>${escapeHTML(nowInPakistan())}. Latest broadcaster listings are checked automatically; backups are labelled when used.</p></div>${sectionBanner('today')}<div class="notice-box">📺 <b>Scheduled on TV ≠ uploaded to YouTube.</b> An episode only becomes playable once its publisher makes it available. All times below are Pakistan time, not UK time.</div>${scheduleCards()}${scheduleLinks()}${state.schedule?.errors?.length?`<div class="notice-box">Some source listings could not be loaded: ${escapeHTML(state.schedule.errors.join('; '))}. Check their official schedules directly.</div>`:''}`}
+function renderToday(){return `<div class="page-title"><span class="eyebrow">PAKISTAN STANDARD TIME · PKT</span><h1>📅 Today on Pakistani TV</h1><p>${escapeHTML(nowInPakistan())}. Latest broadcaster listings are checked automatically; backups are labelled when used.</p></div><div class="notice-box">📺 <b>Scheduled on TV ≠ uploaded to YouTube.</b> An episode only becomes playable once its publisher makes it available. All times below are Pakistan time, not UK time.</div>${scheduleCards()}${scheduleLinks()}${state.schedule?.errors?.length?`<div class="notice-box">Some source listings could not be loaded: ${escapeHTML(state.schedule.errors.join('; '))}. Check their official schedules directly.</div>`:''}`}
 
 function showEpisodeFact(label,number,note,link){
   const value=number?'Episode '+number:'Not confirmed';
@@ -1299,6 +810,6 @@ document.addEventListener('click',e=>{
  if(r){const video=dashboardVideo(r.dataset.dashResume);if(video)watchVideo(video,true)}
 });
 
-state.page=locationPage();bindEvents();setInterval(()=>{if(state.currentVideo&&state.ytPlayer)saveWatchPosition()},15000);initSpotlightEvents();paint();if(state.page==='dashboard'&&location.hash==='#myFavourites')requestAnimationFrame(()=>el('myFavourites')?.scrollIntoView({block:'start'}));refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery();if(state.page==='show')loadEpisodes(0);setInterval(()=>{refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery()},15*60*1000);
+state.page=locationPage();bindEvents();setInterval(()=>{if(state.currentVideo&&state.ytPlayer)saveWatchPosition()},15000);paint();if(state.page==='dashboard'&&location.hash==='#myFavourites')requestAnimationFrame(()=>el('myFavourites')?.scrollIntoView({block:'start'}));refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery();if(state.page==='show')loadEpisodes(0);setInterval(()=>{refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery()},15*60*1000);
 })();
 

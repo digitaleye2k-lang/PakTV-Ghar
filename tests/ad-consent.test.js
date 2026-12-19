@@ -49,8 +49,6 @@ assert.equal(old.scripts.length,0,"Old consent must not authorize a new ad provi
 assert.equal(old.nodes.paktvCookieBanner.hidden,false);
 const gpc=run({version:3,googleAds:true},true);
 assert.equal(gpc.scripts.length,0);
-const kids=run({version:3,googleAds:true},false,"/kids.html");
-assert.equal(kids.scripts.length,0);
 const clicking=run();
 clicking.nodes.privacyAccept.listeners.click();
 assert.equal(clicking.writes[0].value.googleAds,true);

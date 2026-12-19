@@ -18,7 +18,7 @@ for filename in ("movie_discovery.py","refresh.py","youtube_archive.py","channel
     proc=subprocess.run(["python3","-m","py_compile",str(root/filename)],
                         capture_output=True,text=True)
     assert proc.returncode==0, proc.stderr[:1400]
-assert "music.html" in app and "Pakistani Music · DJ Lounge" in app
+assert "music.html" in app
 assert "classic Pakistani movies" not in app.lower() or "Classic Pakistani Movies" in app
 assert "youtube.com/results?search_query=classic" not in app
 assert "Search “classic Pakistani movies”" not in app
@@ -61,6 +61,4 @@ assert "pkg-originals.css?v=3" in music
 assert "pkg-original-pending" in originals_style
 proc=subprocess.run(["node","--check",str(root/"pkg-originals.js")],capture_output=True,text=True)
 assert proc.returncode==0,proc.stderr[:1400]
-for page in ("kids.html",):
-    assert "music.html" in (root/page).read_text(encoding="utf-8")
 print("Music page, DJ playlists, verified movie discovery and safe player checks passed.")

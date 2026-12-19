@@ -1,0 +1,123 @@
+/* PakTV Ghar — YouTube-inspired, media-first theme. Loaded last. */
+:root{--yt-bg:#0f0f0f;--yt-surface:#272727;--yt-hover:#3f3f3f;--yt-text:#f1f1f1;--yt-muted:#aaa;--yt-line:#303030;--yt-accent:#ff0033}
+html,body{background:var(--yt-bg)!important;color:var(--yt-text);font-family:Roboto,"DM Sans",Arial,sans-serif}
+body::before,body::after,.pakistan-background-art{display:none!important}
+.app-shell{display:block;background:var(--yt-bg)}
+
+/* Top bar: logo left, search centre, actions right (fixed like YouTube) */
+.topbar{position:fixed!important;top:0;left:0;right:0;z-index:50;height:56px!important;min-height:56px!important;padding:0 16px 0 72px!important;
+  display:flex!important;align-items:center;justify-content:space-between;gap:16px;background:var(--yt-bg)!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}
+.topbar-search{flex:1;display:flex;justify-content:center}
+.topbar-search .search-shell{max-width:640px;height:40px;border:1px solid #303030;border-radius:40px;background:#121212;box-shadow:none;padding:0 16px}
+.topbar-search .search-shell:focus-within{border-color:#1c62b9}
+.search-shortcut{display:none}
+.topbar-actions .header-action{background:transparent;border:0;border-radius:20px;color:var(--yt-text);height:36px}
+.topbar-actions .header-action:hover{background:var(--yt-surface)}
+.mobile-brand{display:none}
+
+/* Sidebar: slim icon rail, expands to labelled list on wide screens */
+.sidebar{position:fixed!important;top:0;left:0;bottom:0;width:72px;z-index:60;background:var(--yt-bg)!important;border:0!important;padding:8px 4px!important;overflow:hidden auto;box-shadow:none!important}
+.sidebar .brand{position:absolute;top:0;left:0;height:56px;display:flex;align-items:center;gap:6px;padding:0 14px;text-decoration:none;color:var(--yt-text);width:auto}
+.sidebar .brand small,.sidebar-label{display:none}
+.sidebar .brand-icon{background:var(--yt-accent);color:#fff;border-radius:8px;width:30px;height:22px;font-size:11px;display:grid;place-items:center;box-shadow:none}
+.sidebar .brand strong{font-size:18px;letter-spacing:-.04em}.sidebar .brand em{color:var(--yt-text);font-style:normal}
+.sidebar .brand span:last-child{display:none}
+.main-nav{margin-top:56px;display:flex;flex-direction:column;gap:2px}
+.main-nav .nav-item,.main-nav a,.main-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:14px 0 12px;border-radius:12px;background:transparent;border:0;color:var(--yt-text);font-size:10px;text-decoration:none;cursor:pointer;box-shadow:none}
+.main-nav .nav-icon{font-size:20px;line-height:1}
+.main-nav .active,.main-nav [aria-current]{background:var(--yt-surface)}
+.main-nav a:hover,.main-nav button:hover{background:var(--yt-surface)}
+.main-nav small,.main-nav .nav-badge{display:none}
+@media(min-width:1313px){
+ .sidebar{width:240px;padding:8px 12px!important}
+ .sidebar .brand span:last-child{display:inline}
+ .main-nav .nav-item,.main-nav a,.main-nav button{flex-direction:row;justify-content:flex-start;gap:22px;padding:0 12px;height:40px;font-size:14px}
+ .main-nav .nav-icon{width:24px;text-align:center}
+ .content-area{margin-left:240px!important}
+ .topbar{padding-left:264px!important}
+}
+.content-area{margin-left:72px;padding-top:56px;min-height:100vh;background:var(--yt-bg)}
+main#mainContent{padding:0 24px 40px!important;max-width:none!important}
+
+/* Category chip bar */
+.yt-chips{position:sticky;top:56px;z-index:20;display:flex;gap:12px;overflow-x:auto;padding:12px 0;background:var(--yt-bg);scrollbar-width:none}
+.yt-chips::-webkit-scrollbar{display:none}
+.yt-chip{flex:none;border:0;border-radius:8px;background:var(--yt-surface);color:var(--yt-text);font:500 14px/1 inherit;font-family:inherit;padding:9px 12px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.yt-chip:hover{background:var(--yt-hover)}
+.yt-chip.active{background:var(--yt-text);color:#0f0f0f}
+
+/* Video grid + cards */
+.media-grid,.yt-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px 16px;margin-top:8px}
+.video-card{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;display:block;overflow:visible!important;transform:none!important}
+.video-thumb{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#222}
+.video-thumb a{display:block;width:100%;height:100%}
+.video-thumb img{width:100%;height:100%;object-fit:cover;transition:border-radius .2s}
+.video-card:hover .video-thumb{border-radius:0}
+.video-thumb .thumb-play{opacity:0}
+.source-tag{position:absolute;left:8px;bottom:8px;background:#000c;color:#fff;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:500;max-width:calc(100% - 16px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.video-body{padding:12px 4px 0!important}
+.video-body h3{font-size:16px;font-weight:600;line-height:1.35;margin:0 0 4px;color:var(--yt-text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.video-meta{display:flex;justify-content:space-between;align-items:center;color:var(--yt-muted);font-size:13px}
+.video-meta button{background:transparent;border:0;color:var(--yt-muted);cursor:pointer;font-size:18px}
+.video-meta button.saved{color:var(--yt-accent)}
+
+/* Calm everything else down: no big banners/promos */
+.page-title{margin:8px 0 0}
+.page-title .eyebrow,.page-title p{display:none}
+.page-title h1{font-size:24px;margin:8px 0}
+.section-banner,.section-headline,.movie-feature,.cinema-quick,.quick-grid,.notice-box{display:none}
+.section-head{margin:18px 0 8px}.section-head h2{font-size:20px}
+.series-grid,.channel-grid{gap:16px}
+.legal-footer{background:var(--yt-bg);border-top:1px solid var(--yt-line);color:var(--yt-muted);margin-left:0}
+
+/* Mobile: bottom tab bar like the YouTube app */
+@media(max-width:820px){
+ .sidebar{display:none}
+ .content-area{margin-left:0!important}
+ .topbar{padding:0 10px!important;gap:8px}
+ .mobile-brand{display:flex;align-items:center;gap:6px;color:var(--yt-text);text-decoration:none;font-size:16px}
+ .mobile-brand .brand-icon{background:var(--yt-accent);color:#fff;border-radius:6px;width:26px;height:19px;font-size:10px;display:grid;place-items:center}
+ .mobile-brand em{font-style:normal}
+ .header-action-label{display:none}
+ main#mainContent{padding:0 0 80px!important}
+ .yt-chips{padding:10px 12px}
+ .media-grid,.yt-grid{grid-template-columns:1fr;gap:20px}
+ .video-thumb{border-radius:0}.video-body{padding:12px 12px 0!important}
+ .mobile-tabs{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex!important;justify-content:space-around;background:var(--yt-bg);border-top:1px solid var(--yt-line);padding:6px 0 max(6px,env(safe-area-inset-bottom))}
+ .mobile-tabs a,.mobile-tabs button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;background:transparent;border:0;color:var(--yt-text);font-size:10px;text-decoration:none;padding:4px 0;min-width:0}
+ .mobile-tabs .nav-icon{font-size:20px}
+ .mobile-tabs .active{color:#fff;font-weight:700}
+}
+
+/* Overrides for the legacy horizontal-header rules in cinema.css / paktv-green.css */
+.sidebar{display:block!important;height:auto!important;flex-direction:column;right:auto!important;border-right:0!important;background:var(--yt-bg)!important}
+.sidebar .main-nav{flex:none;flex-direction:column;align-items:stretch;overflow:visible;gap:2px;margin-top:56px;min-height:0}
+.sidebar .main-nav .nav-item{width:100%;min-height:0;white-space:normal;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:14px 0 12px;border:0;border-radius:12px;background:transparent;color:var(--yt-text);font-size:10px;letter-spacing:0}
+.sidebar .main-nav .nav-item:hover{background:var(--yt-surface);color:var(--yt-text)}
+.sidebar .main-nav .nav-item.active{background:var(--yt-surface);color:#fff;font-weight:700;border:0}
+@media(min-width:1313px){
+ .sidebar .main-nav .nav-item{flex-direction:row;justify-content:flex-start;gap:22px;padding:0 12px;height:40px;font-size:14px}
+}
+.sidebar .brand{position:absolute;top:0;left:0;height:56px;padding:0 14px;width:auto}
+.video-card .pgh-story-insight,.video-card .pgh-rating{display:none!important}
+.source-tag{right:auto!important;top:auto!important;width:auto!important;letter-spacing:0!important;font-size:11px!important;text-transform:none}
+.topbar-actions{display:flex;align-items:center;gap:4px}
+.topbar-actions .header-action{display:flex;flex-direction:row;align-items:center;gap:6px;padding:0 12px;font-size:13px;width:auto}
+html body,html body .app-shell,html body .content-area,html body main#mainContent{background:#0f0f0f!important;background-image:none!important}
+.content-area::before,.content-area::after,main#mainContent::before{display:none!important}
+
+/* Movies page: strip promo strips, keep search + grids */
+.movie-info-strip,.classic-movie-refresh,.movie-copyright-note,.movie-count{display:none!important}
+.movie-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))!important;gap:24px 16px!important}
+.cinema-heading,.cinema-heading h2{margin:0}
+.cinema-heading h2,.classic-movie-search h2,.movie-page h2{font-size:20px!important;font-weight:700;margin:20px 0 8px}
+.cinema-heading p,.cinema-heading .cinema-arrow{color:var(--yt-muted)}
+.cinema-video-rail{gap:16px}
+.cinema-video-rail .video-card{flex:0 0 300px}
+@media(max-width:820px){.sidebar{display:none!important}.cinema-video-rail .video-card{flex-basis:260px}}
+
+/* Neutralise the old green panels on the TV Shows / Comedy library pages */
+.library-tools{background:#181818!important;border:1px solid #303030!important;box-shadow:none!important;border-radius:12px!important}
+.library-tools .chip,.library-tools .chips button{background:#272727!important;border:0!important;color:#f1f1f1!important;border-radius:8px!important}
+.library-tools .chip.active,.library-tools .chips button.active{background:#f1f1f1!important;color:#0f0f0f!important}
+.series-card,.show-card{background:#181818!important;border:0!important;border-radius:12px!important;box-shadow:none!important}

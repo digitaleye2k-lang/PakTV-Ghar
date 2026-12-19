@@ -1,0 +1,5 @@
+/* Music page: same neutral, media-first palette as the rest of the site. Loaded last. */
+:root{--bg:#0f0f0f;--green:#272727;--green2:#3f3f3f;--mint:#f1f1f1;--gold:#ff4e5e;--ink:#f1f1f1;--soft:#aaa}
+html body{background:#0f0f0f!important;background-image:none!important}
+.music-hero,.music-tabs,.music-panel,.dj-panel,[class*="music-"] section,section[class*="panel"]{background-image:none!important}
+.music-hero{background:#181818!important;border:1px solid #303030!important;box-shadow:none!important}
