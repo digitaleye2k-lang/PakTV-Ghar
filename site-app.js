@@ -7,7 +7,6 @@ const CHANNELS = [
  {id:'lollywoodcinema',name:'LollywoodCinema',handle:'LollywoodCinema',category:'movies',genre:'Classic Pakistani Movies',initials:'LC',colors:['#2d8b6b','#bf9b64'],description:'Publisher-managed Pakistani cinema: classics, Urdu and Punjabi films.'},
  {id:'lollywoodclassics',name:'Lollywood Classics',handle:'lollywoodclassics',category:'movies',genre:'Classic Pakistani Movies',initials:'LC',colors:['#306d6e','#b79d74'],description:'Classic Pakistani movie publishers; full-length uploads checked automatically.'},
  {id:'movieboxmovies',name:'MovieboxMovies',handle:'movieboxmovies',category:'movies',genre:'Classic Pakistani Movies',initials:'MB',colors:['#2d8b6b','#bf9b64'],description:'Pakistani full films and classic Lollywood from Moviebox.'},
- {id:'waggleworkshop',name:'The Waggle Workshop',handle:'TheWaggleWorkshop',category:'waggle',genre:'Kids learning, games & Professor Pip',initials:'WW',colors:['#22ad7c','#f3b647'],description:'Professor Pip adventures, letters, numbers, colours, animals and learning videos for children.'},
  {id:'aryfilms',name:'ARY Films',handle:'ARYFilms',category:'movies',genre:'Pakistani films & TV movies',initials:'ARY',colors:['#e87166','#863444'],description:'Full-length films and movie-length editions uploaded by ARY Films.'},
  {id:'drmmovies',name:'Pakistani Movies by DRM',handle:'pakistani_movies',category:'movies',genre:'Pakistani films & TV movies',initials:'DRM',colors:['#c8a87b','#74536b'],description:'Pakistani feature films and full-length TV films from this movie publisher channel.'},
  {id:'hum',name:'HUM TV',handle:'HUMTV',category:'dramas',initials:'HUM',colors:['#ba779f','#6145ad'],description:'Full Pakistani dramas, classic serials and popular episodes.',featured:true},
@@ -147,12 +146,7 @@ const NAV = [
  {id:'vloggers',icon:'📹',en:'YouTubers',ur:'یوٹیوبرز'},
  {id:'archive',icon:'🗓️',en:'Video Archive',ur:'پرانے ویڈیوز'},
  {id:'dashboard',icon:'🏡',en:'My PakTV Ghar',ur:'میرا پاک ٹی وی گھر'},
- {id:'zaika',icon:'🍛',en:'Desi Zaika · Food',ur:'دیسی ذائقہ',href:'./desi-zaika.html'},
- {id:'apna',icon:'🇵🇰',en:'Apna Pakistan · Culture',ur:'اپنا پاکستان',href:'./apna-pakistan.html'},
- {id:'quran',icon:'📖',en:'Learn Quran',ur:'قرآن سیکھیں',href:'./learn-quran.html'},
- {id:'yaadein',icon:'📼',en:'Yaadein · Nostalgia',ur:'یادیں',href:'./yaadein.html'},
- {id:'gupshup',icon:'☕',en:'GUPSHUP',ur:'گپ شپ',href:'./gupshup.html'},
- {id:'contact',icon:'✉️',en:'Contact Us',ur:'رابطہ',href:'./community.html#contact'}
+ {id:'quran',icon:'📖',en:'Learn Quran',ur:'قرآن سیکھیں',href:'./learn-quran.html'}
 ];
 const CATEGORY_LABELS={dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
 const el=id=>document.getElementById(id);
@@ -275,10 +269,6 @@ function spotlightChoices(){
     description:'Discover Pakistani classics, soulful qawwali, pop, indie, jazz fusion and Urdu rap, with DJ-style music sets.',
     href:'./music.html',action:'Enter the Music Lounge 🎧'});
   out.push(
-    {name:'GUPSHUP · Chai, chat & community',poster:'./assets/gupshup-chai-main.jpg',
-      subtitle:'Friends · chai · conversations',label:'DISCOVER GUPSHUP',
-      description:'Enjoy chai-time conversations, Sports & Cricket and Kids & Family discussion rooms, plus built-in reporting tools.',
-      href:'./gupshup.html',action:'Step into GUPSHUP ☕'},
     {name:'Pakistani Movies · Cinema & classics',poster:'./assets/movie-headline-1.webp',
       subtitle:'Films · classics · full movies',label:'FILM NIGHT',
       description:'Discover Pakistani cinema, browse classic film collections and rate your favourite movies.',
@@ -288,14 +278,10 @@ function spotlightChoices(){
     description:'Catch sports videos, cricket highlights, match coverage and creator commentary.',
     href:routeURL('sports'),action:'Explore sports →'});
   out.push(
-    {name:'Kids Corner · Watch, learn & play',poster:'./assets/waggle-workshop-logo.svg',
-      subtitle:'Kids videos · safe games',label:'NEW IN KIDS CORNER',
-      description:'Pakistani cartoons, Urdu rhymes and family-friendly learning games with Professor Pip.',
-      href:'./kids.html',action:'Visit Kids Corner 🌈',logo:true},
-    {name:'The Waggle Workshop · Professor Pip',poster:'./assets/waggle-workshop-logo.svg',
-      subtitle:'YouTube videos · playroom',label:'FEATURED COLLABORATION',
-      description:'Meet Professor Pip for playful learning videos and seven browser games, including Cricket Champs.',
-      href:'./waggle-workshop.html',action:'Discover the collaboration →',logo:true});
+    {name:'Kids Corner · Watch & learn',poster:thumb('Nth08aCKl4g'),
+      subtitle:'Cartoons · rhymes · learning videos',label:'KIDS CORNER',
+      description:'Pakistani cartoons, Urdu rhymes and family-friendly learning videos, chosen with parents in mind.',
+      href:'./kids.html',action:'Visit Kids Corner 🌈'});
   if(news)out.push({name:'News from Pakistan & the world',poster:thumb(news.id),
     subtitle:'Headlines · English / اردو',label:'STAY INFORMED',
     description:'Follow Pakistani and world headlines, choose Urdu or English, and catch up with trusted publisher updates.',
@@ -316,11 +302,11 @@ function spotlightChoices(){
 }
 function spotlightFallback(){
   return '<div class="spotlight-slide is-active" aria-hidden="false">'+
-    '<div class="spotlight-art"><img class="spotlight-backdrop" src="./assets/gupshup-chai-main.jpg" alt=""></div>'+
+    '<div class="spotlight-art"><img class="spotlight-backdrop" src="./assets/movie-headline-1.webp" alt=""></div>'+
     '<div class="spotlight-shade"></div><div class="spotlight-slide-inner">'+
     '<span class="spotlight-kicker">✦ PAKTV GHAR · EXPLORE</span><h1>Every story.<br>One beautiful place.</h1>'+
-    '<p class="spotlight-description">Discover dramas, films, sports, kids, games and GUPSHUP.</p>'+
-    '<div class="spotlight-buttons"><a class="btn-primary" href="./gupshup.html">Explore GUPSHUP →</a></div></div></div>';
+    '<p class="spotlight-description">Discover dramas, films, sports, music and kids.</p>'+
+    '<div class="spotlight-buttons"><a class="btn-primary" href="'+routeURL('movies')+'">Explore movies →</a></div></div></div>';
 }
 function hero(){
   const choices=spotlightChoices();
@@ -346,13 +332,13 @@ function hero(){
       '<div class="spotlight-meta"><span>'+escapeHTML(slide.subtitle)+'</span><span>Discover more →</span></div>'+
       '<p class="spotlight-description">'+escapeHTML(slide.description)+'</p>'+
       '<div class="spotlight-buttons">'+action+
-      '<a class="btn-secondary" href="./gupshup.html">GUPSHUP ☕</a></div>'+
+      '</div>'+
       '</div></article>';
   }).join(''):spotlightFallback();
   const count=choices.length;
   return '<section class="spotlight-section" aria-label="Explore PakTV Ghar featured sections">'+
     '<div class="spotlight-topline"><span class="spotlight-title">PakTV Ghar · The Spotlight</span>'+
-    '<span class="spotlight-channel-count">TV · MOVIES · SPORTS · KIDS · GUPSHUP · MORE</span></div>'+
+    '<span class="spotlight-channel-count">TV · MOVIES · SPORTS · KIDS · MORE</span></div>'+
     '<div id="spotlightCarousel" class="spotlight-stage'+(spotlightPaused||spotlightReducedMotion.matches?' is-paused':'')+
     '" aria-roledescription="carousel" aria-label="Featured Pakistani videos, pages and new features" tabindex="0">'+
     '<div class="spotlight-glimmer" aria-hidden="true"></div>'+slideMarkup+
@@ -492,21 +478,6 @@ function balancedRecent(items,limit=8){
   }
   return chosen;
 }
-function retroGamePromo(){
- return `<section class="rw-game-promo" aria-labelledby="rwGameTitle">
- <a class="rw-game-promo-art" href="https://retroworld.eu.cc/" target="_blank" rel="noopener noreferrer" aria-label="Play Beat Up Mafia at Retro World (opens in a new tab)">
-   <img src="./assets/promos/beat-up-mafia-thumb.jpg" width="160" height="160" loading="lazy" decoding="async" alt="Retro World Beat Up Mafia pixel-art game poster featuring vehicles and city action">
-   <span class="rw-game-promo-screen" aria-hidden="true"></span>
- </a>
- <div class="rw-game-promo-content">
-   <span class="rw-game-promo-kicker"><span class="rw-game-promo-dot" aria-hidden="true"></span> FROM OUR SISTER SITE · RETRO WORLD</span>
-   <h2 id="rwGameTitle">🎮 Beat Up <strong>Mafia</strong></h2>
-   <p>Take a break from TV and dive into classic top-down arcade action. Drive through the city, explore on land and water, and take to the skies.</p>
-   <span class="rw-game-promo-tags" aria-label="Game highlights"><span>🚗 Vehicles</span><span>🚁 Helicopters</span><span>🚤 Boats</span><span>🕹️ Retro action</span></span>
- </div>
- <a class="rw-game-promo-play" href="https://retroworld.eu.cc/" target="_blank" rel="noopener noreferrer" aria-label="Play Beat Up Mafia at Retro World (opens in a new tab)">▶ PLAY NOW <small>retroworld.eu.cc ↗</small></a>
- </section>`;
-}
 function renderHome(){
   const fresh=balancedRecent([...state.archiveVideos,...state.feed],12);
   const recent=new Map([...state.archiveVideos,...state.feed].map(v=>[v.id,v]));
@@ -527,16 +498,9 @@ function renderHome(){
     [['dramas','🎬','Dramas'],['movies','🎞️','Movies'],['archive','🗓️','Video archive'],['comedy','😄','Comedy'],['news','📡','News'],['sports','🏏','Sports'],['talk','🎙️','Talk shows'],['vloggers','📹','YouTubers'],['today','📅','TV today']].map(([id,icon,label])=>
       '<button type="button" class="quick-tile" data-nav="'+id+'"><span class="quick-emoji">'+icon+'</span><span class="quick-name">'+label+'</span></button>').join('')+
     '<a class="quick-tile community-home-tile" href="./kids.html"><span class="quick-emoji">🌈</span><span class="quick-name">Kids Corner</span></a>'+
-    '<a class="quick-tile community-home-tile" href="./gupshup.html"><span class="quick-emoji">☕</span><span class="quick-name">GUPSHUP</span></a>'+
     '<a class="quick-tile community-home-tile" href="./my-paktv.html"><span class="quick-emoji">🏡</span><span class="quick-name">My PakTV Ghar</span></a>'+
-    '<a class="quick-tile community-home-tile" href="./apna-pakistan.html"><span class="quick-emoji">🇵🇰</span><span class="quick-name">Apna Pakistan</span></a>'+
     '<a class="quick-tile community-home-tile" href="./learn-quran.html"><span class="quick-emoji">📖</span><span class="quick-name">Learn Quran</span></a>'+
     '</div>'+
-    retroGamePromo()+
-    '<section class="apna-home-promo" aria-label="Apna Pakistan culture and festivals">'+
-      '<div class="apna-home-promo-deco" aria-hidden="true"><span>🇵🇰</span><b>RANG · RIWAYAT</b></div>'+
-      '<div class="apna-home-promo-copy"><span class="apna-home-kicker">CELEBRATE YOUR ROOTS</span><h2>Apna Pakistan <small lang="ur">اپنا پاکستان</small></h2><p>Festival memories, regional traditions, music, food and a little Pakistan culture quiz — all in one colourful corner.</p><a href="./apna-pakistan.html">Discover Apna Pakistan ↗</a></div>'+
-     '</section>'+
     '<section class="quran-home-promo" aria-label="Learn Quran at PakTV Ghar">'+
       '<div class="quran-home-mark" lang="ar" dir="rtl">ٱقْرَأْ</div>'+
       '<div class="quran-home-info"><span class="eyebrow">📖 NEW · LEARN QURAN</span><h2>Read, learn and reflect <small lang="ur">قرآن سیکھیں</small></h2><p>Begin with Arabic letters, practise Tajweed, and learn from real Urdu and English teachers. Your lesson progress stays on your device.</p><a href="./learn-quran.html">Start Quran lessons ↗</a></div></section>'+
@@ -651,7 +615,7 @@ function sectionBanner(type){
     desc:topic||'Explore this programme and find available official episodes.'
   });
   const staticSlide=(name,image,desc,href,source='PakTV Ghar')=>({
-    title:name,image,fallback:'./assets/gupshup-chai-main.jpg',
+    title:name,image,fallback:'./assets/movie-headline-1.webp',
     type:'link',href,desc,source
   });
   const group=uniqueVideos([...state.archiveVideos,...state.feed,...SEED_VIDEOS]);
@@ -889,7 +853,7 @@ function renderMyDashboard(){
  }).join('')}</div>`:`<div class="pgh-dash-empty">📺 No videos opened here yet. Start watching and they will appear in this space. <a href="./dramas.html">Explore dramas →</a></div>`}</section>
  <section class="pgh-dash-section"><div class="pgh-dash-header"><div><span class="eyebrow">FRESH FROM ORIGINAL PUBLISHERS</span><h2>${picks.tailored?'Picked for you':'Discover something new'}</h2><p>${picks.tailored?'Based on your topics and favourites, from the recently indexed YouTube feed.':'Choose your interests to personalise this section.'}</p></div></div>
  ${picks.videos.length?`<div class="media-grid">${picks.videos.map(videoCard).join('')}</div>`:`<div class="pgh-dash-empty">There are no matching fresh videos in the current index. <a href="./archive.html">Browse the archive →</a></div>`}</section>
- <section class="pgh-dash-extras"><h2>Explore more of your PakTV Ghar</h2><nav aria-label="Discover more"><a href="./music.html#originals">🎵 PKG Originals</a><a href="./gupshup.html">☕ GUPSHUP</a><a href="./desi-zaika.html">🍛 Desi Zaika</a><a href="./yaadein.html">📼 Yaadein</a><a href="./apna-pakistan.html">🇵🇰 Apna Pakistan</a><a href="./learn-quran.html">📖 Learn Quran</a><a href="./kids.html">🌈 Kids</a></nav></section>
+ <section class="pgh-dash-extras"><h2>Explore more of your PakTV Ghar</h2><nav aria-label="Discover more"><a href="./music.html#originals">🎵 PKG Originals</a><a href="./learn-quran.html">📖 Learn Quran</a><a href="./kids.html">🌈 Kids</a></nav></section>
  <p class="pgh-dash-notice">Privacy: This dashboard uses storage in your browser, not an online account. It does not sync across devices. Clearing browser data removes your saved choices. Playback positions depend on information available from the YouTube player.</p>
  </div>`;
 }

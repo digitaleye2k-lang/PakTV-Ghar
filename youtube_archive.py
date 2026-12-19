@@ -117,11 +117,6 @@ def normalise_video(resource, channel):
     image = ((thumb.get('high') or thumb.get('medium') or thumb.get('default') or {}).get('url') or '')
     details = resource.get('contentDetails') or {}
     seconds = duration_seconds(details.get('duration', ''))
-    # Three-minute Shorts are excluded from the Waggle Workshop collaboration.
-    if channel['category'] == 'waggle' and (seconds < 181 or re.search(
-            r'\bshorts?\b|#short|grand theft auto|gta\s*6|playstation vs xbox|omaha beach',
-            title, re.I)):
-        return None
     # Music must be a substantial artist performance, not previews or Shorts.
     if channel['category'] == 'music' and (seconds < 120 or re.search(
             r'\b(?:shorts?|teaser|trailer|promo|reaction|podcast|interview|behind the scenes|bts)\b|#short',
@@ -181,7 +176,7 @@ def update_archive(key, previous=None, now=None, transport=None, max_channels=PE
     # Respect small test/manual sampling windows and preserve their cursor behaviour.
     priority = (sorted(
                    [source for source in CHANNELS if
-                    ((source.get('category') in ('sports', 'kids', 'waggle') or
+                    ((source.get('category') in ('sports', 'kids') or
                       source.get('id') in ('lollywoodcinema','movieboxmovies',
                                           'cokestudio','talhaanjum','jaubi','emipakistan'))
                      and not (cache.get(source['id']) or {}).get('lastFetchedAt'))

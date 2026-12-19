@@ -34,7 +34,6 @@ SOURCES={
 'lollywoodcinema':('LollywoodCinema','LollywoodCinema','movies'),
 'lollywoodclassics':('Lollywood Classics','lollywoodclassics','movies'),
 'movieboxmovies':('MovieboxMovies','movieboxmovies','movies'),
-'waggleworkshop':('The Waggle Workshop','TheWaggleWorkshop','waggle'),
 'kidsland':('Kids Land','kidslandofficial','kids'),
 'kidsmadani':('Kids Madani Channel','kidsmadanichannel','kids'),
 'salamkids':('Salam Kids TV','salamkidstvofficial','kids'),

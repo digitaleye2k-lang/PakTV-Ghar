@@ -1,14 +1,5 @@
 # PakTV Ghar site media
 
-## GUPSHUP tea gallery
-The gallery uses the owner-supplied assets in this folder:
-
-- `gupshup-chai-main.jpg` — courtyard tea conversation photo
-- `gupshup-chai-rooftop.jpg` — rooftop conversation photo
-- `gupshup-chai-poster.jpg` — silent-loop poster
-- `gupshup-loop.mp4` — muted looping tea video, without visible captions
-
-These assets are already uploaded to the repository and referenced from `gupshup.html`.
 
 ## Homepage Pakistani flag artwork
 

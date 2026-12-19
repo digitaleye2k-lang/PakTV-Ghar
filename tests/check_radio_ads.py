@@ -52,16 +52,13 @@ for name in ("index.html","today.html","movies.html","news.html","comedy.html","
              "talk.html","vloggers.html"):
     page=(root/name).read_text(encoding="utf-8")
     assert 'cookie-consent.js?v=adsense3' in page and 'paktvBannerSection' not in page,name
-for name in ("music.html","gupshup.html","community.html","privacy.html","disclaimer.html"):
+for name in ("music.html","privacy.html","disclaimer.html"):
     page=(root/name).read_text(encoding="utf-8")
     for marker in ('data-paktv-auto-ads="yes"','cookie-consent.js','ads-standalone.css',
                    'cookie-consent.css','data-privacy-settings'):
         assert marker in page, name+": missing "+marker
     assert 'cookie-consent.js?v=adsense3' in page
-for name in ("community.html","gupshup.html"):
-    page=(root/name).read_text(encoding="utf-8")
-    assert 'cookie-consent.js?v=adsense3' in page, name+" must include AdSense-only consent"
-for name in ("kids.html","waggle-play.html","waggle-workshop.html"):
+for name in ("kids.html",):
     page=(root/name).read_text(encoding="utf-8")
     assert 'data-paktv-auto-ads' not in page and 'cookie-consent.js' not in page,name
     assert 'ad-banner.html' not in page and 'ads-standalone.css' not in page,name

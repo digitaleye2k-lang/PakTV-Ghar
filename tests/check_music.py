@@ -61,6 +61,6 @@ assert "pkg-originals.css?v=3" in music
 assert "pkg-original-pending" in originals_style
 proc=subprocess.run(["node","--check",str(root/"pkg-originals.js")],capture_output=True,text=True)
 assert proc.returncode==0,proc.stderr[:1400]
-for page in ("kids.html","gupshup.html","waggle-workshop.html"):
+for page in ("kids.html",):
     assert "music.html" in (root/page).read_text(encoding="utf-8")
 print("Music page, DJ playlists, verified movie discovery and safe player checks passed.")

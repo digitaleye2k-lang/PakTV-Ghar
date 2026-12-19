@@ -45,15 +45,14 @@ assert "35cc81b7-a472-4dad-9fc9-bb36f86c1158.jpg" in app
 assert "4595f7b2-1bc7-4e26-9369-d7f1e9d2ae26.jpg" in app
 assert "cad2d0ce-b651-4f07-a409-9293e0a39a76.jpg" in app
 assert "movie-headline-"+ "'+(active+1)+'.webp" in app
-for label in ("GUPSHUP · Chai, chat & community", "Kids Corner · Watch, learn & play",
+for label in ("Kids Corner · Watch & learn",
               "Pakistani Movies · Cinema & classics", "Pakistani Sports · Cricket & beyond",
-              "The Waggle Workshop · Professor Pip", "RetroWorld · Play retro games"):
+              "RetroWorld · Play retro games"):
     assert label in app, "Homepage feature missing: "+label
 for fragment in ("sectionBanner('news')","sectionBanner('comedy')"):
     assert fragment not in app, "Generic category pages should use sectionBanner(cat)"
-gupshup=(root/"gupshup.html").read_text(encoding="utf-8")
 kids=(root/"kids.html").read_text(encoding="utf-8")
-for page in (gupshup,kids):
+for page in (kids,):
     assert 'data-feature-rotator' in page
     assert 'feature-rotator.js' in page and 'feature-rotator.css' in page
 feature=(root/"feature-rotator.js").read_text(encoding="utf-8")

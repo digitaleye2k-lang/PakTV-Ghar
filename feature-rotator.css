@@ -6,11 +6,8 @@
 .feature-image-controls button{display:grid;place-items:center;min-width:28px;height:28px;border:1px solid #65997c;border-radius:50%;color:#e6f8ef;background:#1d5543;font-size:12px;font-weight:850;cursor:pointer}
 .feature-image-controls button[aria-pressed=true],.feature-image-controls button:hover{background:#ffda99;border-color:#ffda99;color:#21402e}
 .feature-image-controls button:focus-visible{outline:3px solid #ffe6b3;outline-offset:2px}
-.gupshup-hero-images{position:relative}
-.gupshup-hero-images [data-feature-image]{object-position:center}
 .kids-hero-images{overflow:hidden;background:#1d5447}
 .kids-hero-images [data-feature-image]{object-fit:cover;object-position:center}
-.kids-hero-images img[data-feature-image]:first-child{object-fit:contain;background:radial-gradient(circle,#fbe5b5 0%,#e9f1d1 57%,#3b9878 100%);padding:13px}
 @media(prefers-reduced-motion:reduce){[data-feature-rotator] [data-feature-image]{transition:none}}
 
 @media(max-width:490px){.kids-hero-images{display:block!important;height:215px!important;min-height:215px!important}.kids-hero-images [data-feature-image]{height:100%}.feature-image-controls button{height:27px;min-width:27px}}

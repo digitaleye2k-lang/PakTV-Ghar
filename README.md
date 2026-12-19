@@ -15,12 +15,9 @@ PakTV Ghar is an independent discovery directory. It does not host, upload or st
 
 ## Cookie consent & advertising
 - [Privacy & Cookies Policy](./privacy.html) explains browser storage, third-party advertising and video embeds.
-- Consent is versioned and stored locally. No Adsterra script tags appear directly in index.html; third-party ad code loads only after active opt-in.
-- Separate optional choices for display ads (native + 468x60 banner) and the additional ad script. Both are off by default.
-- Compatibility fix: the 468×60 banner loads through a separate `ad-banner.html` page, while the native and additional ad scripts are dynamically inserted into the normal page only after explicit opt-in. These external scripts are **not sandboxed** and may affect browsing; the extra category may show pop-ups/redirects. Verify real advertiser behaviour before promoting it widely.
+- Consent is versioned and stored locally. Google AdSense loads only after a visitor actively opts in; it is off by default and there is no advertising on the Kids page.
 - A Cookie settings button in the footer allows later withdrawal. Reload stops the ad scripts but does not delete existing third-party cookies.
-- Domains: profitableratecpmnetwork.com and highrevenueformat.com.
-- Owner to-do: provide private contact details and carry out a real ad/cookie audit; check whether a consent management platform is required. This implementation does not guarantee legal compliance.
+- Owner to-do: carry out a real ad/cookie audit; check whether a consent management platform is required. This implementation does not guarantee legal compliance.
 
 ## YouTube Data API: episode search
 
@@ -42,19 +39,9 @@ The new **Movies** tab (`#movies`) discovers full-length Pakistani film or movie
 The archive filters movie-source uploads to require a title describing a full movie, full film, or telefilm, runtime of **at least 60 minutes**, public status, and absence of trailer/music/episode terminology. Movie uploads may be older than the regular rolling news archive. The featured Sharpasand upload is linked directly from ARY Films based on a public movie listing; videos are still hosted on YouTube, not on PakTV Ghar. Full-movie labels sometimes mean **feature-length edits of TV serials** and should not automatically be treated as cinema releases or proof of rights everywhere. Regional availability and embedding can change.
 
 ## Google AdSense
-The site includes a publisher-verification meta tag for account `ca-pub-7935805760564580`. Its exact publisher script (`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7935805760564580`) is inserted into the page **only when visitors opt in to Google AdSense advertising**, independently of the Adsterra categories. The consent version was updated to prompt every visitor again after introducing Google.
+The site includes a publisher-verification meta tag for account `ca-pub-7935805760564580`. Its exact publisher script (`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7935805760564580`) is inserted into the page **only when visitors opt in to Google AdSense advertising**. The consent version was updated to prompt every visitor again after introducing Google.
 
-To show Google Auto ads, the site must be approved in AdSense and **Auto ads enabled**. For personalised Google AdSense traffic in the UK/EEA/Switzerland, the site operator must deploy a **Google-certified TCF-compliant CMP** (for example Google Privacy & messaging) in addition to reviewing the current cookie choices. The custom site banner is not a certified TCF platform, and Adsterra's additional pop-up script may conflict with Google ad quality and policy requirements. Review the ad experiences before enabling both networks widely.
+To show Google Auto ads, the site must be approved in AdSense and **Auto ads enabled**. For personalised Google AdSense traffic in the UK/EEA/Switzerland, the site operator must deploy a **Google-certified TCF-compliant CMP** (for example Google Privacy & messaging) in addition to reviewing the current cookie choices. The custom site banner is not a certified TCF platform. Review the ad experience before enabling ads widely.
 
-## Community, visitor countries and contact
-
-The site now includes [**Community**](./community.html) and an optional homepage visitor-count widget.
-
-- A **country visitor dashboard** displays aggregate visits and country rankings. Recording a visit is optional and requires clicking **Count my visit**, with notice of temporary IP/browser processing.
-- **Anonymous guest discussions** include separate General, Dramas, Movies, Comedy, Political shows and YouTubers rooms, with an anti-insult/slur filter, post limits, report buttons and human moderator review.
-- **Contact Us**, **Report a problem** and **Moderator application** are private forms. Owners can review an authenticated private inbox; accepted moderators get separate restricted privileges.
-- **No backend means no data collection**: pages display a clear setup notice and prevent chat/forms from submitting until Supabase is configured.
-
-The complete backend schema, visitor-count Edge Function and setup instructions are in [community/SETUP.md](./community/SETUP.md).
-
-**Important:** Installing the Supabase app or adding these website files does not create tables in a particular project. Choose a real Supabase project, run its schema migration, deploy the visitor function and add that project's **public** URL and **publishable** key to \`community-config.js\`. Never put a Supabase **service_role** key in the site or a repository. Enable CAPTCHA and moderate public chat before launching widely.
+## Star ratings
+Show and movie star ratings are stored in Supabase using an anonymous browser session (see `ratings.js` and `community/migrations/20261018_content_ratings.sql`). Put only the project's **public** URL and **publishable** key in `community-config.js`; never put a service_role key in the site or a repository.

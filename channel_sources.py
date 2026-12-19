@@ -23,8 +23,6 @@ CHANNELS = [
  {'id':'zamadbaig','name':'Zamad Baig','handle':'ZamadBaigOfficial','category':'music','genre':'Covers & Ghazal'},
  {'id':'hassanroshaan','name':'Hassan & Roshaan','handle':'hassanroshaan','category':'music','genre':'Indie & Acoustic'},
  {'id':'kashmir','name':'Kashmir The Band','handle':'kashmirtheband','category':'music','genre':'Indie & Rock'},
- # Co-branded family learning channel; handle verified by YouTube API on refresh.
- {'id':'waggleworkshop','name':'The Waggle Workshop','handle':'TheWaggleWorkshop','category':'waggle','genre':'Kids learning videos'},
  # Parent-curated Pakistani children's channels; YouTube API verifies handles and publisher IDs.
  {'id':'kidsland','name':'Kids Land','handle':'kidslandofficial','category':'kids','genre':'Cartoons & stories'},
  {'id':'kidsmadani','name':'Kids Madani Channel','handle':'kidsmadanichannel','category':'kids','genre':'Learning & values'},

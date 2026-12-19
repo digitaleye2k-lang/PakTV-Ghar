@@ -1,4 +1,4 @@
-/* Small accessible image slideshow for standalone Kids and GUPSHUP heroes. */
+/* Small accessible image slideshow for standalone Kids hero. */
 (()=>{
 "use strict";
 function attach(root){
