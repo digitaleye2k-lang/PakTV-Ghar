@@ -455,7 +455,7 @@ function latestVideos(){const d=v=>v.published||v.date||'';return uniqueVideos([
 const FOOD_CHANNELS=new Set(['foodfusion','kunfoods','kitchenamna','ruby','ijazfood','villagefood','streetfoodpk']);
 function cookingVideos(){return uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>(FOOD_CHANNELS.has(v.channelId)||v.category==='cooking')&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''))}
 const CREATOR_CHANNELS=new Set(['ducky','rhs','maaz','irfanjunejo','wildlens','junaid','mooroo']);
-const GAMING_CHANNELS=new Set(['duckyextra','staranonymous','mrjayplays','drpikachu','legendsam']);
+const GAMING_CHANNELS=new Set(['duckyextra','staranonymous','mrjayplays','legendsam']);
 function gamingVideos(){return uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>(GAMING_CHANNELS.has(v.channelId)||v.category==='gaming')&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>isoDate(b).localeCompare(isoDate(a)))}
 function creatorVideos(){return uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>(CREATOR_CHANNELS.has(v.channelId)||v.category==='creators')&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''))}
 function categoryList(cat){return cat==='gaming'?gamingVideos():cat==='youtubers'?creatorVideos():cat==='cooking'?cookingVideos():cat==='latest'?latestVideos():cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false)}

@@ -98,7 +98,6 @@ CHANNELS = [
  {'id':'duckyextra','name':'Ducky Extra','handle':'DuckyExtra','category':'gaming','genre':'Gaming'},
  {'id':'staranonymous','name':'Star Anonymous','handle':'StarAnonymous','category':'gaming','genre':'Gaming'},
  {'id':'mrjayplays','name':'MrJayPlays','handle':'MrJayPlays','category':'gaming','genre':'Gaming'},
- {'id':'drpikachu','name':'Doctor Pikachu','handle':'DoctorPikachu','category':'gaming','genre':'Gaming'},
  {'id':'legendsam','name':'Legend Sam','handle':'LegendSam','category':'gaming','genre':'Gaming'},
 ]
 # Use a stable identifier; not a claim about a channel's verified badge.
