@@ -144,12 +144,13 @@ const NAV = [
  {id:'youtubers',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.3-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="m16 7.5 5-2.5v8l-5-2.5z"/></svg>',en:'Creators',ur:'یوٹیوبرز'},
  {id:'gaming',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h4M8 7v4"/><path d="M15 8.5h.01M17.5 11h.01" stroke-width="2.6"/><path d="M7 4h10a5 5 0 0 1 5 5v4.5a3.5 3.5 0 0 1-6.3 2.1L14 13h-4l-1.7 2.6A3.5 3.5 0 0 1 2 13.5V9a5 5 0 0 1 5-5z"/></svg>',en:'Gaming',ur:'گیمنگ'},
  {id:'cooking',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v2a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z"/><path d="M9 7.5c0-1.5 1.5-1.5 1.5-3M13.5 7.5c0-1.5 1.5-1.5 1.5-3"/></svg>',en:'Cooking',ur:'کھانا'},
+ {id:'kids',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><circle cx="5.5" cy="6" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><path d="M9.5 15.5a3.5 3.5 0 0 0 5 0"/><path d="M9.6 11.6h.01M14.4 11.6h.01" stroke-width="2.6"/></svg>',en:'Kids',ur:'بچے'},
  {id:'random',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c4 0 6 10 10 10H21M3 17h3.5c1.6 0 2.8-1.6 3.8-3.5M14 9.5C15 8 16 7 17.5 7H21"/><path d="m18.5 4.5 2.5 2.5-2.5 2.5M18.5 14.5l2.5 2.5-2.5 2.5"/></svg>',en:'Random',ur:'رینڈم'},
  {id:'playlists',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h12M4 11h12M4 16h7"/><path d="m15 14 6 3.5-6 3.5z"/></svg>',en:'Playlists',ur:'پلے لسٹ'},
  {id:'games',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><path d="M15.5 11.5h.01M18 13.5h.01" stroke-width="2.6"/></svg>',en:'Games',ur:'گیمز'},
  {id:'apps',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><path d="M17 13.5v7M13.5 17h7"/></svg>',en:'Apps',ur:'ایپس'}
 ];
-const CATEGORY_LABELS={gaming:'Pakistani Gamers & Live Streams',youtubers:'Pakistani YouTubers & Vloggers',cooking:'Pakistani Cooking & Recipes',latest:'Latest',music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
+const CATEGORY_LABELS={kids:'Kids: Cartoons, Rhymes & Learning',gaming:'Pakistani Gamers & Live Streams',youtubers:'Pakistani YouTubers & Vloggers',cooking:'Pakistani Cooking & Recipes',latest:'Latest',music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
 const el=id=>document.getElementById(id);
 const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeGet=(key,fallback)=>{try{const x=JSON.parse(localStorage.getItem(key));return x??fallback}catch{return fallback}};
@@ -166,7 +167,7 @@ const catVideos=cat=>{const real=uniqueVideos([...state.archiveVideos,...state.f
   const pool=real.length>=8?real:uniqueVideos([...real,...SEED_VIDEOS.filter(v=>!cat||v.category===cat)]);
   return pool.sort((a,b)=>isoDate(b).localeCompare(isoDate(a)))};
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!(v.source==='dailymotion'?/^[A-Za-z0-9]{6,24}$/:/^[\w-]{11}$/).test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={blog:'./blog.html',apps:'./apps.html',gaming:'./gaming.html',games:'./games.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={kids:'./kids.html',blog:'./blog.html',apps:'./apps.html',gaming:'./gaming.html',games:'./games.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -356,6 +357,7 @@ function homeRows(){
     ['music','Music','music',byDate(clean(catVideos('music')))],
     ['creators','Creators & vlogs','youtubers',clean(creatorVideos())],
     ['gaming','Gaming','gaming',clean(gamingVideos())],
+    ['kids','Kids','kids',clean(kidsVideos())],
     ['sports','Sports','sports',byDate(clean(catVideos('sports')))],
     ['cooking','Cooking','cooking',clean(cookingVideos())],
     ['news','News','news',byDate(clean(catVideos('news')))]
@@ -484,10 +486,15 @@ function latestVideos(){const d=v=>v.published||v.date||'';return uniqueVideos([
 const FOOD_CHANNELS=new Set(['foodfusion','kunfoods','kitchenamna','ruby','ijazfood','villagefood','streetfoodpk']);
 function cookingVideos(){return uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>(FOOD_CHANNELS.has(v.channelId)||v.category==='cooking')&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''))}
 const CREATOR_CHANNELS=new Set(['ducky','rhs','maaz','irfanjunejo','wildlens','junaid','mooroo']);
+const KIDS_CHANNELS=new Set(['kidsland','kidsmadani','salamkids','urdukidsstudio']);
+function isKidsVideo(v){return !!v&&KIDS_CHANNELS.has(v.channelId)}
+function kidsVideos(){const all=uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>KIDS_CHANNELS.has(v.channelId)&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>isoDate(b).localeCompare(isoDate(a)));
+  const by={};all.forEach(v=>(by[v.channelId]=by[v.channelId]||[]).push(v));const qs=Object.values(by),out=[];
+  for(let i=0;out.length<all.length;i++)qs.forEach(q=>{if(q[i])out.push(q[i])});return out}
 const GAMING_CHANNELS=new Set(['duckyextra','staranonymous','mrjayplays','legendsam']);
 function gamingVideos(){return uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>(GAMING_CHANNELS.has(v.channelId)||v.category==='gaming')&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>isoDate(b).localeCompare(isoDate(a)))}
 function creatorVideos(){return uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>(CREATOR_CHANNELS.has(v.channelId)||v.category==='creators')&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''))}
-function categoryList(cat){return cat==='gaming'?gamingVideos():cat==='youtubers'?creatorVideos():cat==='cooking'?cookingVideos():cat==='latest'?latestVideos():cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false)}
+function categoryList(cat){return cat==='kids'?kidsVideos():cat==='gaming'?gamingVideos():cat==='youtubers'?creatorVideos():cat==='cooking'?cookingVideos():cat==='latest'?latestVideos():cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false)}
 function renderCategory(cat){
   const list=categoryList(cat);
   const chans=[...new Set(list.map(v=>v.channel).filter(Boolean))].slice(0,14);
@@ -589,7 +596,7 @@ async function loadArchive(){
     state.archiveError=false;
     state.archiveLoaded=true;
     if(state.page==='show'&&LIBRARY.find(s=>s.id===showId())?.type!=='drama')loadEpisodes(0);
-    else if(['archive','home','youtubers','gaming','games','apps','blog','channel','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
+    else if(['archive','home','youtubers','gaming','kids','games','apps','blog','channel','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
   }catch{
     state.archiveLoaded=true;
     state.archiveError=true;
@@ -920,7 +927,8 @@ document.addEventListener('click',e=>{
     }
   }
   function renderUpNext(v){
-    const pool=uniqueVideos([...catVideos(v.category||'dramas'),...homeFeed('all')]).filter(x=>x.id!==v.id&&x.embeddable!==false).slice(0,14);
+    const kid=isKidsVideo(v);el('playerOverlay')&&el('playerOverlay').classList.toggle('kids-mode',kid);
+    const pool=(kid?kidsVideos():uniqueVideos([...catVideos(v.category||'dramas'),...homeFeed('all')])).filter(x=>x.id!==v.id&&x.embeddable!==false).slice(0,14);
     el('upNext').innerHTML='<h3>Up next</h3>'+pool.map(videoCard).join('');
   }
   function extras(v){
@@ -950,11 +958,11 @@ document.addEventListener('click',e=>{
 })();
 
 /* ---------- Random video tab ---------- */
-const RAND_CHIPS=[['all','🎲 Anything'],['dramas','TV Shows'],['movies','Movies'],['comedy','Comedy'],['music','Music'],['sports','Sports'],['news','News'],['cooking','Cooking'],['youtubers','Creators'],['gaming','Gaming']];
+const RAND_CHIPS=[['all','🎲 Anything'],['dramas','TV Shows'],['movies','Movies'],['comedy','Comedy'],['music','Music'],['sports','Sports'],['news','News'],['cooking','Cooking'],['youtubers','Creators'],['gaming','Gaming'],['kids','Kids']];
 state.randCat='all';state.randVideo=null;state.randFirst=true;
 function randPool(){
   const lists=state.randCat==='all'?[catVideos('dramas'),movieVideos(),catVideos('comedy'),catVideos('music'),catVideos('sports'),catVideos('news'),cookingVideos(),creatorVideos(),gamingVideos()].flat()
-    :state.randCat==='movies'?movieVideos():state.randCat==='cooking'?cookingVideos():state.randCat==='youtubers'?creatorVideos():state.randCat==='gaming'?gamingVideos():catVideos(state.randCat);
+    :state.randCat==='movies'?movieVideos():state.randCat==='cooking'?cookingVideos():state.randCat==='youtubers'?creatorVideos():state.randCat==='gaming'?gamingVideos():state.randCat==='kids'?kidsVideos():catVideos(state.randCat);
   return uniqueVideos(lists).filter(v=>v.embeddable!==false&&v.availableGB!==false&&(v.durationSeconds||600)>=60);
 }
 function randEmbed(v,muted){

@@ -429,3 +429,6 @@ body.game-open{overflow:hidden}
 .header-advertise{text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 @media(max-width:600px){.header-advertise .header-action-label{display:none}}
 @media(max-width:420px){.header-advertise{display:none!important}}
+/* Kids mode: no comments, kids-only Up next */
+.player-overlay.kids-mode .watch-comments{display:none!important}
+.player-overlay.kids-mode .up-next>h3::after{content:" · Kids";color:#5ee2a8}
