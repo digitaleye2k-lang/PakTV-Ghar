@@ -143,6 +143,7 @@ const NAV = [
  {id:'news',icon:'📡',en:'News',ur:'خبریں'},
  {id:'cooking',icon:'🍳',en:'Cooking',ur:'کھانا'},
  {id:'random',icon:'🎲',en:'Random',ur:'رینڈم'},
+ {id:'playlists',icon:'📜',en:'Playlists',ur:'پلے لسٹ'},
  {id:'games',icon:'🎮',en:'Games',ur:'گیمز',href:'https://retroworld.eu.cc/',external:true}
 ];
 const CATEGORY_LABELS={cooking:'Pakistani Cooking & Recipes',latest:'Latest',music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
@@ -159,7 +160,7 @@ const thumb=id=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`
 const fromChannel=id=>CHANNELS.find(c=>c.id===id);
 const catVideos=cat=>uniqueVideos([...state.archiveVideos,...state.feed,...SEED_VIDEOS].filter(v=>!cat||v.category===cat)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''));
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!(v.source==='dailymotion'?/^[A-Za-z0-9]{6,24}$/:/^[\w-]{11}$/).test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',random:'./random.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -229,7 +230,7 @@ function storyInsightMarkup(v,player=false){
   const notes=autoStoryNotes(v);
   return `<details class="pgh-story-insight${player?' pgh-story-insight-player':''}"${player?' open':''}><summary><span>✨</span> ${kind} summary &amp; review <span class="pgh-story-auto">AUTO</span></summary><div class="pgh-story-content"><div><strong>📖 Story summary</strong><p>${escapeHTML(notes.summary)}</p></div><div><strong>⭐ What to expect · watch review</strong><p>${escapeHTML(notes.review)}</p></div><div class="pgh-story-source">Automatically generated from ${escapeHTML(notes.origin.toLowerCase())}. Not a transcript-based recap, independently watched review or viewer rating. <a href="${videoURL(v.id)}" target="_blank" rel="noopener noreferrer">Check the original listing ↗</a></div></div></details>`;
 }
-function videoCard(v){const saved=state.favoriteVideos.includes(v.id);return `<article class="video-card"><div class="video-thumb"><a href="${vurl(v)}" data-video="${escapeHTML(v.id)}" aria-label="Watch ${escapeHTML(v.title)} here"><img src="${vthumb(v)}" alt="" loading="lazy" onerror="this.style.opacity='.15'"><span class="thumb-play" aria-hidden="true">▶</span><span class="source-tag">${escapeHTML(v.channel)}</span></a></div><div class="video-body"><h3>${escapeHTML(v.title)}</h3><div class="video-meta"><span>${escapeHTML(v.date||'Watch now')}</span><button type="button" data-video-fav="${escapeHTML(v.id)}" class="${saved?'saved':''}" title="${saved?'Remove favourite':'Add favourite'}" aria-label="${saved?'Remove from':'Add to'} favourites">${saved?'♥':'♡'}</button></div>${v.category==='movies'?rateAnchor('movie',v.id):''}${(v.category==='dramas'||v.category==='movies')?storyInsightMarkup(v):''}</div></article>`}
+function videoCard(v){const saved=state.favoriteVideos.includes(v.id);return `<article class="video-card"><div class="video-thumb"><a href="${vurl(v)}" data-video="${escapeHTML(v.id)}" aria-label="Watch ${escapeHTML(v.title)} here"><img src="${vthumb(v)}" alt="" loading="lazy" onerror="this.style.opacity='.15'"><span class="thumb-play" aria-hidden="true">▶</span><span class="source-tag">${escapeHTML(v.channel)}</span></a></div><div class="video-body"><h3>${escapeHTML(v.title)}</h3><div class="video-meta"><span>${escapeHTML(v.date||'Watch now')}</span><button type="button" data-video-fav="${escapeHTML(v.id)}" class="${saved?'saved':''}" title="${saved?'Remove favourite':'Add favourite'}" aria-label="${saved?'Remove from':'Add to'} favourites">${saved?'♥':'♡'}</button><button type="button" data-pl-add="${escapeHTML(v.id)}" title="Add to playlist" aria-label="Add to playlist">☰+</button></div>${v.category==='movies'?rateAnchor('movie',v.id):''}${(v.category==='dramas'||v.category==='movies')?storyInsightMarkup(v):''}</div></article>`}
 function channelCard(c){const fav=state.favoriteChannels.includes(c.id);return `<article class="channel-card"><div class="channel-top"><div class="channel-avatar" style="--avatar-bg:linear-gradient(135deg,${c.colors[0]},${c.colors[1]})">${escapeHTML(c.initials)}</div><div><h3>${escapeHTML(c.name)}</h3><span>Official YouTube source</span></div></div><p class="channel-desc">${escapeHTML(c.description)}</p><div class="channel-actions"><button class="small-button accent" type="button" data-channel="${c.id}">▶ Videos</button><a class="small-button" href="${channelURL(c)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHTML(c.name)} on YouTube">↗ YouTube</a><button type="button" class="small-button pin ${fav?'saved':''}" data-channel-fav="${c.id}" title="${fav?'Unpin channel':'Pin favourite channel'}" aria-label="${fav?'Unpin':'Pin'} ${escapeHTML(c.name)}">${fav?'♥':'♡'}</button></div></article>`}
 function showCard(show){const channel=fromChannel(show.channelId);return `<article class="channel-card"><div class="channel-top"><div class="channel-avatar" style="--avatar-bg:linear-gradient(135deg,#ae7a67,#595491)">${show.icon}</div><div><h3>${escapeHTML(show.name)}</h3><span>${escapeHTML(show.channel)}</span></div></div><p class="channel-desc">${escapeHTML(show.description)}</p><div class="channel-actions"><button class="small-button accent" data-show="${show.id}" type="button">⌕ Find episodes</button>${channel?`<a class="small-button" href="${channelURL(channel)}" target="_blank" rel="noopener noreferrer">↗ Channel</a>`:''}</div></article>`}
 // Featured drama carousel uses artwork already indexed from official TV sources.
@@ -323,11 +324,11 @@ function categoryList(cat){return cat==='cooking'?cookingVideos():cat==='latest'
 function renderCategory(cat){
   const list=categoryList(cat);
   const chans=[...new Set(list.map(v=>v.channel).filter(Boolean))].slice(0,14);
-  const f=chans.includes(state.channelFilter)?state.channelFilter:'';
+  const f=cat!=='dramas'&&chans.includes(state.channelFilter)?state.channelFilter:'';
   const shown=f?list.filter(v=>v.channel===f):list;
   const chips='<button type="button" class="yt-chip'+(f?'':' active')+'" data-chan-chip="">All</button>'+
     chans.map(c=>'<button type="button" class="yt-chip'+(c===f?' active':'')+'" data-chan-chip="'+escapeHTML(c)+'">'+escapeHTML(c)+'</button>').join('');
-  return '<div class="yt-chips" role="group" aria-label="Filter by channel">'+chips+'</div>'+
+  return (cat==='dramas'?'':'<div class="yt-chips" role="group" aria-label="Filter by channel">'+chips+'</div>')+
     (shown.length?'<div class="media-grid yt-grid">'+shown.slice(0,state.visibleVideos).map(videoCard).join('')+'</div>'+
       (shown.length>state.visibleVideos?'<div class="load-more"><button type="button" class="btn-secondary" data-video-more>Show more</button></div>':'')
       :'<div class="notice-box">Loading the latest videos…</div>');
@@ -343,7 +344,7 @@ ${q&&!any&&!state.searchLoading?`<div class="empty-state"><div class="empty-emoj
 /* Optional owner-supplied movie banner pictures. Until uploaded, show genuine
    publisher movie thumbnails as fallback rather than broken images. */
 let movieHeadlineTimer=null;
-function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
+function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
 function toast(message){el('toast').textContent=message;el('toast').classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el('toast').classList.remove('show'),2200)}
 function favVideo(id){const set=new Set(state.favoriteVideos);const v=pickVideo(id);if(set.has(id)){set.delete(id);delete state.savedVideoData[id]}else{set.add(id);if(v)state.savedVideoData[id]=v}state.favoriteVideos=[...set];safeSet('pgh_video_favs',state.favoriteVideos);safeSet('pgh_video_data',state.savedVideoData);toast(set.has(id)?'Video saved to favourites ♥':'Video removed from favourites');if(state.currentVideo?.id===id)el('playerFav').textContent=set.has(id)?'♥ Saved':'♡ Save';paint()}
 function favChannel(id){const set=new Set(state.favoriteChannels);set.has(id)?set.delete(id):set.add(id);state.favoriteChannels=[...set];safeSet('pgh_channel_favs',state.favoriteChannels);toast(set.has(id)?'Channel added to favourites ♥':'Channel unpinned');paint()}
@@ -421,7 +422,7 @@ async function loadArchive(){
     state.archiveError=false;
     state.archiveLoaded=true;
     if(state.page==='show'&&LIBRARY.find(s=>s.id===showId())?.type!=='drama')loadEpisodes(0);
-    else if(['archive','home','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
+    else if(['archive','home','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
   }catch{
     state.archiveLoaded=true;
     state.archiveError=true;
@@ -833,6 +834,151 @@ window.addEventListener('message',e=>{
   let d=e.data;if(typeof d==='string'){try{d=JSON.parse(d)}catch{return}}
   const s=d&&(d.event==='onStateChange'?d.info:d.event==='infoDelivery'?d.info?.playerState:undefined);
   if(s===0&&el('randAuto')?.checked)randPlay();
+});
+
+/* ---------- Playlists + episode lists ---------- */
+const PL_KEY='pgh_playlists_v1';
+state.plView=null;state.plActive=null;state.epData=null;
+const plLoad=()=>{const a=safeGet(PL_KEY,[]);return Array.isArray(a)?a:[]};
+const plSave=a=>safeSet(PL_KEY,a);
+const plSnap=v=>({id:v.id,title:String(v.title||'').slice(0,200),channel:v.channel||'',channelId:v.channelId,category:v.category,date:v.date,source:v.source,thumb:v.thumb,description:v.description,embeddable:v.embeddable});
+const plId=()=>'pl'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+function plCreate(name,videos=[]){
+  const all=plLoad();if(all.length>=30){toast('Playlist limit reached (30).');return null}
+  const p={id:plId(),name:(name||'My playlist').trim().slice(0,60)||'My playlist',items:[],created:Date.now()};
+  all.push(p);plSave(all);if(videos.length)plAdd(p.id,videos);return p;
+}
+function plAdd(listId,videos){
+  const all=plLoad(),p=all.find(x=>x.id===listId);if(!p)return 0;let n=0;
+  for(const v of videos){if(p.items.length>=200)break;if(v&&v.id&&!p.items.some(i=>i.id===v.id)){p.items.push(plSnap(v));n++}}
+  plSave(all);return n;
+}
+function plRemoveVideo(listId,id){const all=plLoad(),p=all.find(x=>x.id===listId);if(!p)return;p.items=p.items.filter(i=>i.id!==id);plSave(all)}
+/* picker popup */
+let pickerVideos=[];
+function openPicker(videos,label){
+  pickerVideos=videos.filter(Boolean);if(!pickerVideos.length)return;
+  closePicker();
+  const o=document.createElement('div');o.className='vpn-overlay pl-overlay';o.id='plPicker';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');
+  o.innerHTML='<div class="vpn-card pl-card"><h2>☰+ Add to playlist</h2><p class="pl-sub">'+escapeHTML(label||pickerVideos[0].title)+'</p><div id="plPickList"></div>'+
+   '<form id="plNewForm" class="pl-new"><input id="plNewName" maxlength="60" placeholder="New playlist name" aria-label="New playlist name"><button type="submit" class="action-button primary-action">Create &amp; add</button></form>'+
+   '<div class="vpn-actions"><button type="button" class="action-button" data-pl-close>Done</button></div></div>';
+  document.body.appendChild(o);drawPicker();
+}
+function closePicker(){el('plPicker')?.remove()}
+function drawPicker(){
+  const box=el('plPickList');if(!box)return;const all=plLoad();
+  box.innerHTML=all.length?all.map(p=>{const has=pickerVideos.every(v=>p.items.some(i=>i.id===v.id));return '<button type="button" class="pl-row'+(has?' on':'')+'" data-pl-toggle="'+p.id+'"><span>'+(has?'✓':'＋')+'</span><strong>'+escapeHTML(p.name)+'</strong><em>'+p.items.length+' video'+(p.items.length===1?'':'s')+'</em></button>'}).join(''):'<p class="pl-empty">No playlists yet — create your first one below.</p>';
+}
+/* playback */
+function plPlay(listId,index,shuffle){
+  const p=plLoad().find(x=>x.id===listId);if(!p||!p.items.length)return;
+  if(shuffle){p.items=[...p.items].sort(()=>Math.random()-.5);const all=plLoad();all.find(x=>x.id===listId).items=p.items;plSave(all);index=0}
+  state.plActive={id:listId,index};watchVideo(p.items[index]);
+}
+function plStep(d){
+  const a=state.plActive;if(!a)return;const p=plLoad().find(x=>x.id===a.id);if(!p)return;
+  const i=a.index+d;if(i<0||i>=p.items.length){if(d>0){toast('Playlist finished 🎉');state.plActive=null;updateBar()}return}
+  plPlay(a.id,i);
+}
+function updateBar(){
+  const bar=el('plBar');if(!bar)return;const a=state.plActive,v=state.currentVideo;
+  if(a&&v){const p=plLoad().find(x=>x.id===a.id);const idx=p?p.items.findIndex(i=>i.id===v.id):-1;
+    if(idx<0){state.plActive=null}else{a.index=idx;bar.hidden=false;bar.innerHTML='<span>📜 <strong>'+escapeHTML(p.name)+'</strong> · '+(idx+1)+' of '+p.items.length+'</span><span class="pl-bar-btns"><button type="button" data-pl-step="-1" aria-label="Previous in playlist">⏮ Prev</button><button type="button" data-pl-step="1" aria-label="Next in playlist">Next ⏭</button><button type="button" data-pl-stop>✕ Leave playlist</button></span>';return}}
+  bar.hidden=true;bar.innerHTML='';
+}
+/* episodes */
+async function loadEpData(){if(state.epData)return state.epData;try{const r=await fetch('./data/episodes.json',{signal:AbortSignal.timeout(18000)});state.epData=r.ok?await r.json():{}}catch{state.epData={}}return state.epData}
+const showRe=/^(.*?)\s*[-–—|:,]?\s*(?:episode|epi|ep)\.?\s*#?\s*(\d{1,4})\b/i;
+async function episodesFor(v){
+  const data=await loadEpData();
+  for(const [key,val] of Object.entries(data)){
+    const eps=val&&val.episodes;if(Array.isArray(eps)&&eps.some(e=>e.id===v.id)){
+      const name=LIBRARY.find(s=>s.id===key)?.name||key.replace(/^[a-z]+-/,'').replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+      return {name,list:eps.filter(e=>e.id).map(e=>({...e,channel:e.source||v.channel,category:'dramas'}))};
+    }
+  }
+  const m=showRe.exec(v.title||'');if(!m)return null;
+  const norm=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'');const base=norm(m[1]);if(base.length<4)return null;
+  const list=[];
+  for(const x of uniqueVideos([...state.archiveVideos,...state.feed])){
+    if(x.channelId!==v.channelId)continue;const mm=showRe.exec(x.title||'');
+    if(mm&&norm(mm[1])===base)list.push({id:x.id,title:x.title,episode:Number(mm[2]),date:x.date,channel:x.channel,category:x.category,embeddable:x.embeddable,availableGB:x.availableGB,source:x.source,thumb:x.thumb});
+  }
+  return list.length>1?{name:m[1].trim(),list}:null;
+}
+function epVideo(e){return pickVideo(e.id)||{id:e.id,title:e.title,channel:e.channel,date:e.date,category:e.category||'dramas',embeddable:e.embeddable}}
+async function renderEpisodes(v){
+  let box=el('episodeList');
+  if(!box){const d=document.querySelector('#playerOverlay .player-details');if(!d)return;
+    d.insertAdjacentHTML('afterend','<div id="plBar" class="pl-bar" hidden></div><section id="episodeList" class="watch-episodes" hidden aria-label="All episodes"></section>');box=el('episodeList')}
+  box.hidden=true;box.innerHTML='';updateBar();
+  const res=await episodesFor(v);if(!res||state.currentVideo?.id!==v.id)return;
+  const seen=new Set();
+  const list=res.list.filter(e=>!seen.has(e.id)&&seen.add(e.id)).sort((a,b)=>(a.episode==null)-(b.episode==null)||(a.episode-b.episode)||String(a.date||'').localeCompare(String(b.date||'')));
+  if(list.length<2)return;
+  state.epListing=list;
+  box.innerHTML='<div class="ep-head"><h3>All episodes · '+escapeHTML(res.name)+' <span>('+list.length+' available)</span></h3><button type="button" class="action-button" data-ep-playlist>☰+ Add all to a playlist</button></div><div class="ep-scroll">'+
+    list.map(e=>{const cur=e.id===v.id,out=e.availableGB===false||e.embeddable===false;
+      return '<button type="button" class="ep-row'+(cur?' current':'')+'" data-ep="'+escapeHTML(e.id)+'"><b>'+(e.episode!=null?'Ep '+e.episode:'—')+'</b><span>'+escapeHTML(String(e.title||'').replace(/\s*[|\[(].*$/,'').slice(0,90))+'</span><em>'+escapeHTML(e.date||'')+(out?' ↗':'')+'</em></button>'}).join('')+'</div>';
+  box.hidden=false;
+  box.querySelector('.ep-row.current')?.scrollIntoView({block:'nearest'});
+}
+{const prev=watchVideo;watchVideo=function(v,resume){prev(v,resume);const row=document.querySelector('#playerOverlay .watch-actions');
+  if(row&&!el('plBtn'))row.insertAdjacentHTML('beforeend','<button type="button" id="plBtn">☰+ Playlist</button>');
+  renderEpisodes(v)}}
+/* playlist page */
+function renderPlaylists(){
+  const all=plLoad(),cur=state.plView&&all.find(p=>p.id===state.plView);
+  const form='<form class="pl-new pl-top" id="plPageForm"><input id="plPageName" maxlength="60" placeholder="Name a new playlist…" aria-label="Playlist name"><button type="submit" class="action-button primary-action">＋ Create playlist</button></form>';
+  if(cur){
+    return '<div class="pl-detail"><div class="pl-detail-head"><button type="button" class="action-button" data-pl-back>← All playlists</button><h2>'+escapeHTML(cur.name)+'</h2><span class="subtitle">'+cur.items.length+' video'+(cur.items.length===1?'':'s')+'</span></div>'+
+     '<div class="pl-detail-actions"><button type="button" class="action-button primary-action" data-pl-playall="'+cur.id+'"'+(cur.items.length?'':' disabled')+'>▶ Play all</button><button type="button" class="action-button" data-pl-shuffle="'+cur.id+'"'+(cur.items.length?'':' disabled')+'>🔀 Shuffle play</button><button type="button" class="action-button" data-pl-rename="'+cur.id+'">✎ Rename</button><button type="button" class="action-button" data-pl-delete="'+cur.id+'">🗑 Delete</button></div>'+
+     (cur.items.length?'<ol class="pl-items">'+cur.items.map((v,i)=>'<li class="pl-item"><button type="button" class="pl-item-main" data-pl-playat="'+cur.id+':'+i+'"><span class="pl-n">'+(i+1)+'</span><img src="'+escapeHTML(vthumb(v))+'" alt="" loading="lazy" onerror="this.style.opacity=\'.15\'"><span class="pl-t"><strong>'+escapeHTML(v.title)+'</strong><em>'+escapeHTML(v.channel||'')+'</em></span></button><span class="pl-ctl"><button type="button" data-pl-move="'+cur.id+':'+i+':-1" aria-label="Move up">↑</button><button type="button" data-pl-move="'+cur.id+':'+i+':1" aria-label="Move down">↓</button><button type="button" data-pl-rm="'+cur.id+':'+v.id+'" aria-label="Remove">✕</button></span></li>').join('')+'</ol>'
+      :'<div class="notice-box">This playlist is empty. Use the <b>☰+</b> button on any video to add it.</div>')+'</div>';
+  }
+  return '<div class="pl-page"><div class="section-head"><div><h2>Your playlists</h2><p class="subtitle">Line up what you want to watch and play it in a row. Saved in this browser.</p></div></div>'+form+
+   (all.length?'<div class="media-grid yt-grid">'+all.map(p=>'<article class="video-card pl-card-tile"><button type="button" class="pl-tile-art" data-pl-open="'+p.id+'">'+(p.items[0]?'<img src="'+escapeHTML(vthumb(p.items[0]))+'" alt="" loading="lazy" onerror="this.style.opacity=\'.15\'">':'<span>📜</span>')+'<b>'+p.items.length+' ▸</b></button><div class="video-body"><h3>'+escapeHTML(p.name)+'</h3><div class="pl-tile-actions"><button type="button" class="action-button primary-action" data-pl-playall="'+p.id+'"'+(p.items.length?'':' disabled')+'>▶ Play all</button><button type="button" class="action-button" data-pl-open="'+p.id+'">Open</button></div></div></article>').join('')+'</div>'
+    :'<div class="notice-box">No playlists yet. Name one above, then add videos with the <b>☰+</b> button on any video card or in the player.</div>')+'</div>';
+}
+document.addEventListener('click',e=>{
+  const t=e.target;let b;
+  if((b=t.closest('[data-pl-add]'))){e.preventDefault();const v=pickVideo(b.dataset.plAdd);if(v)openPicker([v]);return}
+  if(t.closest('#plBtn')&&state.currentVideo){openPicker([state.currentVideo]);return}
+  if(t.closest('[data-ep-playlist]')&&state.epListing){openPicker(state.epListing.map(epVideo),'All '+state.epListing.length+' episodes');return}
+  if((b=t.closest('[data-ep]'))){const ep=(state.epListing||[]).find(x=>x.id===b.dataset.ep);if(!ep)return;
+    if(ep.availableGB===false||ep.embeddable===false){window.open(videoURL(ep.id),'_blank','noopener,noreferrer');return}
+    state.plActive=null;watchVideo(epVideo(ep));return}
+  if(t.closest('[data-pl-close]')||t.id==='plPicker'){closePicker();if(state.page==='playlists')paint();return}
+  if((b=t.closest('[data-pl-toggle]'))){const all=plLoad(),p=all.find(x=>x.id===b.dataset.plToggle);if(!p)return;
+    const has=pickerVideos.every(v=>p.items.some(i=>i.id===v.id));
+    if(has){p.items=p.items.filter(i=>!pickerVideos.some(v=>v.id===i.id));plSave(all);toast('Removed from “'+p.name+'”')}
+    else{const n=plAdd(p.id,pickerVideos);toast(n?'Added to “'+p.name+'”':'Already in “'+p.name+'” (or list is full)')}
+    drawPicker();return}
+  if(t.closest('[data-pl-step]')){plStep(Number(t.closest('[data-pl-step]').dataset.plStep));return}
+  if(t.closest('[data-pl-stop]')){state.plActive=null;updateBar();toast('Left playlist mode');return}
+  if(state.page!=='playlists')return;
+  if((b=t.closest('[data-pl-open]'))){state.plView=b.dataset.plOpen;paint();window.scrollTo({top:0});return}
+  if(t.closest('[data-pl-back]')){state.plView=null;paint();return}
+  if((b=t.closest('[data-pl-playall]'))){plPlay(b.dataset.plPlayall,0);return}
+  if((b=t.closest('[data-pl-shuffle]'))){plPlay(b.dataset.plShuffle,0,true);paint();return}
+  if((b=t.closest('[data-pl-playat]'))){const [id,i]=b.dataset.plPlayat.split(':');plPlay(id,Number(i));return}
+  if((b=t.closest('[data-pl-rename]'))){const all=plLoad(),p=all.find(x=>x.id===b.dataset.plRename);const n=p&&prompt('Rename playlist',p.name);if(n&&n.trim()){p.name=n.trim().slice(0,60);plSave(all);paint()}return}
+  if((b=t.closest('[data-pl-delete]'))){const all=plLoad(),p=all.find(x=>x.id===b.dataset.plDelete);if(p&&confirm('Delete “'+p.name+'”?')){plSave(all.filter(x=>x.id!==p.id));state.plView=null;paint()}return}
+  if((b=t.closest('[data-pl-move]'))){const [id,i,d]=b.dataset.plMove.split(':');const all=plLoad(),p=all.find(x=>x.id===id);const a=Number(i),c=a+Number(d);
+    if(p&&c>=0&&c<p.items.length){[p.items[a],p.items[c]]=[p.items[c],p.items[a]];plSave(all);paint()}return}
+  if((b=t.closest('[data-pl-rm]'))){const [id,vid]=b.dataset.plRm.split(':');plRemoveVideo(id,vid);paint();return}
+});
+document.addEventListener('submit',e=>{
+  if(e.target.id==='plNewForm'){e.preventDefault();const n=el('plNewName').value;const p=plCreate(n,pickerVideos);if(p){toast('Created “'+p.name+'” with '+p.items.length+' video'+(p.items.length===1?'':'s'));el('plNewName').value='';drawPicker()}}
+  if(e.target.id==='plPageForm'){e.preventDefault();const n=el('plPageName').value;const p=plCreate(n);if(p){state.plView=p.id;paint()}}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&el('plPicker'))closePicker()});
+window.addEventListener('message',e=>{
+  if(!state.plActive||!/(^|\.)youtube(-nocookie)?\.com$/.test(new URL(e.origin).hostname))return;
+  let d=e.data;if(typeof d==='string'){try{d=JSON.parse(d)}catch{return}}
+  const s=d&&(d.event==='onStateChange'?d.info:d.event==='infoDelivery'?d.info?.playerState:undefined);
+  if(s===0)plStep(1);
 });
 state.page=locationPage();bindEvents();setInterval(()=>{if(state.currentVideo&&state.ytPlayer)saveWatchPosition()},15000);paint();if(state.page==='dashboard'&&location.hash==='#myFavourites')requestAnimationFrame(()=>el('myFavourites')?.scrollIntoView({block:'start'}));refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery();if(state.page==='show')loadEpisodes(0);setInterval(()=>{refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery()},15*60*1000);
 })();
