@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T05:15:07.753498+00:00",
+  "generatedAt": "2026-12-20T10:07:55.585361+00:00",
   "dateTimezone": "UTC",
-  "cursor": 74,
-  "musicCursor": 6,
+  "cursor": 79,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -190,7 +190,7 @@
       "uploadsId": "UUc1BSASBDsE_XYOTxD9SNmA",
       "handle": "IjazAnsariFoodSecrets",
       "checkedAt": "2026-10-12T17:34:39.493333+00:00",
-      "lastFetchedAt": "2026-12-20T01:01:32.376323+00:00"
+      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
     },
     "greentv": {
       "youtubeId": "UCF2ltLX1dnPa6-L1paPaMzw",
@@ -400,28 +400,28 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
+      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
+      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
+      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
+      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
@@ -442,21 +442,21 @@
       "uploadsId": "UUVBXum_ntfgHgHCOYtGOmEw",
       "handle": "ZaidAliTVlogs",
       "checkedAt": "2026-12-20T00:47:14.825365+00:00",
-      "lastFetchedAt": "2026-12-20T01:07:38.696596+00:00"
+      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
     },
     "shamidrees": {
       "youtubeId": "UCmnt4lY5v9EQDWWE89OXrhQ",
       "uploadsId": "UUmnt4lY5v9EQDWWE89OXrhQ",
       "handle": "shamidrees",
       "checkedAt": "2026-12-20T00:47:14.825365+00:00",
-      "lastFetchedAt": "2026-12-20T01:07:38.696596+00:00"
+      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
     },
     "shamvlogs": {
       "youtubeId": "UC7qaNVPckYkv499IUZC8xQw",
       "uploadsId": "UU7qaNVPckYkv499IUZC8xQw",
       "handle": "shamidreesvlogs",
       "checkedAt": "2026-12-20T00:49:11.700593+00:00",
-      "lastFetchedAt": "2026-12-20T01:10:05.423862+00:00"
+      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
     },
     "sistrology": {
       "youtubeId": "UCbOWx-D1d0-CiP9wc-cH93Q",
@@ -516,6 +516,24 @@
     }
   },
   "videos": [
+    {
+      "id": "bviWFF8vCVU",
+      "title": "Aloo Ki Tikki Recipe By ijaz Ansari | Potato Snacks Recipe | Homemade Snacks | Easy Snacks |",
+      "channel": "Ijaz Ansari Food Secrets",
+      "channelId": "ijazfood",
+      "youtubeChannelId": "UCc1BSASBDsE_XYOTxD9SNmA",
+      "category": "vloggers",
+      "genre": "Food & recipes",
+      "date": "2026-12-20",
+      "published": "2026-12-20T02:00:01Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 482,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/bviWFF8vCVU/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
     {
       "id": "1nHiYzedq3s",
       "title": "PSL vs IPL | Mohsin Naqvi Exclusive Press Conference | PCB Chairman - Aaj News",
@@ -66451,21 +66469,21 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "cis5IW027o4",
-      "title": "Aloo Palak Dal",
-      "channel": "Ruby Ka Kitchen",
-      "channelId": "ruby",
-      "youtubeChannelId": "UCMhx-uS3O-G_6_lTrYmDKLw",
+      "id": "QIMRAm6PDEQ",
+      "title": "Cappuccino Coffee Recipe By ijaz Ansari | Restaurant Style Cappuccino Coffee Banana Ka Tarika |",
+      "channel": "Ijaz Ansari Food Secrets",
+      "channelId": "ijazfood",
+      "youtubeChannelId": "UCc1BSASBDsE_XYOTxD9SNmA",
       "category": "vloggers",
       "genre": "Food & recipes",
-      "date": "2026-11-23",
-      "published": "2026-11-23T10:15:15Z",
+      "date": "2026-11-24",
+      "published": "2026-11-24T02:25:43Z",
       "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 513,
+      "durationSeconds": 267,
       "availableGB": true,
       "availablePK": true,
       "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/cis5IW027o4/hqdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/QIMRAm6PDEQ/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -66521,24 +66539,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/4bg-9aCopPU/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "Pxu_ijWWgO8",
-      "title": "PEHLI SI MUHABBAT - FULL MOVIE | SHEHERYAR MUNAWAR | MAYA ALI | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-11-15",
-      "published": "2026-11-15T15:00:20Z",
-      "description": "PEHLI SI MUHABBAT - FULL MOVIE | SHEHERYAR MUNAWAR | MAYA ALI | 14 Nov 2026 | ARY FILMS Pehli Si Muhabbat will give you a chance to dive into a world full of love, hate and intense emotions as the story revolves around a young guy who is madly in love with a girl to whom love is supreme and family is superior.",
-      "durationSeconds": 8862,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/Pxu_ijWWgO8/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "L1O-Gfahrrw",
@@ -67045,6 +67045,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "dLJhDxIDxZc",
+      "title": "MANGA GUJAR (1990) Full Movie | Sultan Rahi | Anjuman | Official Pakistani Movie| Classic Film",
+      "channel": "MovieboxMovies",
+      "channelId": "movieboxmovies",
+      "youtubeChannelId": "UC8Artr_jqToYkRKjgjhezmw",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2026-09-25",
+      "published": "2026-09-25T14:00:20Z",
+      "description": "Makhan Gujjar (1990), a powerful Pakistani Punjabi movie filled with action, drama, emotions, dushmani aur zabardast entertainment. Film mein Sultan Rahi apne damdaar andaaz ke saath powerful action aur memorable performance dete nazar aate hain. Yeh movie Punjabi cinema ke action aur drama ka zabardast combination hai, jisme strong characters, intense situations aur entertaining moments dekhne",
+      "durationSeconds": 9273,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/dLJhDxIDxZc/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
+    },
+    {
       "id": "8Ix-ekSoEdY",
       "title": "Rangeen | Coke Studio Nu.WAV | Hasan Raheem x Izzchughtai x Umair",
       "channel": "Coke Studio Pakistan",
@@ -67081,6 +67099,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "DGkWcFPRZu4",
+      "title": "ZABATA (1993) Full Movie | Sultan Rahi & Babra Sharif | Classic Pakistani Film",
+      "channel": "MovieboxMovies",
+      "channelId": "movieboxmovies",
+      "youtubeChannelId": "UC8Artr_jqToYkRKjgjhezmw",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2026-09-11",
+      "published": "2026-09-11T14:00:28Z",
+      "description": "Watch Zabata, a classic Pakistani Punjabi action movie packed with powerful emotions, intense action, drama, revenge, and unforgettable moments. The film takes you into a gripping story where courage, loyalty, family honor, and justice come face to face with evil and betrayal.With powerful performances, dramatic twists, thrilling action scenes, and the traditional flavor of Pakistani Punjabi",
+      "durationSeconds": 7763,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/DGkWcFPRZu4/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
+    },
+    {
       "id": "LhnAsHYP010",
       "title": "Dil | Music Video Concept",
       "channel": "Coke Studio Pakistan",
@@ -67115,24 +67151,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/FRl5nRdStxk/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "VMhPE9PVeKU",
-      "title": "DIL LAGI - FULL MOVIE | MEHWISH HAYAT | HUMAYUN SAEED | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-09-06",
-      "published": "2026-09-06T15:00:16Z",
-      "description": "DIL LAGI - FULL MOVIE | MEHWISH HAYAT | HUMAYUN SAEED | ARY FILMS | 5 SEPTEMBER 2026 | ARY FILMS Dil Lagi is a story where love is chasing Lovers and Lovers are chasing Love..",
-      "durationSeconds": 8721,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/VMhPE9PVeKU/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "4ZjVJ7xDYHo",
@@ -67223,24 +67241,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/55ORabmXir8/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "XfeZyz2Y2tM",
-      "title": "PARWARISH - FULL MOVIE | SAMAR JAFRI | AINA ASIF | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-07-19",
-      "published": "2026-07-19T15:00:09Z",
-      "description": "TRAILER: PARWARISH | SAMAR JAFRI | AINA ASIF | NAUMAAN IJAZ | REHAM RAFIQ | 18 JULY 2026 | ARY FILMS PARWARISH – A gripping tale of generational conflict, where love turns into control, and independence feels like rebellion. Samar Jafri as Wali Jahangir",
-      "durationSeconds": 8877,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/XfeZyz2Y2tM/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "_vMrPyWJY28",
@@ -72121,24 +72121,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "bIr7AMOWzzI",
-      "title": "AMANAT - FULL MOVIE | URWA HOCANE | IMRAN ABBAS | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-01-11",
-      "published": "2026-01-11T15:01:06Z",
-      "description": "AMANAT - FULL MOVIE | URWA HOCANE | IMRAN ABBAS | ARY FILMS Amanat is a story based on values and principles. Zarar is caretaking his friends’ wife upon his request. In the wake of his sudden death, Zarar is left with no choice but to marry her to provide shelter and security. However, Zarar’s love interest, out of revenge, marries his younger brother. Directed By: Shahid Shafaat",
-      "durationSeconds": 9406,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/bIr7AMOWzzI/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
-    },
-    {
       "id": "-x_D1J-20S8",
       "title": "Ulfat - SEHER, Abdul Hannan, & Shahmeer Raza Khan (Official Audio)",
       "channel": "Abdul Hannan",
@@ -75197,6 +75179,24 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/mwm5nU8jlgc/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "dRHQijfLymE",
+      "title": "Phool Mere Gulshan Ka (1974) – Mohammad Ali, Zeba, Waheed Murad, Nisho | Full Pakistani Movie",
+      "channel": "LollywoodCinema",
+      "channelId": "lollywoodcinema",
+      "youtubeChannelId": "UCMlGWm_woMhMcVYhJu8zsvA",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2022-10-06",
+      "published": "2022-10-06T08:00:11Z",
+      "description": "Movie Description/Synopsis : Phool Mere Gulshan Ka is a classic Pakistani romantic drama from 1974, featuring the legendary stars Mohammad Ali, Zeba, Waheed Murad, and Nisho. This timeless film is celebrated for its emotional storytelling, memorable dialogues, and melodious songs that remain popular even today. The movie revolves around love, family values, and emotional conflicts, portraying the",
+      "durationSeconds": 7637,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/dRHQijfLymE/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "dhegiuF1mCw",
@@ -78421,6 +78421,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "Xk6wEFqP0GE",
+      "title": "WOHTI LAI KE JANI AYE – Shaan & Saima|“Main apni izat aur mohabat leke aya hun”|Full Pakistani Movie",
+      "channel": "MovieboxMovies",
+      "channelId": "movieboxmovies",
+      "youtubeChannelId": "UC8Artr_jqToYkRKjgjhezmw",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2019-12-14",
+      "published": "2019-12-14T09:00:07Z",
+      "description": "WOHTI LAI KE JANI AYE – Shaan & Saima A dramatic Punjabi film showcasing honor, love, and family values. Starring Shaan & Saima, this film captures the raw essence of Pakistani cinema. Filled with unforgettable dialogues, emotional drama, and intense storytelling, it remains cherished by audiences who love traditional Punjabi films.",
+      "durationSeconds": 9506,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/Xk6wEFqP0GE/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
+    },
+    {
       "id": "xBxU_OYf2f8",
       "title": "05. Karachi Mera - Talha Anjum ( Prod by Kishore & Jokhay )",
       "channel": "Talha Anjum",
@@ -79697,26 +79715,8 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/HKPO2aghrhU/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "rm3Ludiw2jE",
-      "title": "Jhoom Le | Natasha Baig | Armeena Rana Khan | Bilal Ashraf | Ali Rahman | Janaan 2016",
-      "channel": "Natasha Baig",
-      "channelId": "natashabaig",
-      "youtubeChannelId": "UCfoMcYBhl7LM23G6tziMEYw",
-      "category": "music",
-      "genre": "Covers & Sufi",
-      "date": "2017-03-31",
-      "published": "2017-03-31T08:13:19Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 187,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/rm3Ludiw2jE/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; HUM TV Comedy: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Mazaaq Raat: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
