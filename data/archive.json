@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-20T01:49:02.424621+00:00",
+  "generatedAt": "2026-12-20T01:50:25.107126+00:00",
   "dateTimezone": "UTC",
-  "cursor": 34,
-  "musicCursor": 12,
+  "cursor": 39,
+  "musicCursor": 0,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
       "uploadsId": "UU_vt34wimdCzdkrzVejwX9g",
       "handle": "geonews",
       "checkedAt": "2026-10-12T17:31:11.783575+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
     },
     "ducky": {
       "youtubeId": "UC_c-RTowPbIlzMkIa_O7s6Q",
       "uploadsId": "UU_c-RTowPbIlzMkIa_O7s6Q",
       "handle": "duckybhai",
       "checkedAt": "2026-10-12T17:31:11.783575+00:00",
-      "lastFetchedAt": "2026-12-20T00:29:18.315095+00:00"
+      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
     },
     "arynews": {
       "youtubeId": "UCMmpLL2ucRHAXbNHiCPyIyg",
       "uploadsId": "UUMmpLL2ucRHAXbNHiCPyIyg",
       "handle": "ArynewsTvofficial",
       "checkedAt": "2026-10-12T17:31:11.783575+00:00",
-      "lastFetchedAt": "2026-12-20T00:29:18.315095+00:00"
+      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
     },
     "rhs": {
       "youtubeId": "UCgFG7lz7BI5hsNEifevrWSw",
       "uploadsId": "UUgFG7lz7BI5hsNEifevrWSw",
       "handle": "ranahamzasaifrhs",
       "checkedAt": "2026-10-12T17:31:11.783575+00:00",
-      "lastFetchedAt": "2026-12-20T00:29:18.315095+00:00"
+      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
     },
     "dunya": {
       "youtubeId": "UCG7xCQTxgy93j6r49wl48rw",
@@ -253,7 +253,7 @@
       "uploadsId": "UUDmQsP_LTEWPZ2AXS9eWTrQ",
       "handle": "pakistani_movies",
       "checkedAt": "2026-10-12T18:35:15.578265+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
     },
     "pcb": {
       "youtubeId": "UCiWrjBhlICf_L_RK5y6Vrxw",
@@ -428,14 +428,14 @@
       "uploadsId": "UUaQvtCweOs1RpgFIO3-ezMA",
       "handle": "hasanraheem",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
+      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
     },
     "natashabaig": {
       "youtubeId": "UCfoMcYBhl7LM23G6tziMEYw",
       "uploadsId": "UUfoMcYBhl7LM23G6tziMEYw",
       "handle": "NatashaBaigOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
+      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
     },
     "zaidalit": {
       "youtubeId": "UCVBXum_ntfgHgHCOYtGOmEw",
@@ -517,6 +517,78 @@
   },
   "videos": [
     {
+      "id": "GSpOdrT9gIQ",
+      "title": "NCCIA In Action - Latest News | 6 AM Headlines ARY News | 20th Dec 2026",
+      "channel": "ARY News",
+      "channelId": "arynews",
+      "youtubeChannelId": "UCMmpLL2ucRHAXbNHiCPyIyg",
+      "category": "news",
+      "genre": "News & politics",
+      "date": "2026-12-20",
+      "published": "2026-12-20T01:30:18Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 866,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/GSpOdrT9gIQ/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "eqeFII07BGE",
+      "title": "Indian Cricket Board's Requests Rejected by Players!",
+      "channel": "ARY News",
+      "channelId": "arynews",
+      "youtubeChannelId": "UCMmpLL2ucRHAXbNHiCPyIyg",
+      "category": "news",
+      "genre": "News & politics",
+      "date": "2026-12-20",
+      "published": "2026-12-20T01:00:37Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 417,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/eqeFII07BGE/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "xQgEPJbgx1c",
+      "title": "6 AM Latest News Headlines #breakingnews #latestnews #headlines #newsheadlines #shorts",
+      "channel": "ARY News",
+      "channelId": "arynews",
+      "youtubeChannelId": "UCMmpLL2ucRHAXbNHiCPyIyg",
+      "category": "news",
+      "genre": "News & politics",
+      "date": "2026-12-20",
+      "published": "2026-12-20T01:00:13Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 175,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/xQgEPJbgx1c/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "vVPXr_N7v4c",
+      "title": "Serious Incident in Lahore - Sad News | 5 AM Headlines ARY News | 20th Dec 2026",
+      "channel": "ARY News",
+      "channelId": "arynews",
+      "youtubeChannelId": "UCMmpLL2ucRHAXbNHiCPyIyg",
+      "category": "news",
+      "genre": "News & politics",
+      "date": "2026-12-20",
+      "published": "2026-12-20T00:30:20Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 815,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/vVPXr_N7v4c/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
       "id": "E1joG0wqub0",
       "title": "Petrol Subsidy Withdrawn! Mini-Budget Next? High Electricity Costs Push Export Orders to India!",
       "channel": "SAMAA TV",
@@ -532,6 +604,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/E1joG0wqub0/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "oi_D97pSr2A",
+      "title": "Sad Incident | Latest Update | 5AM Headlines Geo News (20 Dec 2026)",
+      "channel": "Geo News",
+      "channelId": "geonews",
+      "youtubeChannelId": "UC_vt34wimdCzdkrzVejwX9g",
+      "category": "news",
+      "genre": "News & politics",
+      "date": "2026-12-20",
+      "published": "2026-12-20T00:23:08Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 503,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/oi_D97pSr2A/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -52159,42 +52249,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "2fbukhwdnmk",
-      "title": "Corps Commander Quetta Visits Reko Diq Project || ARY News 11 PM Headlines",
-      "channel": "ARY News",
-      "channelId": "arynews",
-      "youtubeChannelId": "UCMmpLL2ucRHAXbNHiCPyIyg",
-      "category": "news",
-      "genre": "News & politics",
-      "date": "2026-12-06",
-      "published": "2026-12-06T18:37:16Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 974,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/2fbukhwdnmk/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "tVSO2G1mFKw",
-      "title": "Gurpatwant Singh Pannun Says Modi’s Hindutva Policy Is Spreading Terrorism Worldwide | Aiteraz Hai",
-      "channel": "ARY News",
-      "channelId": "arynews",
-      "youtubeChannelId": "UCMmpLL2ucRHAXbNHiCPyIyg",
-      "category": "news",
-      "genre": "News & politics",
-      "date": "2026-12-06",
-      "published": "2026-12-06T18:36:07Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 343,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/tVSO2G1mFKw/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "Deuw0_ZSc_Y",
       "title": "Tumhein Dekhny Larky Waly Aa Rahy Jaldi Ghar Ana..! #MohabbatMukhtasir #MadihaImam",
       "channel": "HUM TV",
@@ -52357,24 +52411,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "-0zlA7nYNvY",
-      "title": "PPP Also Supports Creating New Provinces, Referendum Should Not Be Feared, Says Attaullah Tarar",
-      "channel": "ARY News",
-      "channelId": "arynews",
-      "youtubeChannelId": "UCMmpLL2ucRHAXbNHiCPyIyg",
-      "category": "news",
-      "genre": "News & politics",
-      "date": "2026-12-06",
-      "published": "2026-12-06T18:25:30Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 586,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/-0zlA7nYNvY/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "Ma9xWpdH3Y8",
       "title": "Kyun Aaye Ho Meray Ghar Mein..!! #khushi #sumaiyyabukhsh #mariamejaz - HUM TV",
       "channel": "HUM TV",
@@ -52462,24 +52498,6 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/qPuGi_NlkA4/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "0IXppC2-jrU",
-      "title": "Retired Air Commodore Khalid Chishti Analyses Alleged Indian Role in Reko Diq Attack | Aiteraz Hai",
-      "channel": "ARY News",
-      "channelId": "arynews",
-      "youtubeChannelId": "UCMmpLL2ucRHAXbNHiCPyIyg",
-      "category": "news",
-      "genre": "News & politics",
-      "date": "2026-12-06",
-      "published": "2026-12-06T18:17:37Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 425,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/0IXppC2-jrU/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -52948,24 +52966,6 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/ZYzT5URBro4/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "h1bllKSJ6ZM",
-      "title": "RAW’s New Strategy, Global Warning & PPP-PTI Contacts | Naya PAkistan | Shahzad Iqbal",
-      "channel": "Geo News",
-      "channelId": "geonews",
-      "youtubeChannelId": "UC_vt34wimdCzdkrzVejwX9g",
-      "category": "news",
-      "genre": "News & politics",
-      "date": "2026-12-06",
-      "published": "2026-12-06T17:08:21Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 2889,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/h1bllKSJ6ZM/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -79717,6 +79717,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
