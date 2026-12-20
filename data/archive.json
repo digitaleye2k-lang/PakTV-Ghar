@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T01:55:18.139493+00:00",
+  "generatedAt": "2026-12-20T01:56:08.108094+00:00",
   "dateTimezone": "UTC",
-  "cursor": 44,
-  "musicCursor": 6,
+  "cursor": 49,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -71,21 +71,21 @@
       "uploadsId": "UU4JCksJF76g_MdzPVBJoC3Q",
       "handle": "ARYDigitalasia",
       "checkedAt": "2026-10-12T17:31:11.783575+00:00",
-      "lastFetchedAt": "2026-12-20T00:37:37.929339+00:00"
+      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
     },
     "sabir": {
       "youtubeId": "UCY7eFg5TEMsk_aTqM0pVB4w",
       "uploadsId": "UUY7eFg5TEMsk_aTqM0pVB4w",
       "handle": "sabirshakirpk",
       "checkedAt": "2026-10-12T17:31:11.783575+00:00",
-      "lastFetchedAt": "2026-12-20T00:37:37.929339+00:00"
+      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
     },
     "harpalgeo": {
       "youtubeId": "UCe9JSDmyqNgA_l2BzGHq1Ug",
       "uploadsId": "UUe9JSDmyqNgA_l2BzGHq1Ug",
       "handle": "HarPalGeoOfficial",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:37:37.929339+00:00"
+      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
     },
     "foodfusion": {
       "youtubeId": "UCuqBZWK9Wrol_4Y22DzisFQ",
@@ -197,7 +197,7 @@
       "uploadsId": "UUF2ltLX1dnPa6-L1paPaMzw",
       "handle": "GreenEntertainmentTV",
       "checkedAt": "2026-10-12T17:59:30.761231+00:00",
-      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
+      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
     },
     "ptvhome": {
       "youtubeId": "UCMfwlaPLGMn44BKvHv15yzA",
@@ -400,28 +400,28 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
+      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
+      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
+      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
+      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
@@ -532,6 +532,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/GSpOdrT9gIQ/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "zO8EgkJVY5Y",
+      "title": "Maa Ne Bhar Diye Bete Ke Kaan || Tapish || Har Pal Geo",
+      "channel": "Har Pal Geo",
+      "channelId": "harpalgeo",
+      "youtubeChannelId": "UCe9JSDmyqNgA_l2BzGHq1Ug",
+      "category": "dramas",
+      "genre": "Dramas",
+      "date": "2026-12-20",
+      "published": "2026-12-20T01:15:12Z",
+      "description": "Do you know Har Pal Geo is now available in the US? Shahzer is a young heir to immense wealth, known for his strong, dominating personality and short temper. Despite his privileged background, his anger and behavior often create distance between him and others. Shifa is a strong, responsible young woman who quietly carries the burden of her family while holding onto her dreams through patience",
+      "durationSeconds": 282,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/zO8EgkJVY5Y/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -48919,24 +48937,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "tPSyvUuxbrM",
-      "title": "Rafay Ne Raaz Se Parda Utha Diya! 🤫 || Nashtar || Har Pal Geo",
-      "channel": "Har Pal Geo",
-      "channelId": "harpalgeo",
-      "youtubeChannelId": "UCe9JSDmyqNgA_l2BzGHq1Ug",
-      "category": "dramas",
-      "genre": "Dramas",
-      "date": "2026-12-07",
-      "published": "2026-12-07T13:15:32Z",
-      "description": "Shah Dawood, the proud heir to a powerful landowning family, has always been accustomed to getting his way. Raised under his father’s strict influence, he believes in authority, control, and unquestioned respect. But his confidence is challenged when he meets Bareera Aijaz, a strong-willed and principled university student who refuses to be intimidated by his status. When Bareera stands up to",
-      "durationSeconds": 197,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/tPSyvUuxbrM/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "m2X7N5i7IBo",
       "title": "Post Match Ceremony | Pakistan U19 vs England U19 | 2nd One-Day Match | MZX1J",
       "channel": "Pakistan Cricket Board",
@@ -79717,6 +79717,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Dunya News: HTTP 404: playlistNotFound",
+  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Imran Riaz Khan: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
