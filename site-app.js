@@ -140,12 +140,13 @@ const NAV = [
  {id:'radio',icon:'📻',en:'Radio',ur:'ریڈیو'},
  {id:'sports',icon:'🏏',en:'Sports',ur:'کھیل'},
  {id:'news',icon:'📡',en:'News',ur:'خبریں'},
+ {id:'youtubers',icon:'🤳',en:'Creators',ur:'یوٹیوبرز'},
  {id:'cooking',icon:'🍳',en:'Cooking',ur:'کھانا'},
  {id:'random',icon:'🎲',en:'Random',ur:'رینڈم'},
  {id:'playlists',icon:'📜',en:'Playlists',ur:'پلے لسٹ'},
  {id:'games',icon:'🎮',en:'Games',ur:'گیمز',href:'https://retroworld.eu.cc/',external:true}
 ];
-const CATEGORY_LABELS={cooking:'Pakistani Cooking & Recipes',latest:'Latest',music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
+const CATEGORY_LABELS={youtubers:'Pakistani YouTubers & Vloggers',cooking:'Pakistani Cooking & Recipes',latest:'Latest',music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
 const el=id=>document.getElementById(id);
 const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeGet=(key,fallback)=>{try{const x=JSON.parse(localStorage.getItem(key));return x??fallback}catch{return fallback}};
@@ -159,7 +160,7 @@ const thumb=id=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`
 const fromChannel=id=>CHANNELS.find(c=>c.id===id);
 const catVideos=cat=>uniqueVideos([...state.archiveVideos,...state.feed,...SEED_VIDEOS].filter(v=>!cat||v.category===cat)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''));
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!(v.source==='dailymotion'?/^[A-Za-z0-9]{6,24}$/:/^[\w-]{11}$/).test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -319,7 +320,9 @@ function movieVideos(){
 function latestVideos(){const d=v=>v.published||v.date||'';return uniqueVideos([...catVideos('dramas'),...movieVideos(),...catVideos('comedy')].filter(v=>v.embeddable!==false&&/^\d{4}-/.test(d(v)))).sort((a,b)=>d(b).localeCompare(d(a)))}
 const FOOD_CHANNELS=new Set(['foodfusion','kunfoods','kitchenamna','ruby','ijazfood','villagefood','streetfoodpk']);
 function cookingVideos(){return uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>(FOOD_CHANNELS.has(v.channelId)||v.category==='cooking')&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''))}
-function categoryList(cat){return cat==='cooking'?cookingVideos():cat==='latest'?latestVideos():cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false)}
+const CREATOR_CHANNELS=new Set(['ducky','rhs','maaz','irfanjunejo','wildlens','junaid','mooroo']);
+function creatorVideos(){return uniqueVideos([...state.archiveVideos,...state.feed].filter(v=>(CREATOR_CHANNELS.has(v.channelId)||v.category==='creators')&&v.embeddable!==false&&v.availableGB!==false)).sort((a,b)=>(b.published||b.date||'').localeCompare(a.published||a.date||''))}
+function categoryList(cat){return cat==='youtubers'?creatorVideos():cat==='cooking'?cookingVideos():cat==='latest'?latestVideos():cat==='movies'?movieVideos():catVideos(cat).filter(v=>v.embeddable!==false)}
 function renderCategory(cat){
   const list=categoryList(cat);
   const chans=[...new Set(list.map(v=>v.channel).filter(Boolean))].slice(0,14);
@@ -421,7 +424,7 @@ async function loadArchive(){
     state.archiveError=false;
     state.archiveLoaded=true;
     if(state.page==='show'&&LIBRARY.find(s=>s.id===showId())?.type!=='drama')loadEpisodes(0);
-    else if(['archive','home','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
+    else if(['archive','home','youtubers','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
   }catch{
     state.archiveLoaded=true;
     state.archiveError=true;
@@ -782,11 +785,11 @@ document.addEventListener('click',e=>{
 })();
 
 /* ---------- Random video tab ---------- */
-const RAND_CHIPS=[['all','🎲 Anything'],['dramas','TV Shows'],['movies','Movies'],['comedy','Comedy'],['music','Music'],['sports','Sports'],['news','News'],['cooking','Cooking']];
+const RAND_CHIPS=[['all','🎲 Anything'],['dramas','TV Shows'],['movies','Movies'],['comedy','Comedy'],['music','Music'],['sports','Sports'],['news','News'],['cooking','Cooking'],['youtubers','Creators']];
 state.randCat='all';state.randVideo=null;state.randFirst=true;
 function randPool(){
-  const lists=state.randCat==='all'?[catVideos('dramas'),movieVideos(),catVideos('comedy'),catVideos('music'),catVideos('sports'),catVideos('news'),cookingVideos()].flat()
-    :state.randCat==='movies'?movieVideos():state.randCat==='cooking'?cookingVideos():catVideos(state.randCat);
+  const lists=state.randCat==='all'?[catVideos('dramas'),movieVideos(),catVideos('comedy'),catVideos('music'),catVideos('sports'),catVideos('news'),cookingVideos(),creatorVideos()].flat()
+    :state.randCat==='movies'?movieVideos():state.randCat==='cooking'?cookingVideos():state.randCat==='youtubers'?creatorVideos():catVideos(state.randCat);
   return uniqueVideos(lists).filter(v=>v.embeddable!==false&&v.availableGB!==false&&(v.durationSeconds||600)>=60);
 }
 function randEmbed(v,muted){

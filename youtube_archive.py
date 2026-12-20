@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 import re
 
 PER_RUN = 12
+MIN_CREATOR_SUBSCRIBERS = 100_000
 PAGES_PER_CHANNEL = 3
 PER_CHANNEL_LIMIT = 220
 MUSIC_PER_CHANNEL_LIMIT = 360  # Deeper back catalogue for verified music publishers
@@ -176,7 +177,7 @@ def update_archive(key, previous=None, now=None, transport=None, max_channels=PE
     # Respect small test/manual sampling windows and preserve their cursor behaviour.
     priority = (sorted(
                    [source for source in CHANNELS if
-                    ((source.get('category') in ('sports', 'kids') or
+                    ((source.get('category') in ('sports', 'kids', 'creators') or
                       source.get('id') in ('lollywoodcinema','movieboxmovies',
                                           'cokestudio','talhaanjum','jaubi','emipakistan'))
                      and not (cache.get(source['id']) or {}).get('lastFetchedAt'))
@@ -230,7 +231,7 @@ def update_archive(key, previous=None, now=None, transport=None, max_channels=PE
             # Resolve official handle with YouTube Data API rather than trusting
             # a name-based text search that could point to an impersonator.
             if not CHANNEL_ID.fullmatch(youtube_id) or not uploads:
-                params = {'part': 'contentDetails,snippet', 'maxResults': 1}
+                params = {'part': 'contentDetails,snippet,statistics', 'maxResults': 1}
                 if CHANNEL_ID.fullmatch(youtube_id):
                     params['id'] = youtube_id
                 else:
@@ -239,6 +240,11 @@ def update_archive(key, previous=None, now=None, transport=None, max_channels=PE
                 found = next((c for c in listing.get('items',[]) if CHANNEL_ID.fullmatch(c.get('id',''))),None)
                 if not found:
                     raise ValueError('Official channel handle not found')
+                stats = found.get('statistics') or {}
+                if (source.get('category') == 'creators' and stats and not stats.get('hiddenSubscriberCount')
+                        and int(stats.get('subscriberCount') or 0) < MIN_CREATOR_SUBSCRIBERS):
+                    # A famous creator's handle can be squatted by a tiny impostor channel.
+                    raise ValueError('Channel too small to be the official creator channel')
                 youtube_id=found['id']
                 uploads=((found.get('contentDetails') or {}).get('relatedPlaylists') or {}).get('uploads','')
                 if not uploads:

@@ -85,6 +85,18 @@ CHANNELS = [
  {'id':'humcomedy','name':'HUM TV Comedy','handle':'HUMTVComedy','category':'comedy','genre':'Comedy & satire'},
  {'id':'ijazfood','name':'Ijaz Ansari Food Secrets','handle':'IjazAnsariFoodSecrets','category':'vloggers','genre':'Food & recipes'},
  {'id':'maz aqraat','name':'Mazaaq Raat','handle':'MazaaqRaatOfficial','category':'comedy','genre':'Comedy & satire'},
+ # Famous Pakistani YouTubers & vloggers. The archive job rejects any handle whose channel has
+ # fewer than 100k subscribers, so a squatted look-alike handle can never be listed.
+ {'id':'zaidalit','name':'ZaidAliT Vlogs','handle':'ZaidAliTVlogs','category':'creators','genre':'Creators & vlogs'},
+ {'id':'shamidrees','name':'Sham Idrees','handle':'shamidrees','category':'creators','genre':'Creators & vlogs'},
+ {'id':'shamvlogs','name':'Sham Idrees Vlogs','handle':'shamidreesvlogs','category':'creators','genre':'Creators & vlogs'},
+ {'id':'rajab','name':"Rajab's Family",'handle':'RajabsFamily','category':'creators','genre':'Creators & vlogs'},
+ {'id':'shahveer','name':'Shahveer Jafry','handle':'ShahveerJafry','category':'creators','genre':'Creators & vlogs'},
+ {'id':'sistrology','name':'Sistrology','handle':'Sistrology','category':'creators','genre':'Creators & vlogs'},
+ {'id':'mubashir','name':'Mubashir Saddique','handle':'MubashirSaddique','category':'creators','genre':'Creators & vlogs'},
+ {'id':'danishzehen','name':'Danish Zehen','handle':'DanishZehen','category':'creators','genre':'Creators & vlogs'},
+ {'id':'waqarzaka','name':'Waqar Zaka','handle':'WaqarZaka','category':'creators','genre':'Creators & vlogs'},
+ {'id':'aligulpir','name':'Ali Gul Pir','handle':'AliGulPir','category':'creators','genre':'Creators & vlogs'},
 ]
 # Use a stable identifier; not a claim about a channel's verified badge.
 for entry in CHANNELS:
