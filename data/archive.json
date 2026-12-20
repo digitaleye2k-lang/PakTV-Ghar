@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T01:37:04.691865+00:00",
+  "generatedAt": "2026-12-20T01:40:35.249353+00:00",
   "dateTimezone": "UTC",
-  "cursor": 21,
-  "musicCursor": 12,
+  "cursor": 27,
+  "musicCursor": 0,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -260,21 +260,21 @@
       "uploadsId": "UUiWrjBhlICf_L_RK5y6Vrxw",
       "handle": "PakistanCricket",
       "checkedAt": "2026-10-18T15:47:35.454766+00:00",
-      "lastFetchedAt": "2026-12-19T21:51:23.160817+00:00"
+      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
     },
     "psl": {
       "youtubeId": "UCpNzXJ5jpcJojC5mHQvGA8w",
       "uploadsId": "UUpNzXJ5jpcJojC5mHQvGA8w",
       "handle": "pakistansuperleagueofficial",
       "checkedAt": "2026-10-18T15:47:35.454766+00:00",
-      "lastFetchedAt": "2026-12-19T21:51:23.160817+00:00"
+      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
     },
     "asports": {
       "youtubeId": "UCCLdGxMC4fwkaQ4AIcL7Z8w",
       "uploadsId": "UUCLdGxMC4fwkaQ4AIcL7Z8w",
       "handle": "asportspk",
       "checkedAt": "2026-10-18T15:47:35.454766+00:00",
-      "lastFetchedAt": "2026-12-19T21:51:23.160817+00:00"
+      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
     },
     "ptvsports": {
       "youtubeId": "UCnoH_iEE4tgVznLT97Kb7ig",
@@ -323,21 +323,21 @@
       "uploadsId": "UUxqHh4UJsNqiwk_aaMI9HBg",
       "handle": "urdukidsstudio",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
+      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
     },
     "shirazi": {
       "youtubeId": "UC8YddK8DXYyry_LWY4NksgA",
       "uploadsId": "UU8YddK8DXYyry_LWY4NksgA",
       "handle": "shirazi786",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
+      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
     },
     "haimparishay": {
       "youtubeId": "UC6jgnXHUJ4eDjrvHJNtAUYg",
       "uploadsId": "UU6jgnXHUJ4eDjrvHJNtAUYg",
       "handle": "HaimParishayKhan",
       "checkedAt": "2026-10-18T16:03:45.945024+00:00",
-      "lastFetchedAt": "2026-12-19T21:49:29.323566+00:00"
+      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
     },
     "waggleworkshop": {
       "youtubeId": "UCDf7-AujhJJkMF1Cg5iT-Pw",
@@ -428,14 +428,14 @@
       "uploadsId": "UUaQvtCweOs1RpgFIO3-ezMA",
       "handle": "hasanraheem",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:32:58.576079+00:00"
+      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
     },
     "natashabaig": {
       "youtubeId": "UCfoMcYBhl7LM23G6tziMEYw",
       "uploadsId": "UUfoMcYBhl7LM23G6tziMEYw",
       "handle": "NatashaBaigOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:32:58.576079+00:00"
+      "lastFetchedAt": "2026-12-20T01:40:35.249353+00:00"
     },
     "zaidalit": {
       "youtubeId": "UCVBXum_ntfgHgHCOYtGOmEw",
@@ -79696,6 +79696,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable",
+  "lastError": "Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
