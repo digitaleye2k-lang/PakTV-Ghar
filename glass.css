@@ -102,3 +102,8 @@ button:focus-visible,a:focus-visible,.yt-chip:focus-visible{outline:2px solid #f
 .main-nav .count{position:static;margin-left:4px}
 .mobile-tabs a,.mobile-tabs button{font-size:13px;gap:0;padding:8px 2px}
 @media(min-width:1313px){.main-nav .nav-item,.main-nav a,.main-nav button{font-size:17px!important;padding:11px 14px!important;margin:3px 0}}
+
+/* Chip bar: see-through frosted strip so scrolling content doesn't feel blocked */
+.yt-chips{background:linear-gradient(180deg,rgba(9,10,16,.35),rgba(9,10,16,.12))!important;-webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);border-bottom:0!important}
+.yt-chips .yt-chip{background:rgba(255,255,255,.08)!important}
+.yt-chips .yt-chip.active{background:linear-gradient(135deg,rgba(255,64,96,.9),rgba(120,90,255,.85))!important}
