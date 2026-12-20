@@ -476,3 +476,21 @@ html:has(.shorts-feed){scroll-snap-type:none!important}
  .short-frame{width:100vw!important;height:100%!important;aspect-ratio:auto!important;border-radius:0}
  .shorts-nav{display:none}
 }
+
+/* Phone layout fixes: header fits, Shorts sized to the free space */
+html,body{max-width:100%;overflow-x:hidden}
+.shorts-feed,.short{height:var(--short-h,calc(100vh - 150px))!important}
+.short-frame{height:calc(var(--short-h,calc(100vh - 150px)) - 20px)!important}
+@media(max-width:820px){
+ .header-advertise,.header-blog,.header-privacy{display:none!important}
+ .topbar{gap:8px!important;padding-right:10px!important}
+ .topbar .search-wrap,.topbar form{min-width:0;flex:1 1 auto}
+ .header-action{padding:0 10px!important;min-width:0}
+ .short-frame{height:100%!important}
+ .short-acts{bottom:16px!important}
+ .short-info{padding-bottom:20px}
+ .mobile-tabs{padding-bottom:max(6px,env(safe-area-inset-bottom))}
+}
+.more-links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 6px 4px;border-top:1px solid rgba(255,255,255,.1);margin-top:6px}
+.more-links a{background:none!important;padding:4px 0!important;font:500 14px/1 "DM Sans",Arial,sans-serif!important;color:#aaa!important}
+@media(max-width:820px){.mobile-tabs .more-tab{font:400 10px/1.2 "DM Sans",Roboto,Arial,sans-serif!important;text-transform:none!important;letter-spacing:0!important;color:#cfcfcf}}

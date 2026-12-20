@@ -134,7 +134,7 @@ const NAV_GROUPS={dramas:'Explore',random:'You'};
 const NAV = [
  {id:'home',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg>',en:'Home',ur:'ہوم'},
  {id:'latest',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',en:'Latest',ur:'تازہ ترین'},
- {id:'shorts',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="m10.5 9 4 3-4 3z"/></svg>',en:'Shorts',ur:'شارٹس'},
+ {id:'shorts',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="m10.5 9 4 3-4 3z"/></svg>',en:'Ghar Shorts',ur:'شارٹس'},
  {id:'dramas',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12.5" rx="2"/><path d="m8.5 2.5 3.5 3.5 3.5-3.5M8 21.5h8"/></svg>',en:'TV Shows',ur:'ٹی وی'},
  {id:'movies',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>',en:'Movies',ur:'فلمیں'},
  {id:'comedy',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.8h.01M15 9.8h.01" stroke-width="2.6"/></svg>',en:'Comedy',ur:'مزاح'},
@@ -189,7 +189,7 @@ function navTo(page){
 }
 function navMarkup(item,mobile=false){const active=state.page===item.id;const label=state.language==='ur'?item.ur:item.en;if(item.href){const ext=item.external?' target="_blank" rel="noopener noreferrer"':'';return mobile?`<a href="${escapeHTML(item.href)}"${ext}><span class="nav-icon">${item.icon}</span><span>${escapeHTML(label)}</span></a>`:`<a class="nav-item community-nav-link" href="${escapeHTML(item.href)}"${ext}><span class="nav-icon">${item.icon}</span><span>${escapeHTML(label)}</span></a>`}return mobile?`<a href="${routeURL(item.id)}" class="${active?'active':''}" aria-current="${active?'page':'false'}"><span class="nav-icon">${item.icon}</span><span>${escapeHTML(label)}</span></a>`:`<button class="nav-item ${active?'active':''}" type="button" data-nav="${item.id}" aria-current="${active?'page':'false'}"><span class="nav-icon">${item.icon}</span><span>${escapeHTML(label)}</span>${item.id==='dashboard'&&state.favoriteChannels.length+state.favoriteVideos.length+state.favoriteShows.length?`<span class="count">${state.favoriteChannels.length+state.favoriteVideos.length+state.favoriteShows.length}</span>`:''}</button>`}
 function renderNav(){el('sideNav').innerHTML=NAV.map(n=>(NAV_GROUPS[n.id]?'<div class="nav-sep"></div><div class="nav-head">'+NAV_GROUPS[n.id]+'</div>':'')+navMarkup(n)).join('')+'<div class="nav-sep"></div><div class="nav-foot"><a href="./privacy.html">Privacy</a><a href="./disclaimer.html">Copyright</a><a href="mailto:digitaleye2k@proton.me?subject=Advertising%20on%20PakGharTV">Advertise</a><span>© PakGharTV</span></div>';el('mobileNav').innerHTML=mobileTabsMarkup()}
-const MOBILE_MAIN=['home','dramas','movies','playlists'];
+const MOBILE_MAIN=['home','shorts','dramas','playlists'];
 function mobileTabsMarkup(){
   const main=MOBILE_MAIN.map(id=>NAV.find(n=>n.id===id)).filter(Boolean);
   const rest=NAV.filter(n=>!MOBILE_MAIN.includes(n.id));
@@ -197,7 +197,8 @@ function mobileTabsMarkup(){
   let sheet=document.getElementById('moreSheet');
   if(!sheet){sheet=document.createElement('div');sheet.id='moreSheet';sheet.className='more-sheet';sheet.hidden=true;document.body.appendChild(sheet);
     sheet.addEventListener('click',e=>{if(e.target===sheet||e.target.closest('a'))sheet.hidden=true})}
-  sheet.innerHTML='<div class="more-panel" role="dialog" aria-label="More sections"><div class="more-grip"></div>'+rest.map(n=>navMarkup(n,true)).join('')+'</div>';
+  sheet.innerHTML='<div class="more-panel" role="dialog" aria-label="More sections"><div class="more-grip"></div>'+rest.map(n=>navMarkup(n,true)).join('')+
+    '<div class="more-links"><a href="./blog.html">Blog</a><a href="mailto:digitaleye2k@proton.me?subject=Advertising%20on%20PakGharTV">Advertise</a><a href="./privacy.html">Privacy</a><a href="./disclaimer.html">Copyright</a></div></div>';
   return main.map(n=>navMarkup(n,true)).join('')+'<button type="button" class="more-tab'+(inRest?' active':'')+'" onclick="document.getElementById(\'moreSheet\').hidden=false" aria-haspopup="dialog"><span class="nav-icon">⋯</span><span>More</span></button>';
 }
 function sectionHead(title,sub='',all='',label='See all →'){return `<div class="section-head"><div><h2>${escapeHTML(title)}</h2>${sub?`<p class="subtitle">${escapeHTML(sub)}</p>`:''}</div>${all?`<button class="text-link" type="button" data-nav="${all}">${escapeHTML(label)}</button>`:''}</div>`}
@@ -405,7 +406,7 @@ function shortsPool(){
   return [...fresh.sort(()=>rnd()-.5),...rest].slice(0,150);
 }
 let shortsObs=null,shortsSound=false;
-function renderShorts(){document.title='Shorts | PakGharTV';
+function renderShorts(){document.title='Ghar Shorts | PakGharTV';
   const list=shortsPool();
   setTimeout(initShorts,0);
   const chips='<div class="shorts-chips">'+SHORT_CHIPS.map(([id,l])=>'<button type="button" class="yt-chip'+(id===state.shortsCat?' active':'')+'" data-shorts-cat="'+id+'">'+l+'</button>').join('')+'</div>';
@@ -433,8 +434,13 @@ function playShort(sec){
   const f=sec.querySelector('iframe');f.addEventListener('load',()=>{setTimeout(()=>{if(shortsSound){shortCmd('unMute');shortCmd('setVolume',[100])}},400)});
   const nx=sec.nextElementSibling;if(nx){const im=nx.querySelector('.short-poster');if(im)im.loading='eager'}
 }
+function sizeShorts(){const feed=el('shortsFeed');if(!feed)return;const tabs=document.querySelector('.mobile-tabs');
+  const tb=tabs&&getComputedStyle(tabs).display!=='none'?tabs.getBoundingClientRect().height:0;
+  const h=Math.max(320,Math.round((window.visualViewport?window.visualViewport.height:window.innerHeight)-feed.getBoundingClientRect().top-tb-(tb?0:16)));
+  feed.parentElement.style.setProperty('--short-h',h+'px')}
 function initShorts(){
-  const feed=el('shortsFeed');if(!feed||feed.dataset.ready)return;feed.dataset.ready='1';
+  const feed=el('shortsFeed');if(!feed||feed.dataset.ready)return;feed.dataset.ready='1';sizeShorts();
+  if(!window.__shortsResize){window.__shortsResize=1;window.addEventListener('resize',sizeShorts);window.visualViewport&&window.visualViewport.addEventListener('resize',sizeShorts)}
   if(shortsObs)shortsObs.disconnect();
   shortsObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>0.6)playShort(e.target)})},{root:feed,threshold:[0.6]});
   feed.addEventListener('pointerdown',enableShortSound,{once:true});
@@ -446,7 +452,7 @@ document.addEventListener('click',e=>{
   const st=e.target.closest('[data-short-step]');if(st){enableShortSound();stepShort(+st.dataset.shortStep);return}
   if(e.target.closest('[data-short-sound]')){if(!shortsSound){enableShortSound();return}shortsSound=false;shortCmd('mute');document.querySelectorAll('[data-short-sound] span').forEach(s=>s.textContent='🔇');return}
   const sh=e.target.closest('[data-short-share]');if(sh){const url='https://www.youtube.com/shorts/'+sh.dataset.shortShare;
-    if(navigator.share)navigator.share({title:'PakGharTV Shorts',url}).catch(()=>{});else{try{navigator.clipboard.writeText(url);sh.querySelector('small').textContent='Copied'}catch{}}}
+    if(navigator.share)navigator.share({title:'Ghar Shorts on PakGharTV',url}).catch(()=>{});else{try{navigator.clipboard.writeText(url);sh.querySelector('small').textContent='Copied'}catch{}}}
 });
 document.addEventListener('keydown',e=>{if(state.page!=='shorts'||!el('shortsFeed')||/input|textarea/i.test(document.activeElement?.tagName||''))return;
   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();enableShortSound();stepShort(e.key==='ArrowDown'?1:-1)}
