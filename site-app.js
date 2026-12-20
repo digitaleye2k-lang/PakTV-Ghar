@@ -145,7 +145,7 @@ const NAV = [
  {id:'cooking',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v2a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z"/><path d="M9 7.5c0-1.5 1.5-1.5 1.5-3M13.5 7.5c0-1.5 1.5-1.5 1.5-3"/></svg>',en:'Cooking',ur:'کھانا'},
  {id:'random',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c4 0 6 10 10 10H21M3 17h3.5c1.6 0 2.8-1.6 3.8-3.5M14 9.5C15 8 16 7 17.5 7H21"/><path d="m18.5 4.5 2.5 2.5-2.5 2.5M18.5 14.5l2.5 2.5-2.5 2.5"/></svg>',en:'Random',ur:'رینڈم'},
  {id:'playlists',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h12M4 11h12M4 16h7"/><path d="m15 14 6 3.5-6 3.5z"/></svg>',en:'Playlists',ur:'پلے لسٹ'},
- {id:'games',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><path d="M15.5 11.5h.01M18 13.5h.01" stroke-width="2.6"/></svg>',en:'Games',ur:'گیمز',href:'https://retroworld.eu.cc/',external:true}
+ {id:'games',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><path d="M15.5 11.5h.01M18 13.5h.01" stroke-width="2.6"/></svg>',en:'Games',ur:'گیمز'}
 ];
 const CATEGORY_LABELS={youtubers:'Pakistani YouTubers & Vloggers',cooking:'Pakistani Cooking & Recipes',latest:'Latest',music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
 const el=id=>document.getElementById(id);
@@ -164,7 +164,7 @@ const catVideos=cat=>{const real=uniqueVideos([...state.archiveVideos,...state.f
   const pool=real.length>=8?real:uniqueVideos([...real,...SEED_VIDEOS.filter(v=>!cat||v.category===cat)]);
   return pool.sort((a,b)=>isoDate(b).localeCompare(isoDate(a)))};
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!(v.source==='dailymotion'?/^[A-Za-z0-9]{6,24}$/:/^[\w-]{11}$/).test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={games:'./games.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -369,26 +369,27 @@ function renderHero(items){
     '<div class="hero-dots">'+items.map((_,i)=>'<button type="button" aria-label="Featured '+(i+1)+'" data-hero-dot="'+i+'"'+(i?'':' class="on"')+'></button>').join('')+'</div></section>';
 }
 const RW='https://retroworld.eu.cc/';
-const PLAYABLES=[
- ['ZeroTorque','Racing',RW,'#ff5f6d','#ffc371'],
- ['Iron Veil','Action',RW,'#434343','#c33764'],
- ['Gun Fu','Brawler','https://digitaleye2k.itch.io/beat-up-mafia-10','#f7971e','#c31432'],
- ["Breakout '45",'Shooter',RW+'games/breakout-45/index.html','#4b6cb7','#182848'],
- ['Stickman: Last Stand','Action',RW+'games/last-stand/index.html','#e52d27','#3a0a0a'],
- ['Ghostblade','Ninja',RW+'games/ghostblade/index.html','#5f2c82','#49a09d'],
- ['Shadow Protocol','Stealth',RW+'games/shadow-protocol/index.html','#0f2027','#2c5364'],
- ['Beat Up Mafia','Brawler',RW+'games/beat-up-mafia/Beat-Up-Mafia.html','#cb2d3e','#ef473a'],
- ['Crimson Fang','Action',RW+'games/crimson-fang/Crimson-Fang.html','#8e0e00','#1f1c18'],
- ['Popshot: Color Quest','Puzzle',RW+'games/popshot/index.html','#ff6a88','#ff99ac'],
- ['Royal Ludo','Board',RW,'#11998e','#38ef7d'],
- ['Imperial Snooker','Sports',RW,'#134e5e','#71b280'],
- ['Grandmaster Chess','Board',RW,'#232526','#7a7a7a'],
- ['Neon//Runner','Arcade',RW,'#ff00cc','#333399']
-];
-function playablesShelf(){
-  return '<section class="shelf playables" data-shelf="games"><div class="shelf-head"><h2><span class="pl-logo">▶</span> Playables <small>from Retro World</small></h2><a class="shelf-all" href="'+RW+'" target="_blank" rel="noopener noreferrer">See all games ↗</a></div><div class="shelf-row play-row">'+
-  PLAYABLES.map(([t,g,u,a,b])=>'<a class="play-tile" href="'+u+'" target="_blank" rel="noopener noreferrer" style="--a:'+a+';--b:'+b+'"><span class="play-art"><span class="play-word">'+escapeHTML(t)+'</span></span><span class="play-name">'+escapeHTML(t)+'</span><span class="play-genre">'+g+' · Free</span></a>').join('')+'</div></section>';
-}
+state.games=state.games||[];
+function loadGames(){if(state.gamesLoading||state.games.length)return;state.gamesLoading=true;
+  fetch('./data/playables.json?v=2').then(r=>r.json()).then(list=>{state.games=Array.isArray(list)?list:[];if(['home','games'].includes(state.page))paint()}).catch(()=>{}).finally(()=>{state.gamesLoading=false})}
+function gameTile(x){return '<button type="button" class="play-tile" data-game="'+escapeHTML(x.slug)+'"><span class="play-art">'+(x.thumb?'<img src="'+RW+escapeHTML(x.thumb)+'" alt="" loading="lazy">':'')+'</span><span class="play-name">'+escapeHTML(x.t)+'</span><span class="play-genre">'+escapeHTML(x.g)+'</span></button>'}
+function playablesShelf(){loadGames();if(!state.games.length)return '';
+  return '<section class="shelf playables" data-shelf="games"><div class="shelf-head"><h2><span class="pl-logo">▶</span> Playables <small>from Retro World</small></h2><a class="shelf-all" href="./games.html">See all '+state.games.length+' games</a></div><div class="shelf-row play-row">'+state.games.slice(0,18).map(gameTile).join('')+'</div></section>'}
+function renderGames(){loadGames();document.title='Games | PakGharTV';
+  return '<div class="games-head"><h1><span class="pl-logo">▶</span> Playables</h1><p>Free games from Retro World. Play right here, no download.</p><a class="chan-yt" href="'+RW+'" target="_blank" rel="noopener noreferrer">Visit Retro World ↗</a></div>'+
+    (state.games.length?'<div class="games-grid">'+state.games.map(gameTile).join('')+'</div>':'<div class="notice-box">Loading games…</div>')}
+function openGame(slug){const x=state.games.find(g=>g.slug===slug);if(!x)return;
+  let ov=el('gameOverlay');
+  if(!ov){ov=document.createElement('div');ov.id='gameOverlay';ov.className='game-overlay';document.body.appendChild(ov);
+    ov.addEventListener('click',e=>{if(e.target.closest('[data-game-close]'))closeGame();else if(e.target.closest('[data-game-fs]')){const f=ov.querySelector('iframe');(f.requestFullscreen||f.webkitRequestFullscreen||function(){}).call(f)}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden&&!document.fullscreenElement)closeGame()})}
+  const more=state.games.filter(g=>g.slug!==slug).sort(()=>Math.random()-.5).slice(0,12);
+  ov.innerHTML='<div class="game-shell" role="dialog" aria-label="'+escapeHTML(x.t)+'"><div class="game-bar"><button type="button" class="game-btn" data-game-close>✕ Close</button><div class="game-title"><b>'+escapeHTML(x.t)+'</b><span>'+escapeHTML(x.g)+' · Retro World</span></div><div class="game-acts"><button type="button" class="game-btn" data-game-fs>⛶ Fullscreen</button><a class="game-btn primary" href="'+RW+'" target="_blank" rel="noopener noreferrer">More games on Retro World ↗</a></div></div>'+
+    '<div class="game-stage"><iframe src="'+RW+escapeHTML(x.src)+'" title="'+escapeHTML(x.t)+'" allow="fullscreen; autoplay; gamepad; accelerometer; gyroscope" allowfullscreen></iframe></div>'+
+    '<div class="game-more"><div class="shelf-head"><h2>More games</h2><a class="shelf-all" href="./games.html">See all</a></div><div class="shelf-row play-row">'+more.map(gameTile).join('')+'</div></div></div>';
+  ov.hidden=false;document.body.classList.add('game-open');ov.scrollTop=0}
+function closeGame(){const ov=el('gameOverlay');if(!ov)return;ov.hidden=true;ov.innerHTML='';document.body.classList.remove('game-open')}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-game]');if(t&&t.classList.contains('play-tile')){e.preventDefault();e.stopPropagation();if(!state.games.length)return;openGame(t.dataset.game)}},true);
 function renderShelf([id,title,page,list]){
   return '<section class="shelf" data-shelf="'+id+'"><div class="shelf-head"><h2>'+escapeHTML(title)+'</h2>'+
     (page?'<a class="shelf-all" href="'+routeURL(page)+'">See all</a>':'')+'</div>'+
@@ -397,7 +398,7 @@ function renderShelf([id,title,page,list]){
 function renderHome(){
   const chip=HOME_CHIPS.some(c=>c[0]===state.homeChip)?state.homeChip:'all';
   const chips=HOME_CHIPS.map(([id,label])=>'<button type="button" class="yt-chip'+(id===chip?' active':'')+'" data-home-chip="'+id+'">'+escapeHTML(label)+'</button>').join('')+
-    '<a class="yt-chip" href="https://retroworld.eu.cc/" target="_blank" rel="noopener noreferrer">Games ↗</a>';
+    '<a class="yt-chip" href="./games.html">Games</a>';
   const bar='<div class="yt-chips" role="group" aria-label="Browse by category">'+chips+'</div>';
   if(chip!=='all'){const videos=homeFeed(chip);
     return bar+(videos.length?'<div class="media-grid yt-grid">'+videos.map(videoCard).join('')+'</div>':'<div class="notice-box">Loading the latest videos…</div>')}
@@ -467,7 +468,7 @@ ${q&&!any&&!state.searchLoading?`<div class="empty-state"><div class="empty-emoj
 /* Optional owner-supplied movie banner pictures. Until uploaded, show genuine
    publisher movie thumbnails as fallback rather than broken images. */
 let movieHeadlineTimer=null;
-function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='channel'?renderChannel():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
+function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='channel'?renderChannel():state.page==='games'?renderGames():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
 function toast(message){el('toast').textContent=message;el('toast').classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el('toast').classList.remove('show'),2200)}
 function favVideo(id){const set=new Set(state.favoriteVideos);const v=pickVideo(id);if(set.has(id)){set.delete(id);delete state.savedVideoData[id]}else{set.add(id);if(v)state.savedVideoData[id]=v}state.favoriteVideos=[...set];safeSet('pgh_video_favs',state.favoriteVideos);safeSet('pgh_video_data',state.savedVideoData);toast(set.has(id)?'Video saved to favourites ♥':'Video removed from favourites');if(state.currentVideo?.id===id)el('playerFav').textContent=set.has(id)?'♥ Saved':'♡ Save';paint()}
 function favChannel(id){const set=new Set(state.favoriteChannels);set.has(id)?set.delete(id):set.add(id);state.favoriteChannels=[...set];safeSet('pgh_channel_favs',state.favoriteChannels);toast(set.has(id)?'Channel added to favourites ♥':'Channel unpinned');paint()}
