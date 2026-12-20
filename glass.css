@@ -381,24 +381,3 @@ body.game-open{overflow:hidden}
 .game-ad-label{display:block;font:500 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:0 0 6px}
 .play-art{aspect-ratio:16/10!important}
 @media(max-width:1100px){.game-main.has-ad{grid-template-columns:1fr}.game-ad{position:static;margin:16px auto 0}}
-
-/* Our Apps page */
-.apps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px;margin-bottom:28px}
-.app-card{display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:18px;background:var(--g-bg);border:1px solid var(--g-line);-webkit-backdrop-filter:var(--g-blur);backdrop-filter:var(--g-blur);transition:border-color .2s,transform .2s}
-.app-card:hover{border-color:rgba(255,61,110,.55);transform:translateY(-2px)}
-.app-top{display:flex;gap:14px;align-items:center}
-.app-icon{width:84px;height:84px;border-radius:20px;flex:none;background:#1d1d24;box-shadow:0 8px 24px rgba(0,0,0,.45);object-fit:cover}
-.app-meta{min-width:0}
-.app-meta h2{margin:0;font:700 20px/26px "DM Sans",Arial,sans-serif}
-.app-dev{color:#aaa;font-size:13px;margin:2px 0 6px}
-.app-facts{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:#ccc}
-.app-facts span+span::before{content:"·";margin-right:10px;color:#666}
-.app-desc{margin:0;color:#ddd;font-size:14px;line-height:21px}
-.app-tags{display:flex;flex-wrap:wrap;gap:6px}
-.app-tag{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(255,255,255,.08);color:#f1f1f1}
-.app-tag:first-child{background:linear-gradient(135deg,rgba(255,61,110,.35),rgba(138,92,255,.35))}
-.app-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
-.app-note{font-size:12px;color:#999}
-.app-note a{color:#bbb}
-.apps-install{margin-bottom:40px}
-@media(max-width:820px){.apps-grid{grid-template-columns:1fr;padding:0 12px}.apps-install{margin:0 12px 90px}}

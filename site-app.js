@@ -146,8 +146,7 @@ const NAV = [
  {id:'cooking',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v2a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z"/><path d="M9 7.5c0-1.5 1.5-1.5 1.5-3M13.5 7.5c0-1.5 1.5-1.5 1.5-3"/></svg>',en:'Cooking',ur:'کھانا'},
  {id:'random',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c4 0 6 10 10 10H21M3 17h3.5c1.6 0 2.8-1.6 3.8-3.5M14 9.5C15 8 16 7 17.5 7H21"/><path d="m18.5 4.5 2.5 2.5-2.5 2.5M18.5 14.5l2.5 2.5-2.5 2.5"/></svg>',en:'Random',ur:'رینڈم'},
  {id:'playlists',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h12M4 11h12M4 16h7"/><path d="m15 14 6 3.5-6 3.5z"/></svg>',en:'Playlists',ur:'پلے لسٹ'},
- {id:'games',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><path d="M15.5 11.5h.01M18 13.5h.01" stroke-width="2.6"/></svg>',en:'Games',ur:'گیمز'},
- {id:'apps',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><path d="M17 13.5v7M13.5 17h7"/></svg>',en:'Our Apps',ur:'ہماری ایپس'}
+ {id:'games',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><path d="M15.5 11.5h.01M18 13.5h.01" stroke-width="2.6"/></svg>',en:'Games',ur:'گیمز'}
 ];
 const CATEGORY_LABELS={gaming:'Pakistani Gamers & Live Streams',youtubers:'Pakistani YouTubers & Vloggers',cooking:'Pakistani Cooking & Recipes',latest:'Latest',music:'Pakistani Music',dramas:'Pakistani Dramas',movies:'Pakistani Movies',comedy:'Comedy & Political Satire',news:'News & Headlines',sports:'Pakistani Sports & Cricket',talk:'Political Talk Shows',vloggers:'Pakistani YouTubers'};
 const el=id=>document.getElementById(id);
@@ -166,7 +165,7 @@ const catVideos=cat=>{const real=uniqueVideos([...state.archiveVideos,...state.f
   const pool=real.length>=8?real:uniqueVideos([...real,...SEED_VIDEOS.filter(v=>!cat||v.category===cat)]);
   return pool.sort((a,b)=>isoDate(b).localeCompare(isoDate(a)))};
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!(v.source==='dailymotion'?/^[A-Za-z0-9]{6,24}$/:/^[\w-]{11}$/).test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={gaming:'./gaming.html',games:'./games.html',apps:'./apps.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={gaming:'./gaming.html',games:'./games.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -483,42 +482,7 @@ ${q&&!any&&!state.searchLoading?`<div class="empty-state"><div class="empty-emoj
 /* Optional owner-supplied movie banner pictures. Until uploaded, show genuine
    publisher movie thumbnails as fallback rather than broken images. */
 let movieHeadlineTimer=null;
-/* Our Apps: Digital Eye apps listed natively in PakGharTV style (source: retroworld.eu.cc/apps.html) */
-const RW_APPS_PAGE='https://retroworld.eu.cc/apps.html';
-const OUR_APPS=[
- {id:'retro-world',name:'Retro World',kind:'Arcade',ver:'1.3.0',size:'5.4 MB',rating:'Everyone',tags:['Free','New','Easy controls','Gamepad ready','Kids mode'],
-  desc:'Over 100 free retro games in one app, with on-screen controls, gamepad support and a Kids mode. Needs internet to load games.',
-  note:'Free · contains ads',apk:'https://github.com/digitaleye2k-lang/retroworld/releases/download/android-latest/RetroWorld.apk',apkpure:'https://apkpure.com/retroworld-arcade/eu.cc.retroworld',play:'https://retroworld.eu.cc/index.html',privacy:'https://retroworld.eu.cc/privacy.html'},
- {id:'zerotorque',name:'ZEROTORQUE',kind:'Racing',ver:'Beta 2.0',size:'99.9 MB',rating:'3+',tags:['Free','New','Beta','Plays offline'],
-  desc:'3D circuit racing with 11 cars, five circuits, and career and championship modes.',
-  note:'Free with ads · no in-app purchases',apk:'https://retroworld.eu.cc/assets/apps/zerotorque/ZEROTORQUE.apk',itch:'https://digitaleye2k.itch.io/zerotorque-beta',play:'https://retroworld.eu.cc/index.html#play=zerotorque.html',privacy:'https://retroworld.eu.cc/privacy.html#zerotorque'},
- {id:'iron-veil',name:'IRON VEIL',kind:'Stealth tactics',ver:'1.0.0',size:'9.7 MB',rating:'12+',tags:['Free','New','Plays offline'],
-  desc:'Real-time stealth tactics set in 1943, with six specialists and six missions.',
-  note:'Free with ads · no in-app purchases',apk:'https://retroworld.eu.cc/assets/apps/iron-veil/IronVeil.apk',itch:'https://digitaleye2k.itch.io/iron-veil',play:'https://retroworld.eu.cc/index.html#play=iron-veil.html',privacy:'https://retroworld.eu.cc/privacy.html#iron-veil'},
- {id:'shadow-protocol',name:'Shadow Protocol',kind:'Action shooter',ver:'1.2.1',size:'34.6 MB',rating:'16+',tags:['Free','New','Twin-stick touch','Plays offline'],
-  desc:'Top-down stickman shooter with bullet time, ten story missions and the Zombie Outbreak expansion included.',
-  note:'Free · occasional ads between missions',apk:'https://github.com/digitaleye2k-lang/retroworld/releases/download/shadow-protocol-android/ShadowProtocol.apk',apkpure:'https://apkpure.com/shadow-protocol/eu.cc.retroworld.shadowprotocol',play:'https://retroworld.eu.cc/index.html#play=shadow-protocol.html',privacy:'https://retroworld.eu.cc/privacy.html'},
- {id:'kitty-climb',name:'Kitty Climb',kind:'Casual',ver:'1.0.0',size:'0.6 MB',rating:'Everyone 3+',tags:['Free','No ads','Plays offline'],
-  desc:'Help a kitten climb the cat tree, with 10 cats to unlock and 7 worlds. No account, and the app doesn\u2019t use the internet.',
-  note:'Free · no ads · no in-app purchases',apk:'https://github.com/digitaleye2k-lang/retroworld/releases/download/kitty-climb-android/KittyClimb.apk',play:'https://retroworld.eu.cc/index.html#play=kitty-climb.html',privacy:'https://retroworld.eu.cc/privacy.html'},
- {id:'retro-world-plus',name:'Retro World Plus',kind:'Puzzle & board',ver:'1.3',size:'26.4 MB',rating:'Everyone',tags:['Free','New in 1.3','Plays offline'],
-  desc:'21 puzzle, arcade, card and board games, including Grandmaster Chess and Imperial Pinball.',
-  note:'Free · contains ads · no account',apk:'https://retroworld.eu.cc/assets/apps/retro-world-plus/RetroWorldPlus.apk',play:'https://retroworld.eu.cc/index.html#new',privacy:'https://retroworld.eu.cc/privacy.html#retro-world-plus'}
-];
-const appIcon=a=>'https://retroworld.eu.cc/assets/apps/'+a.id+'/icon-192.png';
-function appCard(a){const ext=' target="_blank" rel="noopener noreferrer"';
-  return '<article class="app-card" id="app-'+a.id+'"><div class="app-top"><img class="app-icon" src="'+appIcon(a)+'" alt="" loading="lazy" width="96" height="96" onerror="this.style.visibility=\'hidden\'">'+
-   '<div class="app-meta"><h2>'+escapeHTML(a.name)+'</h2><div class="app-dev">Digital Eye · '+escapeHTML(a.kind)+'</div>'+
-   '<div class="app-facts"><span>v'+escapeHTML(a.ver)+'</span><span>'+escapeHTML(a.size)+'</span><span>Android 7.0+</span><span>'+escapeHTML(a.rating)+'</span></div></div></div>'+
-   '<p class="app-desc">'+escapeHTML(a.desc)+'</p><div class="app-tags">'+a.tags.map(t=>'<span class="app-tag">'+escapeHTML(t)+'</span>').join('')+'</div>'+
-   '<div class="app-acts"><a class="game-btn primary" href="'+a.apk+'"'+ext+'>⬇ Download APK</a><a class="game-btn" href="'+a.play+'"'+ext+'>▶ Play in browser</a>'+
-   (a.apkpure?'<a class="game-btn" href="'+a.apkpure+'"'+ext+'>APKPure ↗</a>':'')+(a.itch?'<a class="game-btn" href="'+a.itch+'"'+ext+'>itch.io ↗</a>':'')+'</div>'+
-   '<div class="app-note">'+escapeHTML(a.note)+' · <a href="'+a.privacy+'"'+ext+'>Privacy</a></div></article>'}
-function renderApps(){document.title=(state.language==='ur'?'ایپس':'Apps')+' | PakGharTV';
-  return '<div class="games-head apps-head"><h1><span class="pl-logo">⬇</span> '+(state.language==='ur'?'ہماری ایپس':'Our Apps')+'</h1><p>Free Android games and apps by Digital Eye, the team behind PakGharTV and Retro World.</p><a class="chan-yt" href="'+RW_APPS_PAGE+'" target="_blank" rel="noopener noreferrer">All apps on Retro World ↗</a></div>'+
-   '<div class="apps-grid">'+OUR_APPS.map(appCard).join('')+'</div>'+
-   '<div class="notice-box apps-install"><b>Installing an APK on Android:</b> tap Download APK, open the file, and if asked, allow your browser to “Install unknown apps”. Then tap Install.</div>'}
-function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='channel'?renderChannel():state.page==='games'?renderGames():state.page==='apps'?renderApps():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
+function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='channel'?renderChannel():state.page==='games'?renderGames():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
 function toast(message){el('toast').textContent=message;el('toast').classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el('toast').classList.remove('show'),2200)}
 function favVideo(id){const set=new Set(state.favoriteVideos);const v=pickVideo(id);if(set.has(id)){set.delete(id);delete state.savedVideoData[id]}else{set.add(id);if(v)state.savedVideoData[id]=v}state.favoriteVideos=[...set];safeSet('pgh_video_favs',state.favoriteVideos);safeSet('pgh_video_data',state.savedVideoData);toast(set.has(id)?'Video saved to favourites ♥':'Video removed from favourites');if(state.currentVideo?.id===id)el('playerFav').textContent=set.has(id)?'♥ Saved':'♡ Save';paint()}
 function favChannel(id){const set=new Set(state.favoriteChannels);set.has(id)?set.delete(id):set.add(id);state.favoriteChannels=[...set];safeSet('pgh_channel_favs',state.favoriteChannels);toast(set.has(id)?'Channel added to favourites ♥':'Channel unpinned');paint()}
@@ -596,7 +560,7 @@ async function loadArchive(){
     state.archiveError=false;
     state.archiveLoaded=true;
     if(state.page==='show'&&LIBRARY.find(s=>s.id===showId())?.type!=='drama')loadEpisodes(0);
-    else if(['archive','home','apps','youtubers','gaming','games','channel','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
+    else if(['archive','home','youtubers','gaming','games','channel','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
   }catch{
     state.archiveLoaded=true;
     state.archiveError=true;
