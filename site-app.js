@@ -166,7 +166,7 @@ const catVideos=cat=>{const real=uniqueVideos([...state.archiveVideos,...state.f
   const pool=real.length>=8?real:uniqueVideos([...real,...SEED_VIDEOS.filter(v=>!cat||v.category===cat)]);
   return pool.sort((a,b)=>isoDate(b).localeCompare(isoDate(a)))};
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!(v.source==='dailymotion'?/^[A-Za-z0-9]{6,24}$/:/^[\w-]{11}$/).test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={apps:'./apps.html',gaming:'./gaming.html',games:'./games.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={blog:'./blog.html',apps:'./apps.html',gaming:'./gaming.html',games:'./games.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -386,6 +386,14 @@ function monthlyGames(n){const L=state.games;if(!L.length)return [];const d=new 
   const order=L.map((g,i)=>[i,(i*7919)%L.length]).sort((a,b)=>a[1]-b[1]).map(x=>L[x[0]]);
   const start=(m*n)%order.length;const out=[];for(let i=0;i<Math.min(n,order.length);i++)out.push(order[(start+i)%order.length]);
   return out.sort(()=>rnd()-.5)}
+state.blog=state.blog||[];
+function renderBlog(){document.title='Blog | PakGharTV';
+  if(!state.blog.length&&!state.blogLoading){state.blogLoading=true;fetch('./data/blog.json?v=1').then(r=>r.json()).then(l=>{state.blog=Array.isArray(l)?l:[];if(state.page==='blog')paint()}).catch(()=>{}).finally(()=>{state.blogLoading=false})}
+  if(!state.blog.length)return '<div class="notice-box">Loading…</div>';
+  const fmt=d=>{try{return new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}catch{return d}};
+  const block=([t,c])=>t==='h2'?'<h2>'+c+'</h2>':t==='ul'?'<ul>'+c.map(x=>'<li>'+x+'</li>').join('')+'</ul>':t==='callout'?'<div class="blog-callout">'+c+'</div>':t==='sign'?'<p class="blog-sign">— '+c+'</p>':'<p>'+c+'</p>';
+  return '<div class="blog-wrap">'+state.blog.map(p=>'<article class="blog-post" id="'+escapeHTML(p.id)+'"><div class="blog-hero"><span class="blog-tag">'+escapeHTML(p.tag)+'</span><h1>'+escapeHTML(p.title)+'</h1><p class="blog-sub">'+escapeHTML(p.sub)+'</p><div class="blog-meta"><span class="blog-logo">g</span><span>PakGharTV team · '+fmt(p.date)+' · '+escapeHTML(p.read)+'</span></div></div><div class="blog-body">'+p.body.map(block).join('')+'</div></article>').join('')+'</div>';
+}
 state.apps=state.apps||[];
 let pwaPrompt=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pwaPrompt=e;document.querySelectorAll('[data-pwa-install]').forEach(b=>b.hidden=false)});
@@ -503,7 +511,7 @@ ${q&&!any&&!state.searchLoading?`<div class="empty-state"><div class="empty-emoj
 /* Optional owner-supplied movie banner pictures. Until uploaded, show genuine
    publisher movie thumbnails as fallback rather than broken images. */
 let movieHeadlineTimer=null;
-function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='channel'?renderChannel():state.page==='games'?renderGames():state.page==='apps'?renderApps():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
+function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='channel'?renderChannel():state.page==='games'?renderGames():state.page==='apps'?renderApps():state.page==='blog'?renderBlog():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
 function toast(message){el('toast').textContent=message;el('toast').classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el('toast').classList.remove('show'),2200)}
 function favVideo(id){const set=new Set(state.favoriteVideos);const v=pickVideo(id);if(set.has(id)){set.delete(id);delete state.savedVideoData[id]}else{set.add(id);if(v)state.savedVideoData[id]=v}state.favoriteVideos=[...set];safeSet('pgh_video_favs',state.favoriteVideos);safeSet('pgh_video_data',state.savedVideoData);toast(set.has(id)?'Video saved to favourites ♥':'Video removed from favourites');if(state.currentVideo?.id===id)el('playerFav').textContent=set.has(id)?'♥ Saved':'♡ Save';paint()}
 function favChannel(id){const set=new Set(state.favoriteChannels);set.has(id)?set.delete(id):set.add(id);state.favoriteChannels=[...set];safeSet('pgh_channel_favs',state.favoriteChannels);toast(set.has(id)?'Channel added to favourites ♥':'Channel unpinned');paint()}
@@ -581,7 +589,7 @@ async function loadArchive(){
     state.archiveError=false;
     state.archiveLoaded=true;
     if(state.page==='show'&&LIBRARY.find(s=>s.id===showId())?.type!=='drama')loadEpisodes(0);
-    else if(['archive','home','youtubers','gaming','games','apps','channel','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
+    else if(['archive','home','youtubers','gaming','games','apps','blog','channel','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
   }catch{
     state.archiveLoaded=true;
     state.archiveError=true;
