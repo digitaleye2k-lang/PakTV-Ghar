@@ -369,6 +369,11 @@ function renderHero(items){
     '<div class="hero-dots">'+items.map((_,i)=>'<button type="button" aria-label="Featured '+(i+1)+'" data-hero-dot="'+i+'"'+(i?'':' class="on"')+'></button>').join('')+'</div></section>';
 }
 const RW='https://retroworld.eu.cc/';
+/* Fixed ad beside the game player. Paste a Display ad unit's slot number from AdSense here. Empty = no ad column. */
+const GAME_AD_SLOT='';
+function adsAllowed(){try{const c=JSON.parse(localStorage.getItem('pgh_consent_v1')||'null');return !!(c&&c.version===3&&c.googleAds===true)}catch{return false}}
+function gameAdMarkup(){if(!GAME_AD_SLOT||!adsAllowed())return '';
+  return '<aside class="game-ad" aria-label="Advertisement"><span class="game-ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block;width:300px;height:600px" data-ad-client="ca-pub-7935805760564580" data-ad-slot="'+GAME_AD_SLOT+'"></ins></aside>'}
 state.games=state.games||[];
 function loadGames(){if(state.gamesLoading||state.games.length)return;state.gamesLoading=true;
   fetch('./data/playables.json?v=2').then(r=>r.json()).then(list=>{state.games=Array.isArray(list)?list:[];if(['home','games'].includes(state.page))paint()}).catch(()=>{}).finally(()=>{state.gamesLoading=false})}
@@ -390,9 +395,9 @@ function openGame(slug){const x=state.games.find(g=>g.slug===slug);if(!x)return;
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden&&!document.fullscreenElement)closeGame()})}
   const more=state.games.filter(g=>g.slug!==slug).sort(()=>Math.random()-.5).slice(0,12);
   ov.innerHTML='<div class="game-shell" role="dialog" aria-label="'+escapeHTML(x.t)+'"><div class="game-bar"><button type="button" class="game-btn" data-game-close>✕ Close</button><div class="game-title"><b>'+escapeHTML(x.t)+'</b><span>'+escapeHTML(x.g)+' · Retro World</span></div><div class="game-acts"><button type="button" class="game-btn" data-game-fs>⛶ Fullscreen</button><a class="game-btn primary" href="'+RW+'" target="_blank" rel="noopener noreferrer">More games on Retro World ↗</a></div></div>'+
-    '<div class="game-stage"><iframe src="'+RW+escapeHTML(x.src)+'" title="'+escapeHTML(x.t)+'" allow="fullscreen; autoplay; gamepad; accelerometer; gyroscope" allowfullscreen></iframe></div>'+
+    '<div class="game-main'+(gameAdMarkup()?' has-ad':'')+'"><div class="game-stage"><iframe src="'+RW+escapeHTML(x.src)+'" title="'+escapeHTML(x.t)+'" allow="fullscreen; autoplay; gamepad; accelerometer; gyroscope" allowfullscreen></iframe></div>'+gameAdMarkup()+'</div>'+
     '<div class="game-more"><div class="shelf-head"><h2>More games</h2><a class="shelf-all" href="./games.html">See all</a></div><div class="shelf-row play-row">'+more.map(gameTile).join('')+'</div></div></div>';
-  ov.hidden=false;document.body.classList.add('game-open');ov.scrollTop=0}
+  ov.hidden=false;document.body.classList.add('game-open');ov.scrollTop=0;if(ov.querySelector('ins.adsbygoogle')){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}}}
 function closeGame(){const ov=el('gameOverlay');if(!ov)return;ov.hidden=true;ov.innerHTML='';document.body.classList.remove('game-open')}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-game]');if(t&&t.classList.contains('play-tile')){e.preventDefault();e.stopPropagation();if(!state.games.length)return;openGame(t.dataset.game)}},true);
 function renderShelf([id,title,page,list]){

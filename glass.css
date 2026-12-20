@@ -375,3 +375,9 @@ body.game-open{overflow:hidden}
 .yt-card:hover .thumb-acts:has(.saved) button:not(.saved){opacity:1}
 .up-next .thumb-acts{display:none!important}
 @media(hover:none){.thumb-acts{opacity:.9;transform:none;pointer-events:auto}}
+.game-main{display:block}
+.game-main.has-ad{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+.game-ad{position:sticky;top:16px;width:300px;min-height:600px}
+.game-ad-label{display:block;font:500 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:0 0 6px}
+.play-art{aspect-ratio:16/10!important}
+@media(max-width:1100px){.game-main.has-ad{grid-template-columns:1fr}.game-ad{position:static;margin:16px auto 0}}
