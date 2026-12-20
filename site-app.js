@@ -841,6 +841,23 @@ state.plView=null;state.plActive=null;state.epData=null;
 const plLoad=()=>{const a=safeGet(PL_KEY,[]);return Array.isArray(a)?a:[]};
 const plSave=a=>safeSet(PL_KEY,a);
 const plSnap=v=>({id:v.id,title:String(v.title||'').slice(0,200),channel:v.channel||'',channelId:v.channelId,category:v.category,date:v.date,source:v.source,thumb:v.thumb,description:v.description,embeddable:v.embeddable});
+const FAV_ID='fav';
+function plSyncFromFavs(){
+  const favs=Array.isArray(state.favoriteVideos)?state.favoriteVideos:[];
+  const all=plLoad();let p=all.find(x=>x.id===FAV_ID);
+  if(!p){if(!favs.length)return;p={id:FAV_ID,name:'❤️ Favourites',items:[],created:0,locked:true};all.unshift(p)}
+  p.name='❤️ Favourites';p.locked=true;
+  const keep=p.items.filter(i=>favs.includes(i.id));
+  for(const id of favs){if(!keep.some(i=>i.id===id)){const v=state.savedVideoData?.[id]||pickVideo(id);if(v)keep.push(plSnap(v))}}
+  p.items=keep;plSave(all);
+}
+function plPushFavs(){
+  const p=plLoad().find(x=>x.id===FAV_ID);if(!p)return;
+  state.favoriteVideos=p.items.map(i=>i.id);safeSet('pgh_video_favs',state.favoriteVideos);
+  for(const i of p.items)if(!state.savedVideoData[i.id])state.savedVideoData[i.id]=i;
+  for(const id of Object.keys(state.savedVideoData))if(!state.favoriteVideos.includes(id))delete state.savedVideoData[id];
+  safeSet('pgh_video_data',state.savedVideoData);
+}
 const plId=()=>'pl'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function plCreate(name,videos=[]){
   const all=plLoad();if(all.length>=30){toast('Playlist limit reached (30).');return null}
@@ -850,9 +867,9 @@ function plCreate(name,videos=[]){
 function plAdd(listId,videos){
   const all=plLoad(),p=all.find(x=>x.id===listId);if(!p)return 0;let n=0;
   for(const v of videos){if(p.items.length>=200)break;if(v&&v.id&&!p.items.some(i=>i.id===v.id)){p.items.push(plSnap(v));n++}}
-  plSave(all);return n;
+  plSave(all);if(listId===FAV_ID)plPushFavs();return n;
 }
-function plRemoveVideo(listId,id){const all=plLoad(),p=all.find(x=>x.id===listId);if(!p)return;p.items=p.items.filter(i=>i.id!==id);plSave(all)}
+function plRemoveVideo(listId,id){const all=plLoad(),p=all.find(x=>x.id===listId);if(!p)return;p.items=p.items.filter(i=>i.id!==id);plSave(all);if(listId===FAV_ID)plPushFavs()}
 /* picker popup */
 let pickerVideos=[];
 function openPicker(videos,label){
@@ -923,16 +940,17 @@ async function renderEpisodes(v){
   box.hidden=false;
   box.querySelector('.ep-row.current')?.scrollIntoView({block:'nearest'});
 }
+{const pf=favVideo;favVideo=function(id){pf(id);plSyncFromFavs()}}
 {const prev=watchVideo;watchVideo=function(v,resume){prev(v,resume);const row=document.querySelector('#playerOverlay .watch-actions');
   if(row&&!el('plBtn'))row.insertAdjacentHTML('beforeend','<button type="button" id="plBtn">☰+ Playlist</button>');
   renderEpisodes(v)}}
 /* playlist page */
 function renderPlaylists(){
-  const all=plLoad(),cur=state.plView&&all.find(p=>p.id===state.plView);
+  plSyncFromFavs();const all=plLoad(),cur=state.plView&&all.find(p=>p.id===state.plView);
   const form='<form class="pl-new pl-top" id="plPageForm"><input id="plPageName" maxlength="60" placeholder="Name a new playlist…" aria-label="Playlist name"><button type="submit" class="action-button primary-action">＋ Create playlist</button></form>';
   if(cur){
     return '<div class="pl-detail"><div class="pl-detail-head"><button type="button" class="action-button" data-pl-back>← All playlists</button><h2>'+escapeHTML(cur.name)+'</h2><span class="subtitle">'+cur.items.length+' video'+(cur.items.length===1?'':'s')+'</span></div>'+
-     '<div class="pl-detail-actions"><button type="button" class="action-button primary-action" data-pl-playall="'+cur.id+'"'+(cur.items.length?'':' disabled')+'>▶ Play all</button><button type="button" class="action-button" data-pl-shuffle="'+cur.id+'"'+(cur.items.length?'':' disabled')+'>🔀 Shuffle play</button><button type="button" class="action-button" data-pl-rename="'+cur.id+'">✎ Rename</button><button type="button" class="action-button" data-pl-delete="'+cur.id+'">🗑 Delete</button></div>'+
+     '<div class="pl-detail-actions"><button type="button" class="action-button primary-action" data-pl-playall="'+cur.id+'"'+(cur.items.length?'':' disabled')+'>▶ Play all</button><button type="button" class="action-button" data-pl-shuffle="'+cur.id+'"'+(cur.items.length?'':' disabled')+'>🔀 Shuffle play</button>'+(cur.locked?'':'<button type="button" class="action-button" data-pl-rename="'+cur.id+'">✎ Rename</button><button type="button" class="action-button" data-pl-delete="'+cur.id+'">🗑 Delete</button>')+'</div>'+
      (cur.items.length?'<ol class="pl-items">'+cur.items.map((v,i)=>'<li class="pl-item"><button type="button" class="pl-item-main" data-pl-playat="'+cur.id+':'+i+'"><span class="pl-n">'+(i+1)+'</span><img src="'+escapeHTML(vthumb(v))+'" alt="" loading="lazy" onerror="this.style.opacity=\'.15\'"><span class="pl-t"><strong>'+escapeHTML(v.title)+'</strong><em>'+escapeHTML(v.channel||'')+'</em></span></button><span class="pl-ctl"><button type="button" data-pl-move="'+cur.id+':'+i+':-1" aria-label="Move up">↑</button><button type="button" data-pl-move="'+cur.id+':'+i+':1" aria-label="Move down">↓</button><button type="button" data-pl-rm="'+cur.id+':'+v.id+'" aria-label="Remove">✕</button></span></li>').join('')+'</ol>'
       :'<div class="notice-box">This playlist is empty. Use the <b>☰+</b> button on any video to add it.</div>')+'</div>';
   }
@@ -951,7 +969,7 @@ document.addEventListener('click',e=>{
   if(t.closest('[data-pl-close]')||t.id==='plPicker'){closePicker();if(state.page==='playlists')paint();return}
   if((b=t.closest('[data-pl-toggle]'))){const all=plLoad(),p=all.find(x=>x.id===b.dataset.plToggle);if(!p)return;
     const has=pickerVideos.every(v=>p.items.some(i=>i.id===v.id));
-    if(has){p.items=p.items.filter(i=>!pickerVideos.some(v=>v.id===i.id));plSave(all);toast('Removed from “'+p.name+'”')}
+    if(has){p.items=p.items.filter(i=>!pickerVideos.some(v=>v.id===i.id));plSave(all);if(p.id===FAV_ID)plPushFavs();toast('Removed from “'+p.name+'”')}
     else{const n=plAdd(p.id,pickerVideos);toast(n?'Added to “'+p.name+'”':'Already in “'+p.name+'” (or list is full)')}
     drawPicker();return}
   if(t.closest('[data-pl-step]')){plStep(Number(t.closest('[data-pl-step]').dataset.plStep));return}
@@ -962,8 +980,8 @@ document.addEventListener('click',e=>{
   if((b=t.closest('[data-pl-playall]'))){plPlay(b.dataset.plPlayall,0);return}
   if((b=t.closest('[data-pl-shuffle]'))){plPlay(b.dataset.plShuffle,0,true);paint();return}
   if((b=t.closest('[data-pl-playat]'))){const [id,i]=b.dataset.plPlayat.split(':');plPlay(id,Number(i));return}
-  if((b=t.closest('[data-pl-rename]'))){const all=plLoad(),p=all.find(x=>x.id===b.dataset.plRename);const n=p&&prompt('Rename playlist',p.name);if(n&&n.trim()){p.name=n.trim().slice(0,60);plSave(all);paint()}return}
-  if((b=t.closest('[data-pl-delete]'))){const all=plLoad(),p=all.find(x=>x.id===b.dataset.plDelete);if(p&&confirm('Delete “'+p.name+'”?')){plSave(all.filter(x=>x.id!==p.id));state.plView=null;paint()}return}
+  if((b=t.closest('[data-pl-rename]'))&&b.dataset.plRename!==FAV_ID){const all=plLoad(),p=all.find(x=>x.id===b.dataset.plRename);const n=p&&prompt('Rename playlist',p.name);if(n&&n.trim()){p.name=n.trim().slice(0,60);plSave(all);paint()}return}
+  if((b=t.closest('[data-pl-delete]'))&&b.dataset.plDelete!==FAV_ID){const all=plLoad(),p=all.find(x=>x.id===b.dataset.plDelete);if(p&&confirm('Delete “'+p.name+'”?')){plSave(all.filter(x=>x.id!==p.id));state.plView=null;paint()}return}
   if((b=t.closest('[data-pl-move]'))){const [id,i,d]=b.dataset.plMove.split(':');const all=plLoad(),p=all.find(x=>x.id===id);const a=Number(i),c=a+Number(d);
     if(p&&c>=0&&c<p.items.length){[p.items[a],p.items[c]]=[p.items[c],p.items[a]];plSave(all);paint()}return}
   if((b=t.closest('[data-pl-rm]'))){const [id,vid]=b.dataset.plRm.split(':');plRemoveVideo(id,vid);paint();return}
@@ -979,5 +997,6 @@ window.addEventListener('message',e=>{
   const s=d&&(d.event==='onStateChange'?d.info:d.event==='infoDelivery'?d.info?.playerState:undefined);
   if(s===0)plStep(1);
 });
+plSyncFromFavs();
 state.page=locationPage();bindEvents();setInterval(()=>{if(state.currentVideo&&state.ytPlayer)saveWatchPosition()},15000);paint();if(state.page==='dashboard'&&location.hash==='#myFavourites')requestAnimationFrame(()=>el('myFavourites')?.scrollIntoView({block:'start'}));refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery();if(state.page==='show')loadEpisodes(0);setInterval(()=>{refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery()},15*60*1000);
 })();
