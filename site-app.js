@@ -134,7 +134,7 @@ const NAV_GROUPS={dramas:'Explore',random:'You'};
 const NAV = [
  {id:'home',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg>',en:'Home',ur:'ہوم'},
  {id:'latest',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',en:'Latest',ur:'تازہ ترین'},
- {id:'shorts',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 3.2 7.4 7.6a4 4 0 0 0 0 7l.7.4-.7.4a4 4 0 0 0 4 6.9l8.1-4.4a4 4 0 0 0 0-7l-.7-.4.7-.4a4 4 0 0 0-4-6.9z"/><path d="m10.5 9.5 4 2.5-4 2.5z"/></svg>',en:'Shorts',ur:'شارٹس'},
+ {id:'shorts',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="m10.5 9 4 3-4 3z"/></svg>',en:'Shorts',ur:'شارٹس'},
  {id:'dramas',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12.5" rx="2"/><path d="m8.5 2.5 3.5 3.5 3.5-3.5M8 21.5h8"/></svg>',en:'TV Shows',ur:'ٹی وی'},
  {id:'movies',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>',en:'Movies',ur:'فلمیں'},
  {id:'comedy',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.8h.01M15 9.8h.01" stroke-width="2.6"/></svg>',en:'Comedy',ur:'مزاح'},
@@ -410,36 +410,47 @@ function renderShorts(){document.title='Shorts | PakGharTV';
   setTimeout(initShorts,0);
   const chips='<div class="shorts-chips">'+SHORT_CHIPS.map(([id,l])=>'<button type="button" class="yt-chip'+(id===state.shortsCat?' active':'')+'" data-shorts-cat="'+id+'">'+l+'</button>').join('')+'</div>';
   if(!list.length)return chips+'<div class="notice-box">Loading Shorts…</div>';
-  return chips+'<div class="shorts-feed" id="shortsFeed">'+list.map((v,i)=>{const id=escapeHTML(v.id);const fav=state.favoriteVideos.includes(v.id);
+  return chips+'<div class="shorts-wrap"><div class="shorts-feed" id="shortsFeed">'+list.map((v,i)=>{const id=escapeHTML(v.id);const fav=state.favoriteVideos.includes(v.id);
     return '<section class="short" data-short="'+id+'" data-i="'+i+'"><div class="short-frame"><img class="short-poster" src="https://i.ytimg.com/vi/'+encodeURIComponent(v.id)+'/hqdefault.jpg" alt="" loading="lazy"><div class="short-player"></div>'+
       '<div class="short-info">'+(v.channelId?'<a class="short-chan" href="./search.html?channel='+encodeURIComponent(v.channelId)+'">'+ytAvatar(v.channel)+'<b>'+escapeHTML(v.channel||'')+'</b></a>':'<b>'+escapeHTML(v.channel||'')+'</b>')+'<p>'+escapeHTML((v.title||'').replace(/\s*#\S+/g,'').trim()||v.title||'')+'</p></div></div>'+
       '<div class="short-acts"><button type="button" data-video-fav="'+id+'" class="'+(fav?'saved':'')+'" aria-label="Favourite"><span>'+(fav?'♥':'♡')+'</span><small>Save</small></button>'+
       '<button type="button" data-pl-add="'+id+'" aria-label="Add to playlist"><span>☰+</span><small>Playlist</small></button>'+
       '<button type="button" data-short-share="'+id+'" aria-label="Share"><span>↗</span><small>Share</small></button>'+
       '<button type="button" data-short-sound aria-label="Sound"><span>'+(shortsSound?'🔊':'🔇')+'</span><small>Sound</small></button>'+
-      '<a href="https://www.youtube.com/shorts/'+id+'" target="_blank" rel="noopener noreferrer" aria-label="Open on YouTube"><span>▶</span><small>YouTube</small></a></div></section>'}).join('')+'</div>';
+      '<a href="https://www.youtube.com/shorts/'+id+'" target="_blank" rel="noopener noreferrer" aria-label="Open on YouTube"><span>▶</span><small>YouTube</small></a></div></section>'}).join('')+'</div>'+
+    '<div class="shorts-nav"><button type="button" data-short-step="-1" aria-label="Previous">▲</button><button type="button" data-short-step="1" aria-label="Next">▼</button></div>'+
+    (shortsSound?'':'<button type="button" class="shorts-unmute" data-short-unmute>🔇 Tap for sound</button>')+'</div>';
 }
 function shortEmbed(id){return 'https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&playsinline=1&loop=1&playlist='+encodeURIComponent(id)+'&rel=0&modestbranding=1&enablejsapi=1'+(shortsSound?'':'&mute=1')}
+function shortCmd(func,args){const f=document.querySelector('.short.playing iframe');if(f)try{f.contentWindow.postMessage(JSON.stringify({event:'command',func,args:args||[]}),'*')}catch(e){}}
+function enableShortSound(){if(shortsSound)return;shortsSound=true;shortCmd('unMute');shortCmd('setVolume',[100]);
+  document.querySelectorAll('[data-short-sound] span').forEach(s=>s.textContent='🔊');document.querySelector('.shorts-unmute')?.remove()}
+function stepShort(d){const cur=document.querySelector('.short.playing')||document.querySelector('.short');const nx=d>0?cur?.nextElementSibling:cur?.previousElementSibling;if(nx)nx.scrollIntoView({behavior:'smooth',block:'start'})}
 function playShort(sec){
   document.querySelectorAll('.short.playing').forEach(o=>{if(o!==sec){o.classList.remove('playing');o.querySelector('.short-player').innerHTML=''}});
   if(!sec||sec.classList.contains('playing'))return;
   sec.classList.add('playing');sec.querySelector('.short-player').innerHTML='<iframe src="'+shortEmbed(sec.dataset.short)+'" title="Short" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  const f=sec.querySelector('iframe');f.addEventListener('load',()=>{setTimeout(()=>{if(shortsSound){shortCmd('unMute');shortCmd('setVolume',[100])}},400)});
+  const nx=sec.nextElementSibling;if(nx){const im=nx.querySelector('.short-poster');if(im)im.loading='eager'}
 }
 function initShorts(){
   const feed=el('shortsFeed');if(!feed||feed.dataset.ready)return;feed.dataset.ready='1';
   if(shortsObs)shortsObs.disconnect();
-  shortsObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>0.6)playShort(e.target)})},{root:null,threshold:[0.6]});
+  shortsObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>0.6)playShort(e.target)})},{root:feed,threshold:[0.6]});
+  feed.addEventListener('pointerdown',enableShortSound,{once:true});
   feed.querySelectorAll('.short').forEach(s=>shortsObs.observe(s));
 }
 document.addEventListener('click',e=>{
   const c=e.target.closest('[data-shorts-cat]');if(c){state.shortsCat=c.dataset.shortsCat;paint();window.scrollTo(0,0);return}
-  if(e.target.closest('[data-short-sound]')){shortsSound=!shortsSound;document.querySelectorAll('[data-short-sound] span').forEach(s=>s.textContent=shortsSound?'🔊':'🔇');
-    const cur=document.querySelector('.short.playing');if(cur){cur.classList.remove('playing');playShort(cur)}return}
+  if(e.target.closest('[data-short-unmute]')){enableShortSound();return}
+  const st=e.target.closest('[data-short-step]');if(st){enableShortSound();stepShort(+st.dataset.shortStep);return}
+  if(e.target.closest('[data-short-sound]')){if(!shortsSound){enableShortSound();return}shortsSound=false;shortCmd('mute');document.querySelectorAll('[data-short-sound] span').forEach(s=>s.textContent='🔇');return}
   const sh=e.target.closest('[data-short-share]');if(sh){const url='https://www.youtube.com/shorts/'+sh.dataset.shortShare;
     if(navigator.share)navigator.share({title:'PakGharTV Shorts',url}).catch(()=>{});else{try{navigator.clipboard.writeText(url);sh.querySelector('small').textContent='Copied'}catch{}}}
 });
 document.addEventListener('keydown',e=>{if(state.page!=='shorts'||!el('shortsFeed')||/input|textarea/i.test(document.activeElement?.tagName||''))return;
-  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const cur=document.querySelector('.short.playing')||document.querySelector('.short');const nx=e.key==='ArrowDown'?cur?.nextElementSibling:cur?.previousElementSibling;if(nx)nx.scrollIntoView({behavior:'smooth',block:'center'})}});
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();enableShortSound();stepShort(e.key==='ArrowDown'?1:-1)}
+  else if(e.key==='m'||e.key==='M'){document.querySelector('[data-short-sound]')?.click()}});
 state.blog=state.blog||[];
 function renderBlog(){document.title='Blog | PakGharTV';
   if(!state.blog.length&&!state.blogLoading){state.blogLoading=true;fetch('./data/blog.json?v=1').then(r=>r.json()).then(l=>{state.blog=Array.isArray(l)?l:[];if(state.page==='blog')paint()}).catch(()=>{}).finally(()=>{state.blogLoading=false})}
