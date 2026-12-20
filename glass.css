@@ -282,3 +282,54 @@ body.nav-hidden .topbar{padding-left:64px!important}
 .chan-yt{display:inline-block;background:#f1f1f1;color:#0f0f0f;border-radius:999px;padding:9px 16px;font-weight:500;font-size:14px;text-decoration:none}
 a.yt-chan{display:block;text-decoration:none}
 @media(max-width:820px){.chan-head{padding:20px 12px;gap:16px}.chan-avatar{width:64px!important;height:64px!important;font-size:28px!important}.chan-head h1{font-size:22px}}
+
+/* Watch page v2: tidy YouTube layout */
+.player-toolbar{justify-content:flex-start!important;margin:0 0 12px!important}
+.close-player{background:rgba(255,255,255,.1)!important;border:0!important;border-radius:999px!important;height:36px;padding:0 14px!important;font:500 14px/36px "DM Sans",Arial,sans-serif!important;color:#f1f1f1!important;box-shadow:none!important}
+.close-player:hover{background:rgba(255,255,255,.2)!important}
+.watch-info{min-width:0}
+#playerTitle{font-family:"DM Sans",Arial,sans-serif!important;font-size:20px!important;line-height:28px!important;font-weight:700!important;letter-spacing:0!important;margin:12px 0 10px!important;overflow-wrap:anywhere}
+.watch-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.watch-chan{display:flex;align-items:center;gap:12px;min-width:0}
+.watch-chan .player-source{font:600 16px/22px "DM Sans",Arial,sans-serif!important;color:#f1f1f1!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0!important}
+#watchAvatar{width:40px;height:40px;font-size:17px;flex:none}
+.watch-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.watch-btns>*{display:inline-flex!important;align-items:center;gap:6px;height:36px!important;padding:0 14px!important;border:0!important;border-radius:999px!important;background:rgba(255,255,255,.1)!important;color:#f1f1f1!important;font:500 14px/1 "DM Sans",Arial,sans-serif!important;text-decoration:none!important;box-shadow:none!important;white-space:nowrap;cursor:pointer;transform:none!important}
+.watch-btns>*:hover{background:rgba(255,255,255,.2)!important}
+.watch-btns>*::after{display:none!important}
+.watch-btns .primary-action{background:#f1f1f1!important;color:#0f0f0f!important}
+.watch-btns .primary-action:hover{background:#d9d9d9!important}
+.watch-btns [aria-pressed="true"]{background:#f1f1f1!important;color:#0f0f0f!important}
+#playerSubtitle{margin:12px 0 0!important;font:400 14px/20px "DM Sans",Arial,sans-serif!important}
+/* comments */
+.watch-comments h3{font:700 20px/28px "DM Sans",Arial,sans-serif!important;margin:24px 0 16px!important}
+#commentForm{display:grid;gap:8px}
+#commentForm input,#commentForm textarea{background:transparent!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.25)!important;border-radius:0!important;color:#f1f1f1!important;padding:8px 2px!important;font:400 14px/20px "DM Sans",Arial,sans-serif!important;box-shadow:none!important;outline:0}
+#commentForm input:focus,#commentForm textarea:focus{border-bottom-color:#f1f1f1!important}
+#commentForm button{justify-self:end;background:#3ea6ff!important;color:#0f0f0f!important;border:0!important;border-radius:999px!important;height:36px;padding:0 16px!important;font:500 14px/1 "DM Sans",Arial,sans-serif!important}
+/* up next */
+.up-next{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:0!important;min-width:0}
+.up-next>h3{font:700 16px/22px "DM Sans",Arial,sans-serif!important;margin:0 0 12px!important}
+.up-next .yt-card{grid-template-columns:168px minmax(0,1fr)!important;align-items:start}
+.up-next .yt-card .video-body{display:block!important;min-width:0}
+.up-next .yt-acts{display:none!important}
+.up-next .yt-card h3{font:600 14px/20px "DM Sans",Arial,sans-serif!important;letter-spacing:0!important;margin:0 0 4px!important;-webkit-line-clamp:2;display:-webkit-box!important;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.up-next .yt-chan,.up-next .yt-sub{font:400 12px/18px "DM Sans",Arial,sans-serif!important}
+.yt-card h3,.yt-chan,.yt-sub{font-family:"DM Sans",Arial,sans-serif!important;letter-spacing:0!important}
+@media(max-width:820px){.watch-row{flex-direction:column;align-items:stretch}.watch-btns{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.watch-info{padding:0 12px}}
+.player-panel>*{min-width:0!important;max-width:100%}
+.player-details,.watch-info,.watch-row{min-width:0;max-width:100%;box-sizing:border-box}
+@media(max-width:820px){.player-details{padding:0 12px!important}.watch-info{padding:0!important}#playerTitle{font-size:18px!important;line-height:24px!important}.player-overlay{overflow-x:hidden}}
+/* Playables shelf (Retro World games) */
+.playables .shelf-head h2{display:flex;align-items:center;gap:10px}
+.playables .shelf-head small{font:400 14px/1 "DM Sans",Arial,sans-serif;color:#aaa}
+.pl-logo{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#ff3d6e,#8a5cff);font-size:12px;color:#fff}
+.play-row{grid-auto-columns:clamp(150px,13vw,190px)!important}
+.play-tile{display:block;text-decoration:none;color:#f1f1f1;scroll-snap-align:start}
+.play-art{position:relative;display:grid;place-items:end start;aspect-ratio:3/4;border-radius:14px;overflow:hidden;padding:14px;background:radial-gradient(120% 80% at 20% 10%,rgba(255,255,255,.35),transparent 50%),linear-gradient(150deg,var(--a),var(--b));transition:transform .2s}
+.play-art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 2px,transparent 2px 4px);mix-blend-mode:multiply}
+.play-word{position:relative;z-index:1;font:600 26px/1 "PGH Narrow","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.02em;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.play-tile:hover .play-art{transform:scale(1.03)}
+.play-name{display:block;margin-top:8px;font:600 14px/20px "DM Sans",Arial,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.play-genre{display:block;font:400 12px/18px "DM Sans",Arial,sans-serif;color:#aaa}
+@media(max-width:820px){.play-row{grid-auto-columns:38%!important}.playables{padding-left:12px}}

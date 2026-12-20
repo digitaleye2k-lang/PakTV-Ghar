@@ -261,6 +261,25 @@ function renderChannel(){
     (yt?'<a class="chan-yt" href="'+yt+'" target="_blank" rel="noopener noreferrer">Visit channel ↗</a>':'')+'</div></section>'+
     (vids.length?'<div class="media-grid yt-grid">'+vids.map(videoCard).join('')+'</div>':'<div class="notice-box">No videos from this channel yet. New uploads arrive with each scheduled update.</div>');
 }
+function tidyWatchLayout(){
+  const det=document.querySelector('.player-details');if(!det||det.dataset.tidy)return;det.dataset.tidy='1';
+  const title=el('playerTitle'),src=el('playerSource'),sub=el('playerSubtitle'),pa=det.querySelector('.player-actions'),wa=document.querySelector('.watch-actions');
+  if(!title||!src)return;
+  const row=document.createElement('div');row.className='watch-row';
+  const chan=document.createElement('div');chan.className='watch-chan';
+  const av=document.createElement('span');av.className='yt-avatar';av.id='watchAvatar';av.setAttribute('aria-hidden','true');
+  chan.append(av,src);
+  const btns=document.createElement('div');btns.className='watch-btns';
+  if(wa)[...wa.children].forEach(c=>btns.appendChild(c));
+  if(pa)[...pa.children].forEach(c=>btns.appendChild(c));
+  row.append(chan,btns);
+  const info=document.createElement('div');info.className='watch-info';
+  info.append(title,row);if(sub)info.append(sub);
+  det.innerHTML='';det.append(info);
+  if(wa)wa.remove();
+  const paint=()=>{const n=(src.textContent||'?').trim();let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))%360;av.textContent=n.charAt(0).toUpperCase();av.style.background='hsl('+h+' 55% 42%)'};
+  paint();new MutationObserver(paint).observe(src,{childList:true,characterData:true,subtree:true});
+}
 function videoCard(v){const saved=state.favoriteVideos.includes(v.id);const id=escapeHTML(v.id);const dur=ytDur(v);const live=ytLive(v);
 return `<article class="video-card yt-card"><div class="video-thumb"><a href="${vurl(v)}" data-video="${id}" aria-label="Watch ${escapeHTML(v.title)}"><img src="${vthumb(v)}" alt="" loading="lazy" onerror="this.style.opacity='.15'">${live?'<span class="yt-badge live">LIVE</span>':dur?'<span class="yt-badge">'+dur+'</span>':''}</a></div><div class="video-body">${ytAvatar(v.channel)}<div class="yt-text"><h3><a href="${vurl(v)}" data-video="${id}">${escapeHTML(v.title)}</a></h3>${v.channelId?`<a class="yt-chan" href="./search.html?channel=${encodeURIComponent(v.channelId)}">${escapeHTML(v.channel||'')}</a>`:`<div class="yt-chan">${escapeHTML(v.channel||'')}</div>`}<div class="yt-sub">${live?'<span class="yt-livetxt">Live now</span>':escapeHTML(ytAgo(v)||'Watch now')}</div></div><div class="video-meta yt-acts"><button type="button" data-video-fav="${id}" class="${saved?'saved':''}" title="${saved?'Remove favourite':'Add favourite'}" aria-label="${saved?'Remove from':'Add to'} favourites">${saved?'♥':'♡'}</button><button type="button" data-pl-add="${id}" title="Save to playlist" aria-label="Save to playlist">☰+</button></div></div>${v.category==='movies'?rateAnchor('movie',v.id):''}</article>`}
 function channelCard(c){const fav=state.favoriteChannels.includes(c.id);return `<article class="channel-card"><div class="channel-top"><div class="channel-avatar" style="--avatar-bg:linear-gradient(135deg,${c.colors[0]},${c.colors[1]})">${escapeHTML(c.initials)}</div><div><h3>${escapeHTML(c.name)}</h3><span>Official YouTube source</span></div></div><p class="channel-desc">${escapeHTML(c.description)}</p><div class="channel-actions"><button class="small-button accent" type="button" data-channel="${c.id}">▶ Videos</button><a class="small-button" href="${channelURL(c)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHTML(c.name)} on YouTube">↗ YouTube</a><button type="button" class="small-button pin ${fav?'saved':''}" data-channel-fav="${c.id}" title="${fav?'Unpin channel':'Pin favourite channel'}" aria-label="${fav?'Unpin':'Pin'} ${escapeHTML(c.name)}">${fav?'♥':'♡'}</button></div></article>`}
@@ -349,6 +368,27 @@ function renderHero(items){
     '<button type="button" class="hero-add" data-pl-add="'+escapeHTML(v.id)+'">+ Playlist</button></div></div></div>').join('')+
     '<div class="hero-dots">'+items.map((_,i)=>'<button type="button" aria-label="Featured '+(i+1)+'" data-hero-dot="'+i+'"'+(i?'':' class="on"')+'></button>').join('')+'</div></section>';
 }
+const RW='https://retroworld.eu.cc/';
+const PLAYABLES=[
+ ['ZeroTorque','Racing',RW,'#ff5f6d','#ffc371'],
+ ['Iron Veil','Action',RW,'#434343','#c33764'],
+ ['Gun Fu','Brawler','https://digitaleye2k.itch.io/beat-up-mafia-10','#f7971e','#c31432'],
+ ["Breakout '45",'Shooter',RW+'games/breakout-45/index.html','#4b6cb7','#182848'],
+ ['Stickman: Last Stand','Action',RW+'games/last-stand/index.html','#e52d27','#3a0a0a'],
+ ['Ghostblade','Ninja',RW+'games/ghostblade/index.html','#5f2c82','#49a09d'],
+ ['Shadow Protocol','Stealth',RW+'games/shadow-protocol/index.html','#0f2027','#2c5364'],
+ ['Beat Up Mafia','Brawler',RW+'games/beat-up-mafia/Beat-Up-Mafia.html','#cb2d3e','#ef473a'],
+ ['Crimson Fang','Action',RW+'games/crimson-fang/Crimson-Fang.html','#8e0e00','#1f1c18'],
+ ['Popshot: Color Quest','Puzzle',RW+'games/popshot/index.html','#ff6a88','#ff99ac'],
+ ['Royal Ludo','Board',RW,'#11998e','#38ef7d'],
+ ['Imperial Snooker','Sports',RW,'#134e5e','#71b280'],
+ ['Grandmaster Chess','Board',RW,'#232526','#7a7a7a'],
+ ['Neon//Runner','Arcade',RW,'#ff00cc','#333399']
+];
+function playablesShelf(){
+  return '<section class="shelf playables" data-shelf="games"><div class="shelf-head"><h2><span class="pl-logo">▶</span> Playables <small>from Retro World</small></h2><a class="shelf-all" href="'+RW+'" target="_blank" rel="noopener noreferrer">See all games ↗</a></div><div class="shelf-row play-row">'+
+  PLAYABLES.map(([t,g,u,a,b])=>'<a class="play-tile" href="'+u+'" target="_blank" rel="noopener noreferrer" style="--a:'+a+';--b:'+b+'"><span class="play-art"><span class="play-word">'+escapeHTML(t)+'</span></span><span class="play-name">'+escapeHTML(t)+'</span><span class="play-genre">'+g+' · Free</span></a>').join('')+'</div></section>';
+}
 function renderShelf([id,title,page,list]){
   return '<section class="shelf" data-shelf="'+id+'"><div class="shelf-head"><h2>'+escapeHTML(title)+'</h2>'+
     (page?'<a class="shelf-all" href="'+routeURL(page)+'">See all</a>':'')+'</div>'+
@@ -367,7 +407,7 @@ function renderHome(){
   const grid=l=>'<div class="media-grid yt-grid">'+l.map(videoCard).join('')+'</div>';
   const shelf=(id,t,p,l)=>l.length?renderShelf([id,t,p,l]):'';
   const cont=get('cont');
-  return bar+(cont.length?shelf('cont','Continue watching',null,cont):'')+grid(feed.slice(0,12))+shelf('live','Live TV','news',get('live'))+grid(feed.slice(12,24))+shelf('movies','Movies','movies',get('movies'))+grid(feed.slice(24));
+  return bar+(cont.length?shelf('cont','Continue watching',null,cont):'')+grid(feed.slice(0,12))+playablesShelf()+shelf('live','Live TV','news',get('live'))+grid(feed.slice(12,24))+shelf('movies','Movies','movies',get('movies'))+grid(feed.slice(24));
 }
 let heroTimer=null;
 function startHero(){
@@ -1025,7 +1065,7 @@ async function renderEpisodes(v){
   box.querySelector('.ep-row.current')?.scrollIntoView({block:'nearest'});
 }
 {const pf=favVideo;favVideo=function(id){pf(id);plSyncFromFavs()}}
-{const prev=watchVideo;watchVideo=function(v,resume){prev(v,resume);const row=document.querySelector('#playerOverlay .watch-actions');
+{const prev=watchVideo;watchVideo=function(v,resume){prev(v,resume);const row=document.querySelector('#playerOverlay .watch-btns,#playerOverlay .watch-actions');
   if(row&&!el('plBtn'))row.insertAdjacentHTML('beforeend','<button type="button" id="plBtn">☰+ Playlist</button>');
   renderEpisodes(v)}}
 /* playlist page */
@@ -1082,5 +1122,6 @@ window.addEventListener('message',e=>{
   if(s===0)plStep(1);
 });
 plSyncFromFavs();
+try{tidyWatchLayout()}catch(e){console.error(e)}
 state.page=locationPage();bindEvents();setInterval(()=>{if(state.currentVideo&&state.ytPlayer)saveWatchPosition()},15000);paint();if(state.page==='dashboard'&&location.hash==='#myFavourites')requestAnimationFrame(()=>el('myFavourites')?.scrollIntoView({block:'start'}));refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery();if(state.page==='show')loadEpisodes(0);setInterval(()=>{refreshFeeds();loadArchive();loadSchedule();loadShowMetadata();loadDiscovery()},15*60*1000);
 })();
