@@ -194,7 +194,7 @@ def update_archive(key, previous=None, now=None, transport=None, max_channels=PE
     music_sources = [s for s in CHANNELS if s['category'] == 'music']
     music_cursor = int(previous.get('musicCursor', 0)) % max(1, len(music_sources))
     if max_channels >= 4 and music_sources:
-        priority = priority[:min(2, max_channels // 4)]
+        priority = priority[:min(5, max_channels // 3)]
         chosen = {s['id'] for s in priority}
         music_slots = min(6, max_channels // 2)
         music_pick = []
