@@ -1,0 +1,41 @@
+name: Build PakGharTV Android app
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['android-app/**', '.github/workflows/android.yml']
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.13' }
+      - name: Build APK (release key if configured, otherwise debug key)
+        working-directory: android-app
+        env:
+          KEY_B64: ${{ secrets.PGH_KEYSTORE_B64 }}
+          PGH_STORE_PASS: ${{ secrets.PGH_STORE_PASS }}
+        run: |
+          if [ -n "$KEY_B64" ] && [ -n "$PGH_STORE_PASS" ]; then
+            echo "$KEY_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+            export PGH_KEYSTORE="$RUNNER_TEMP/release.jks"
+            gradle --no-daemon assembleRelease
+            cp app/build/outputs/apk/release/app-release.apk ../PakGharTV.apk
+          else
+            echo "::warning::No release signing key configured; building a debug-signed APK."
+            gradle --no-daemon assembleDebug
+            cp app/build/outputs/apk/debug/app-debug.apk ../PakGharTV.apk
+          fi
+          ls -la ../PakGharTV.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: PakGharTV-android, path: PakGharTV.apk }
+      - name: Publish release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release delete android-latest --yes --cleanup-tag 2>/dev/null || true
+          gh release create android-latest PakGharTV.apk --title "PakGharTV Android app" --notes "PakGharTV.apk: download and install on Android 7.0 or newer." --latest=false

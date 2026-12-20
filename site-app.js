@@ -387,6 +387,12 @@ function monthlyGames(n){const L=state.games;if(!L.length)return [];const d=new 
   const start=(m*n)%order.length;const out=[];for(let i=0;i<Math.min(n,order.length);i++)out.push(order[(start+i)%order.length]);
   return out.sort(()=>rnd()-.5)}
 state.apps=state.apps||[];
+let pwaPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pwaPrompt=e;document.querySelectorAll('[data-pwa-install]').forEach(b=>b.hidden=false)});
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('./sw.js').catch(()=>{})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pwa-install]');if(!b)return;
+  if(pwaPrompt){pwaPrompt.prompt();pwaPrompt.userChoice.finally(()=>{pwaPrompt=null})}
+  else alert(/iphone|ipad/i.test(navigator.userAgent)?'On iPhone: tap the Share button in Safari, then "Add to Home Screen".':'Use your browser menu and choose "Install app" or "Add to Home screen".')});
 function renderApps(){document.title='Apps | PakGharTV';loadGames();
   if(!state.apps.length&&!state.appsLoading){state.appsLoading=true;fetch('./data/apps.json?v=1').then(r=>r.json()).then(l=>{state.apps=Array.isArray(l)?l:[];if(state.page==='apps')paint()}).catch(()=>{}).finally(()=>{state.appsLoading=false})}
   const head='<div class="games-head"><h1><span class="pl-logo">▦</span> Apps</h1><p>Free Android apps and games from Digital Eye, the team behind Retro World. No accounts, no sign-ups.</p><a class="chan-yt" href="'+RW+'apps.html" target="_blank" rel="noopener noreferrer">Open on Retro World ↗</a></div>';
@@ -394,7 +400,7 @@ function renderApps(){document.title='Apps | PakGharTV';loadGames();
   return head+'<div class="apps-list">'+state.apps.map(a=>{
     const chips=(a.chips||[]).slice(0,5).map(c=>'<span class="app-chip'+(/^free$/i.test(c)?' free':'')+'">'+escapeHTML(c)+'</span>').join('');
     const btns=(a.actions||[]).map((x,i)=>'<a class="app-btn'+(i===0?' primary':'')+'" href="'+escapeHTML(x.href)+'" target="_blank" rel="noopener noreferrer"><b>'+escapeHTML(x.label)+'</b><small>'+escapeHTML(x.note)+'</small></a>').join('')+
-      (a.play?'<button type="button" class="app-btn play-tile app-play" data-game="'+escapeHTML(a.play)+'"><b>▶ Play here</b><small>No download needed</small></button>':(/retro world/i.test(a.name)?'<a class="app-btn" href="./games.html"><b>▶ Play here</b><small>Browse the games</small></a>':''));
+      (a.install?'<button type="button" class="app-btn" data-pwa-install><b>⊕ Install on this device</b><small>PC, iPhone or Android, from your browser</small></button>':'')+(a.play?'<button type="button" class="app-btn play-tile app-play" data-game="'+escapeHTML(a.play)+'"><b>▶ Play here</b><small>No download needed</small></button>':(/^retro world/i.test(a.name)?'<a class="app-btn" href="./games.html"><b>▶ Play here</b><small>Browse the games</small></a>':''));
     const shots=(a.shots||[]).map(u=>'<img src="'+escapeHTML(u)+'" alt="" loading="lazy">').join('');
     const feats=(a.features||[]).slice(0,4).map(f=>'<li>'+escapeHTML(f)+'</li>').join('');
     return '<article class="app-card"><div class="app-top"><img class="app-icon" src="'+escapeHTML(a.icon)+'" alt="" loading="lazy"><div class="app-meta"><h2>'+escapeHTML(a.name)+'</h2><div class="app-by">'+escapeHTML(a.by)+'</div><p>'+escapeHTML(a.tag)+'</p><div class="app-chips">'+chips+'</div></div></div>'+
