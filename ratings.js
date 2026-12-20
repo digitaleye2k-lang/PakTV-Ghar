@@ -1,4 +1,4 @@
-/* PakTV Ghar viewer ratings. Illustrative starter previews NEVER count as votes. */
+/* PakGharTV viewer ratings. Illustrative starter previews NEVER count as votes. */
 (()=>{
 "use strict";
 const config=window.PAKTV_COMMUNITY_CONFIG||{};

@@ -9,7 +9,7 @@ function show() {
   o.className = 'vpn-overlay'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-labelledby', 'vpnTitle');
   o.innerHTML = '<div class="vpn-card"><h2 id="vpnTitle">🌍 Watching from abroad?</h2>' +
     '<p>Some Pakistani channels limit certain videos, live streams and radio to particular countries. If something won’t play where you are, a VPN is one option some viewers use.</p>' +
-    '<small>PakTV Ghar doesn’t endorse, recommend or partner with any VPN service, and we can’t vouch for any. If you choose one, use a reputable provider, and follow your local laws and each platform’s terms of use. Everything here also works without one.</small>' +
+    '<small>PakGharTV doesn’t endorse, recommend or partner with any VPN service, and we can’t vouch for any. If you choose one, use a reputable provider, and follow your local laws and each platform’s terms of use. Everything here also works without one.</small>' +
     '<div class="vpn-actions"><button type="button" class="action-button primary-action" id="vpnOk">Got it</button></div></div>';
   document.body.appendChild(o);
   const close = () => { try { localStorage.setItem(KEY, '1'); } catch {} o.remove(); document.removeEventListener('keydown', esc); };

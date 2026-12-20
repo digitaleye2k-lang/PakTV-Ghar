@@ -1,4 +1,4 @@
-/* PakTV Ghar — consent-gated Google AdSense Auto ads only.
+/* PakGharTV — consent-gated Google AdSense Auto ads only.
    No advertising network is requested until a visitor explicitly opts in.
    The website's local choice is NOT a Google-certified IAB TCF CMP. Configure
    a Google-certified CMP in AdSense Privacy & messaging for eligible regions. */
@@ -41,7 +41,7 @@
     root.innerHTML=[
       '<section id="paktvCookieBanner" class="privacy-banner" aria-label="Cookie and advertising choices" hidden>',
       '<div class="privacy-banner-inner"><div class="privacy-message"><strong>Privacy &amp; Cookie Choices</strong>',
-      '<p>PakTV Ghar uses essential local preferences. With your permission, Google AdSense may show advertising and use cookies or device information. Ads are optional; you can watch shows without accepting. <a href="./privacy.html">Privacy &amp; Cookies Policy</a>.</p>',
+      '<p>PakGharTV uses essential local preferences. With your permission, Google AdSense may show advertising and use cookies or device information. Ads are optional; you can watch shows without accepting. <a href="./privacy.html">Privacy &amp; Cookies Policy</a>.</p>',
       '</div><div class="privacy-buttons">',
       '<button class="privacy-btn privacy-secondary" id="privacyReject" type="button">Reject optional</button>',
       '<button class="privacy-btn privacy-primary" id="privacyAccept" type="button">Accept Google ads</button>',
