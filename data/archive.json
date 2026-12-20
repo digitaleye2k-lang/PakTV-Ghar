@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T01:58:55.920131+00:00",
+  "generatedAt": "2026-12-20T02:04:59.620226+00:00",
   "dateTimezone": "UTC",
-  "cursor": 54,
-  "musicCursor": 0,
+  "cursor": 59,
+  "musicCursor": 6,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -92,21 +92,21 @@
       "uploadsId": "UUuqBZWK9Wrol_4Y22DzisFQ",
       "handle": "FoodfusionPk",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:45:26.307625+00:00"
+      "lastFetchedAt": "2026-12-20T02:04:59.620226+00:00"
     },
     "samaa": {
       "youtubeId": "UCJekW1Vj5fCVEGdye_mBN6Q",
       "uploadsId": "UUJekW1Vj5fCVEGdye_mBN6Q",
       "handle": "SAMAATV",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:45:26.307625+00:00"
+      "lastFetchedAt": "2026-12-20T02:04:59.620226+00:00"
     },
     "hasbehaal": {
       "youtubeId": "UCyiJNpF7RgpPhyeKc4wnQkg",
       "uploadsId": "UUyiJNpF7RgpPhyeKc4wnQkg",
       "handle": "hasbehaalofficial",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:45:26.307625+00:00"
+      "lastFetchedAt": "2026-12-20T02:04:59.620226+00:00"
     },
     "pakexperience": {
       "youtubeId": "UC44l9XMwecN5nSgIF2Dvivg",
@@ -239,7 +239,7 @@
       "uploadsId": "UU-rP-oFlxQGpSLYHBlhIWkg",
       "handle": "mooroosicity",
       "checkedAt": "2026-10-12T18:00:45.245243+00:00",
-      "lastFetchedAt": "2026-12-20T00:45:26.307625+00:00"
+      "lastFetchedAt": "2026-12-20T02:04:59.620226+00:00"
     },
     "aryfilms": {
       "youtubeId": "UC2PYniNHljOED9xNaMpiMiQ",
@@ -372,28 +372,28 @@
       "uploadsId": "UUM1VesJtJ9vTXcMLLr_FfdQ",
       "handle": "cokestudio",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T01:55:18.139493+00:00"
+      "lastFetchedAt": "2026-12-20T02:04:59.620226+00:00"
     },
     "emipakistan": {
       "youtubeId": "UC52h_LCatoUs6ycLjT9V8bQ",
       "uploadsId": "UU52h_LCatoUs6ycLjT9V8bQ",
       "handle": "EMIPakistanOfficial",
       "checkedAt": "2026-10-18T20:11:10.576823+00:00",
-      "lastFetchedAt": "2026-12-20T01:55:18.139493+00:00"
+      "lastFetchedAt": "2026-12-20T02:04:59.620226+00:00"
     },
     "talhaanjum": {
       "youtubeId": "UCaHBioELm9IzGYhg70Z1BKg",
       "uploadsId": "UUaHBioELm9IzGYhg70Z1BKg",
       "handle": "talhaanjum",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T01:55:18.139493+00:00"
+      "lastFetchedAt": "2026-12-20T02:04:59.620226+00:00"
     },
     "youngstunners": {
       "youtubeId": "UCaHpJ-SkCR604NNBnjM9thQ",
       "uploadsId": "UUaHpJ-SkCR604NNBnjM9thQ",
       "handle": "YoungStunners",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T01:55:18.139493+00:00"
+      "lastFetchedAt": "2026-12-20T02:04:59.620226+00:00"
     },
     "jaubi": {
       "youtubeId": "UC6s1zz1-t7rPf-4scKVYD8g",
@@ -553,6 +553,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "eoMVtk7_OYA",
+      "title": "Petrol Theft at Pumps Exposed | Hassan Nisar Highlights Social Dishonesty",
+      "channel": "SAMAA TV",
+      "channelId": "samaa",
+      "youtubeChannelId": "UCJekW1Vj5fCVEGdye_mBN6Q",
+      "category": "news",
+      "genre": "News & politics",
+      "date": "2026-12-20",
+      "published": "2026-12-20T01:30:04Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 671,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/eoMVtk7_OYA/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
       "id": "zO8EgkJVY5Y",
       "title": "Maa Ne Bhar Diye Bete Ke Kaan || Tapish || Har Pal Geo",
       "channel": "Har Pal Geo",
@@ -622,6 +640,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/xQgEPJbgx1c/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "COPBFB_Wb38",
+      "title": "India Attacks Kasur | High Alert | Farmer Martyred | 5 AM News Headlines | 20 DEC 2026 | SAMAA TV",
+      "channel": "SAMAA TV",
+      "channelId": "samaa",
+      "youtubeChannelId": "UCJekW1Vj5fCVEGdye_mBN6Q",
+      "category": "news",
+      "genre": "News & politics",
+      "date": "2026-12-20",
+      "published": "2026-12-20T00:58:01Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 646,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/COPBFB_Wb38/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -25372,42 +25408,6 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/B7NW0_PFlCc/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "ryhDZ9rYgwY",
-      "title": "Can the Constitutional Court Offer a Shortcut to Creating New Provinces? Raza Rumi | Straight Talk",
-      "channel": "SAMAA TV",
-      "channelId": "samaa",
-      "youtubeChannelId": "UCJekW1Vj5fCVEGdye_mBN6Q",
-      "category": "talk",
-      "genre": "News & politics",
-      "date": "2026-12-15",
-      "published": "2026-12-15T16:45:07Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 124,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/ryhDZ9rYgwY/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "u8uhhnCm_NE",
-      "title": "New Provinces Issue: Bilawal Bhutto to Meet PM Shehbaz Sharif Tomorrow | Breaking News | Samaa TV",
-      "channel": "SAMAA TV",
-      "channelId": "samaa",
-      "youtubeChannelId": "UCJekW1Vj5fCVEGdye_mBN6Q",
-      "category": "news",
-      "genre": "News & politics",
-      "date": "2026-12-15",
-      "published": "2026-12-15T16:42:48Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 197,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/u8uhhnCm_NE/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -79717,6 +79717,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Junaid Akram: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
