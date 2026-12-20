@@ -426,3 +426,6 @@ body.game-open{overflow:hidden}
 .blog-sign{margin-top:28px;color:#aaa;font-style:italic}
 @media(max-width:820px){.blog-wrap{padding:0 12px 80px}.blog-hero{padding:28px 20px 22px;border-radius:18px}.blog-body{font-size:16px}.blog-body h2{font-size:22px}}
 @media(max-width:600px){.header-blog .header-action-label{display:none}}
+.header-advertise{text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+@media(max-width:600px){.header-advertise .header-action-label{display:none}}
+@media(max-width:420px){.header-advertise{display:none!important}}
