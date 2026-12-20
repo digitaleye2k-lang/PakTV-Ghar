@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T00:54:49.079221+00:00",
+  "generatedAt": "2026-12-20T00:58:02.364872+00:00",
   "dateTimezone": "UTC",
-  "cursor": 70,
-  "musicCursor": 6,
+  "cursor": 72,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -169,14 +169,14 @@
       "uploadsId": "UULUfX9--VscMEKnIE6thhbg",
       "handle": "GeoNewsClassics",
       "checkedAt": "2026-10-12T17:34:39.493333+00:00",
-      "lastFetchedAt": "2026-12-19T21:20:08.119398+00:00"
+      "lastFetchedAt": "2026-12-20T00:58:02.364872+00:00"
     },
     "wildlens": {
       "youtubeId": "UCf1XIplYiqNv9baGsFHwPPQ",
       "uploadsId": "UUf1XIplYiqNv9baGsFHwPPQ",
       "handle": "WildLensByAbrar",
       "checkedAt": "2026-10-12T17:34:39.493333+00:00",
-      "lastFetchedAt": "2026-12-19T21:20:08.119398+00:00"
+      "lastFetchedAt": "2026-12-20T00:58:02.364872+00:00"
     },
     "ruby": {
       "youtubeId": "UCMhx-uS3O-G_6_lTrYmDKLw",
@@ -400,28 +400,28 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-20T00:49:11.700593+00:00"
+      "lastFetchedAt": "2026-12-20T00:58:02.364872+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2026-12-20T00:49:11.700593+00:00"
+      "lastFetchedAt": "2026-12-20T00:58:02.364872+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T00:49:11.700593+00:00"
+      "lastFetchedAt": "2026-12-20T00:58:02.364872+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T00:49:11.700593+00:00"
+      "lastFetchedAt": "2026-12-20T00:58:02.364872+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
@@ -79668,6 +79668,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Rajab's Family: channel unavailable; Shahveer Jafry: channel unavailable; Mubashir Saddique: channel unavailable; Danish Zehen: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Siddique Jaan: channel unavailable",
+  "lastError": "Rajab's Family: channel unavailable; Shahveer Jafry: channel unavailable; Mubashir Saddique: channel unavailable; Danish Zehen: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
