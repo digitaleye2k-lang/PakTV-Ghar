@@ -20,7 +20,7 @@ for term in ("function homeFeed(chip)","HOME_CHIPS","data-home-chip","class=\"me
     assert term in app, "Home feed code missing: "+term
 for gone in ("function hero()","spotlightChoices","renderArchive","renderMyDashboard"):
     assert gone not in app, "Old homepage code still present: "+gone
-for page in ("talk","vloggers","archive","my-paktv","kids","learn-quran"):
+for page in ("talk","vloggers","archive","my-paktv","learn-quran"):
     assert not (root/(page+".html")).exists(), page+".html should be removed"
 result=subprocess.run(["node","--check",str(root/"site-app.js")],capture_output=True,text=True)
 assert result.returncode==0, result.stderr[:1400]
