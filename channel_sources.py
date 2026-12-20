@@ -95,6 +95,11 @@ CHANNELS = [
  {'id':'sistrology','name':'Sistrology','handle':'Sistrology','category':'creators','genre':'Creators & vlogs'},
  {'id':'mubashir','name':'Village Food Secrets (Mubashir Saddique)','handle':'VillageFoodSecrets','category':'creators','genre':'Creators & vlogs'},
  {'id':'waqarzaka','name':'Waqar Zaka','handle':'WaqarZaka','category':'creators','genre':'Creators & vlogs'},
+ {'id':'duckyextra','name':'Ducky Extra','handle':'DuckyExtra','category':'gaming','genre':'Gaming'},
+ {'id':'staranonymous','name':'Star Anonymous','handle':'StarAnonymous','category':'gaming','genre':'Gaming'},
+ {'id':'mrjayplays','name':'MrJayPlays','handle':'MrJayPlays','category':'gaming','genre':'Gaming'},
+ {'id':'drpikachu','name':'Doctor Pikachu','handle':'DoctorPikachu','category':'gaming','genre':'Gaming'},
+ {'id':'legendsam','name':'Legend Sam','handle':'LegendSam','category':'gaming','genre':'Gaming'},
 ]
 # Use a stable identifier; not a claim about a channel's verified badge.
 for entry in CHANNELS:
