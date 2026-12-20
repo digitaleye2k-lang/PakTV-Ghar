@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T00:37:37.929339+00:00",
+  "generatedAt": "2026-12-20T00:39:00.784450+00:00",
   "dateTimezone": "UTC",
-  "cursor": 48,
-  "musicCursor": 6,
+  "cursor": 54,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -197,42 +197,42 @@
       "uploadsId": "UUF2ltLX1dnPa6-L1paPaMzw",
       "handle": "GreenEntertainmentTV",
       "checkedAt": "2026-10-12T17:59:30.761231+00:00",
-      "lastFetchedAt": "2026-12-19T20:50:18.634136+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "ptvhome": {
       "youtubeId": "UCMfwlaPLGMn44BKvHv15yzA",
       "uploadsId": "UUMfwlaPLGMn44BKvHv15yzA",
       "handle": "PTVHomeEntertainment",
       "checkedAt": "2026-10-12T17:59:30.761231+00:00",
-      "lastFetchedAt": "2026-12-19T20:50:18.634136+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "expressent": {
       "youtubeId": "UCU1r97baEf3JJI5fY6NtMpA",
       "uploadsId": "UUU1r97baEf3JJI5fY6NtMpA",
       "handle": "expressentertainment",
       "checkedAt": "2026-10-12T17:59:30.761231+00:00",
-      "lastFetchedAt": "2026-12-19T20:50:18.634136+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "ptvnews": {
       "youtubeId": "UC5RvV_LtR1dxPCVFGw6dxXA",
       "uploadsId": "UU5RvV_LtR1dxPCVFGw6dxXA",
       "handle": "PTVNewsOfficial",
       "checkedAt": "2026-10-12T17:59:30.761231+00:00",
-      "lastFetchedAt": "2026-12-19T20:50:18.634136+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "aajnews": {
       "youtubeId": "UCgBAPAcLsh_MAPvJprIz89w",
       "uploadsId": "UUgBAPAcLsh_MAPvJprIz89w",
       "handle": "aajtvofficial",
       "checkedAt": "2026-10-12T18:00:45.245243+00:00",
-      "lastFetchedAt": "2026-12-19T20:50:18.634136+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "aajent": {
       "youtubeId": "UC2m98kh188cg_9x248IZM9A",
       "uploadsId": "UU2m98kh188cg_9x248IZM9A",
       "handle": "aajentertainment",
       "checkedAt": "2026-10-12T18:00:45.245243+00:00",
-      "lastFetchedAt": "2026-12-19T20:50:18.634136+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "mooroo": {
       "youtubeId": "UC-rP-oFlxQGpSLYHBlhIWkg",
@@ -400,28 +400,28 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
@@ -977,6 +977,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/cxi6G1y3UpQ/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "hU1MFih2YHQ",
+      "title": "Emaan, Can I Trust You? | Raja London Ka | Express TV",
+      "channel": "Express TV",
+      "channelId": "expressent",
+      "youtubeChannelId": "UCU1r97baEf3JJI5fY6NtMpA",
+      "category": "dramas",
+      "genre": "Dramas",
+      "date": "2026-12-19",
+      "published": "2026-12-19T21:00:12Z",
+      "description": "",
+      "durationSeconds": 104,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/hU1MFih2YHQ/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -62468,24 +62486,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "0FQWdeVp0L0",
-      "title": "Mere Bare Main Sochne Wale Tou Kab Kay Marr Khab Gaye Rehmat Bibi..! | Hum Bhi Ji Lain | Express TV",
-      "channel": "Express TV",
-      "channelId": "expressent",
-      "youtubeChannelId": "UCU1r97baEf3JJI5fY6NtMpA",
-      "category": "dramas",
-      "genre": "Dramas",
-      "date": "2026-11-30",
-      "published": "2026-11-30T09:30:15Z",
-      "description": "Hum Bhi Ji Lain is an emotional family drama about Sadia (Faiza Hasan), a sister who becomes a mother to her siblings after losing their parents. Her love and sacrifices hold the family together, but as her siblings grow older, her protection begins to feel like control. What happens when the people you love the most start wanting to make their own choices? Can a family stay together when love",
-      "durationSeconds": 221,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/0FQWdeVp0L0/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "nZRotQu0NcU",
       "title": "Morning At Home | Juggun Kazim | 30 November 2026 | PTV Home",
       "channel": "PTV Home",
@@ -66299,78 +66299,6 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/AWTVR5rlPvw/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "OV-6Gtlff8c",
-      "title": "Imran Khan Major Courtroom Challenge | Salman Safdar's Arguments Leave Judge Speechless | Big Twist",
-      "channel": "Sabir Shakir",
-      "channelId": "sabir",
-      "youtubeChannelId": "UCY7eFg5TEMsk_aTqM0pVB4w",
-      "category": "vloggers",
-      "genre": "News & commentary",
-      "date": "2026-11-25",
-      "published": "2026-11-25T15:00:50Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 1680,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/OV-6Gtlff8c/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "w7D44HeztOw",
-      "title": "MJtv LIVE FROM LUMS LAHORE | Pakistan’s Smaller Provinces Debate",
-      "channel": "Matiullah Jan MJtv",
-      "channelId": "matiullah",
-      "youtubeChannelId": "UC-hJ0cobUiWlBFTHgLwt8sQ",
-      "category": "vloggers",
-      "genre": "News & commentary",
-      "date": "2026-11-25",
-      "published": "2026-11-25T15:00:47Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 3637,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/w7D44HeztOw/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "Xm63I5y-1ns",
-      "title": "Pakistani Musannif Ka Aalami Aizaz! Punjabi Novel \"Pur Chhawan\" Par 48 Lakh Rupay Ka Award!",
-      "channel": "Hasb-e-Haal Official",
-      "channelId": "hasbehaal",
-      "youtubeChannelId": "UCyiJNpF7RgpPhyeKc4wnQkg",
-      "category": "comedy",
-      "genre": "Comedy & satire",
-      "date": "2026-11-25",
-      "published": "2026-11-25T15:00:38Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 499,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/Xm63I5y-1ns/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "R7ekNQk2jz0",
-      "title": "Village Style Chicken Pulao With Mix Vegetables | Aloo Matar Gajar Ghobi Ka Mazedar Pulao",
-      "channel": "Village Food Secrets",
-      "channelId": "villagefood",
-      "youtubeChannelId": "UCQexaAjPn3-1MCE4DmBK3Tg",
-      "category": "vloggers",
-      "genre": "Food & recipes",
-      "date": "2026-11-25",
-      "published": "2026-11-25T10:52:41Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 485,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/R7ekNQk2jz0/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -79638,8 +79566,80 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/VKUAIUZTcPk/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "ojpHAF8-IIU",
+      "title": "Raga Shivranjani",
+      "channel": "Jaubi",
+      "channelId": "jaubi",
+      "youtubeChannelId": "UC6s1zz1-t7rPf-4scKVYD8g",
+      "category": "music",
+      "genre": "Jazz & Fusion",
+      "date": "2016-05-27",
+      "published": "2016-05-27T07:24:28Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 368,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/ojpHAF8-IIU/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "I38WjGEzyBQ",
+      "title": "\"Vicky\" - Jaubi",
+      "channel": "Jaubi",
+      "channelId": "jaubi",
+      "youtubeChannelId": "UC6s1zz1-t7rPf-4scKVYD8g",
+      "category": "music",
+      "genre": "Jazz & Fusion",
+      "date": "2016-03-17",
+      "published": "2016-03-17T08:48:43Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 188,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/I38WjGEzyBQ/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "mzASNgboXc8",
+      "title": "Bayaan - Farda (Official Video)",
+      "channel": "Bayaan",
+      "channelId": "bayaan",
+      "youtubeChannelId": "UCqOLlRNuWqswf30c9AJC-Cg",
+      "category": "music",
+      "genre": "Indie & Alternative",
+      "date": "2015-12-06",
+      "published": "2015-12-06T15:35:46Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 271,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/mzASNgboXc8/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "umsrQSA2iOM",
+      "title": "Bayaan - Nahin Milta (Official Video)",
+      "channel": "Bayaan",
+      "channelId": "bayaan",
+      "youtubeChannelId": "UCqOLlRNuWqswf30c9AJC-Cg",
+      "category": "music",
+      "genre": "Indie & Alternative",
+      "date": "2015-05-17",
+      "published": "2015-05-17T08:02:58Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 303,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/umsrQSA2iOM/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Imran Riaz Khan: channel unavailable",
+  "lastError": "Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }

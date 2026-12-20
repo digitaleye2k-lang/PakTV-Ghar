@@ -223,6 +223,98 @@
       }
     ]
   },
+  "harpalgeo-bano": {
+    "episodes": [
+      {
+        "title": "Bano Last Episode 65 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟒 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
+        "episode": 65,
+        "id": "tY5Yz9M8QjI",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Bano Last Episode 65 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
+        "episode": 65,
+        "id": "3mT6B96hygc",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Bano Last Episode 65 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟐 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
+        "episode": 65,
+        "id": "VTDJW2dTHlc",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Bano Last Episode 65 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟏 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
+        "episode": 65,
+        "id": "LcvAEpy1Ilk",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Bano Last Episode 65 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟒 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
+        "episode": 65,
+        "id": "srd_5pif_X0",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Bano Last Episode 65 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟑 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
+        "episode": 65,
+        "id": "HJwzJWTkMjA",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Bano Last Episode 65 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟐 | Hina Tariq - Haris Waheed - Aqeel Yousaf | HAR PAL GEO",
+        "episode": 65,
+        "id": "WAGYIwnyjWc",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-19"
+      },
+      {
+        "id": "1U63-UXJK7k",
+        "title": "Bano 2nd Last Episode 64 Part 02 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 17th Dec 2026",
+        "episode": 64,
+        "date": "2026-12-17",
+        "published": "2026-12-17T17:30:07Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": false,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/1U63-UXJK7k/hqdefault.jpg",
+        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+      },
+      {
+        "id": "NfpLjvV30Es",
+        "title": "Bano 2nd Last Episode 64 Part 01 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 17th Dec 2026",
+        "episode": 64,
+        "date": "2026-12-17",
+        "published": "2026-12-17T17:00:12Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/NfpLjvV30Es/hqdefault.jpg",
+        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+      }
+    ]
+  },
   "geonews-hasna-mana-hai": {
     "episodes": [
       {
@@ -28956,42 +29048,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OrkuogQOKuQ/hqdefault.jpg",
         "checkedAt": "2026-12-17T10:00:40.624802+00:00"
-      }
-    ]
-  },
-  "harpalgeo-bano": {
-    "episodes": [
-      {
-        "id": "1U63-UXJK7k",
-        "title": "Bano 2nd Last Episode 64 Part 02 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 17th Dec 2026",
-        "episode": 64,
-        "date": "2026-12-17",
-        "published": "2026-12-17T17:30:07Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": false,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/1U63-UXJK7k/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
-      },
-      {
-        "id": "NfpLjvV30Es",
-        "title": "Bano 2nd Last Episode 64 Part 01 [Eng Sub] Haris Waheed - Hina Tariq - Aqeel Yousaf | 17th Dec 2026",
-        "episode": 64,
-        "date": "2026-12-17",
-        "published": "2026-12-17T17:00:12Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/NfpLjvV30Es/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
       }
     ]
   },
