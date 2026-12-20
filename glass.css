@@ -15,11 +15,6 @@ body{background:
 .sidebar nav button:hover,.sidebar nav a:hover{background:var(--g-bg2)!important;transform:translateX(2px)}
 .sidebar nav .active,.sidebar nav [aria-current="page"]{background:linear-gradient(135deg,rgba(255,64,96,.32),rgba(120,90,255,.28))!important;border:1px solid var(--g-line);box-shadow:0 6px 24px var(--g-glow),inset 0 1px 0 rgba(255,255,255,.25)}
 /* cards */
-.video-card{border-radius:18px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
-.video-card:hover{transform:translateY(-6px)}
-.video-thumb{border-radius:16px!important;box-shadow:0 8px 28px rgba(0,0,0,.45);outline:1px solid var(--g-line);overflow:hidden;transition:box-shadow .25s}
-.video-card:hover .video-thumb{box-shadow:0 14px 40px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.3),0 0 34px var(--g-glow)}
-.video-thumb img{transition:transform .5s}.video-card:hover .video-thumb img{transform:scale(1.06)}
 /* buttons & chips: glass + shine sweep + press */
 .yt-chip,.action-button,.btn-secondary,.btn-primary,.primary-action,.text-link,.header-action,.watch-actions button,#commentForm button,.pgh-btn,.pgh-consent-btn,.privacy-banner button{
   position:relative;overflow:hidden;background:var(--g-bg)!important;border:1px solid var(--g-line)!important;color:#fff!important;border-radius:999px!important;
@@ -181,3 +176,57 @@ body.nav-hidden .topbar{padding-left:64px!important}
 .shelf-row>.video-card{scroll-snap-align:start;min-width:0}
 @media(max-width:820px){.home-hero{border-radius:16px;margin:4px 0 20px}.shelf-row{grid-auto-columns:72%;gap:12px}.shelf-head h2{font-size:18px}}
 .brand-tv{color:#fff}
+
+/* YouTube-style cards: flat thumbs, avatar, channel, time-ago, duration badge */
+.yt-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))!important;gap:40px 16px!important;margin:8px 0 36px}
+.video-card .video-thumb{border-radius:12px!important;box-shadow:none!important;outline:0!important;background:#1d1d1d}
+.video-card:hover .video-thumb{border-radius:12px!important}
+.video-thumb img{transform:none!important}
+.yt-badge{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.82);color:#fff;font:600 12px/1 Roboto,Arial,sans-serif;padding:3px 5px;border-radius:4px;letter-spacing:.02em}
+.yt-badge.live{background:#cc0000;padding:3px 6px}
+.yt-card .source-tag,.yt-card .thumb-play{display:none!important}
+.yt-card .video-body{display:grid!important;grid-template-columns:36px 1fr auto;gap:12px;align-items:start;padding:12px 0 0!important}
+.yt-avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;font:600 15px/1 Roboto,Arial,sans-serif}
+.yt-text{min-width:0}
+.yt-card .video-body h3{font-size:16px;font-weight:600;line-height:22px;margin:0 0 4px;-webkit-line-clamp:2}
+.yt-card .video-body h3 a{color:#f1f1f1;text-decoration:none}
+.yt-chan,.yt-sub{color:#aaa;font-size:14px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yt-chan:hover{color:#f1f1f1}
+.yt-livetxt{color:#ff4e45;font-weight:600}
+.yt-acts{display:flex!important;flex-direction:column;gap:2px;opacity:0;transition:opacity .15s}
+.yt-card:hover .yt-acts,.yt-acts:focus-within,.yt-acts .saved{opacity:1}
+.yt-acts button{width:32px;height:32px;border-radius:50%!important;font-size:16px!important;display:grid;place-items:center;padding:0!important}
+.yt-acts button:hover{background:rgba(255,255,255,.12)!important}
+@media(hover:none){.yt-acts{opacity:1}}
+.shelf{padding-top:24px;border-top:4px solid rgba(255,255,255,.08);margin-bottom:36px}
+.shelf-head h2{font-size:20px}
+/* compact Up next list like YouTube */
+.up-next .yt-card{display:grid!important;grid-template-columns:168px 1fr;gap:8px;margin-bottom:8px}
+.up-next .yt-card .video-thumb{border-radius:8px!important}
+.up-next .yt-card .video-body{grid-template-columns:1fr auto;padding:0!important;gap:4px}
+.up-next .yt-avatar{display:none}
+.up-next .yt-card .video-body h3{font-size:14px;line-height:20px}
+.up-next .yt-chan,.up-next .yt-sub{font-size:12px;line-height:18px}
+.up-next .yt-badge{font-size:11px}
+@media(max-width:820px){.yt-grid{grid-template-columns:1fr!important;gap:24px!important}.yt-card .video-thumb{border-radius:0!important}.yt-card .video-body{padding:12px 12px 0!important}}
+
+/* YouTube-style watch page: player first, no banner, flat panels */
+.drama-ambience{display:none!important}
+.player-panel{border:0!important;background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important;padding:20px 24px!important;grid-template-columns:minmax(0,1fr) 402px!important;column-gap:24px!important}
+.player-toolbar{order:0;display:flex;justify-content:flex-end;margin:0 0 8px!important;padding:0!important}
+.player-toolbar .eyebrow{display:none!important}
+.video-box{border-radius:12px!important;overflow:hidden;box-shadow:none!important}
+.player-details{display:block!important;padding:12px 0 0!important}
+.player-source{color:#aaa!important;font:500 14px/20px Roboto,Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;order:2}
+#playerTitle{font-size:20px!important;line-height:28px!important;font-weight:700!important;margin:0 0 6px!important;letter-spacing:-.01em}
+#playerSubtitle{background:rgba(255,255,255,.1);border-radius:12px;padding:12px;color:#f1f1f1;font-size:14px;line-height:20px;margin:12px 0 0}
+.player-actions,.watch-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0!important}
+.player-actions .action-button,.watch-actions button{background:rgba(255,255,255,.1)!important;border:0!important;border-radius:999px!important;box-shadow:none!important;height:36px;padding:0 16px!important;font:500 14px/36px Roboto,Arial,sans-serif!important;color:#f1f1f1!important}
+.player-actions .action-button:hover,.watch-actions button:hover{background:rgba(255,255,255,.2)!important;transform:none!important}
+.player-actions .primary-action{background:#f1f1f1!important;color:#0f0f0f!important}
+.watch-actions button::after,.player-actions .action-button::after{display:none!important}
+.watch-comments,.up-next{background:transparent!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:0!important}
+.watch-comments{margin-top:24px}
+.up-next>h3{font-size:16px;margin:0 0 12px}
+@media(max-width:1100px){.player-panel{grid-template-columns:1fr!important}}
+@media(max-width:820px){.player-panel{padding:0 0 24px!important}.video-box{border-radius:0!important}.player-details,.player-actions,.watch-actions,.watch-comments,.up-next,.player-toolbar{padding-left:12px!important;padding-right:12px!important}}
