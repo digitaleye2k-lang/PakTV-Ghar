@@ -2,22 +2,222 @@
   "date": "2026-12-20",
   "weekday": "Sunday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-20T05:39:37.163949+05:00",
+  "generatedAt": "2026-12-20T05:45:41.310713+05:00",
   "items": [
     {
-      "name": "Mera Ghar",
-      "showId": null,
-      "channel": "ARY Digital",
-      "time": "19:00",
-      "episode": null,
+      "name": "Mohabbat",
+      "showId": "harpalgeo-mohabbat",
+      "channel": "Har Pal Geo",
+      "time": "00:00",
+      "episode": 23,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-20",
-      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Nashtar",
+      "showId": "harpalgeo-nashtar",
+      "channel": "Har Pal Geo",
+      "time": "01:00",
+      "episode": 44,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
     },
     {
       "name": "Bayhiss",
       "showId": null,
-      "channel": "Geo Entertainment",
+      "channel": "Har Pal Geo",
+      "time": "02:00",
+      "episode": 26,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Bayhiss",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "03:00",
+      "episode": 27,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Khafa",
+      "showId": "harpalgeo-khafa",
+      "channel": "Har Pal Geo",
+      "time": "04:00",
+      "episode": 40,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Quran Sab Ke Liye",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "05:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Nashtar",
+      "showId": "harpalgeo-nashtar",
+      "channel": "Har Pal Geo",
+      "time": "06:00",
+      "episode": 44,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Bayhiss",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "07:00",
+      "episode": 26,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Bayhiss",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "08:00",
+      "episode": 27,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Hasna Mana Hai",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "09:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Dayan",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "10:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Mohabbat",
+      "showId": "harpalgeo-mohabbat",
+      "channel": "Har Pal Geo",
+      "time": "11:00",
+      "episode": 23,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Bayhiss",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "12:00",
+      "episode": 26,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Bayhiss",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "12:30",
+      "episode": 27,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Nashtar",
+      "showId": "harpalgeo-nashtar",
+      "channel": "Har Pal Geo",
+      "time": "13:30",
+      "episode": 43,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Nashtar",
+      "showId": "harpalgeo-nashtar",
+      "channel": "Har Pal Geo",
+      "time": "14:00",
+      "episode": 44,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Khafa",
+      "showId": "harpalgeo-khafa",
+      "channel": "Har Pal Geo",
+      "time": "15:00",
+      "episode": 39,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Khafa",
+      "showId": "harpalgeo-khafa",
+      "channel": "Har Pal Geo",
+      "time": "16:00",
+      "episode": 40,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Mohabbat",
+      "showId": "harpalgeo-mohabbat",
+      "channel": "Har Pal Geo",
+      "time": "17:00",
+      "episode": 22,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Mohabbat",
+      "showId": "harpalgeo-mohabbat",
+      "channel": "Har Pal Geo",
+      "time": "17:30",
+      "episode": 23,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Bayhiss",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "18:30",
+      "episode": 27,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Mera Ghar",
+      "showId": null,
+      "channel": "ARY Digital",
       "time": "19:00",
       "episode": null,
       "repeat": null,
@@ -35,14 +235,14 @@
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Dil Darwaish",
+      "name": "Bayhiss",
       "showId": null,
-      "channel": "Geo Entertainment",
-      "time": "20:00",
-      "episode": null,
+      "channel": "Har Pal Geo",
+      "time": "19:00",
+      "episode": 28,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-20",
-      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
     },
     {
       "name": "Mohabbat Mukhtasir",
@@ -57,12 +257,12 @@
     {
       "name": "Dil Darwaish",
       "showId": null,
-      "channel": "Geo Entertainment",
-      "time": "21:00",
-      "episode": null,
+      "channel": "Har Pal Geo",
+      "time": "20:00",
+      "episode": 1,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-20",
-      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
     },
     {
       "name": "Zehar-e-Mohabbat",
@@ -72,6 +272,16 @@
       "episode": null,
       "repeat": null,
       "sourceUrl": "https://hum.tv/",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Dil Darwaish",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "21:00",
+      "episode": 2,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
     },
     {
@@ -85,24 +295,33 @@
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
-      "name": "Hasna Mana Hai (Season 3)",
+      "name": "Hasna Mana Hai",
       "showId": null,
-      "channel": "Geo Entertainment",
+      "channel": "Har Pal Geo",
       "time": "22:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-20",
-      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Mirat-ul-uroos",
+      "showId": null,
+      "channel": "Har Pal Geo",
+      "time": "23:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
     }
   ],
   "sources": {
     "hum": "official",
     "arydigital": "independent guide fallback",
-    "harpalgeo": "independent guide fallback"
+    "harpalgeo": "official"
   },
   "errors": [
-    "ARY Digital: No scheduled entries in retrieved page",
-    "Har Pal Geo: No scheduled entries in retrieved page"
+    "ARY Digital: No scheduled entries in retrieved page"
   ],
   "note": "Schedule entries are TV slots, not proof episodes were uploaded. Times and reruns can change."
 }
