@@ -86,3 +86,19 @@ button:focus-visible,a:focus-visible,.yt-chip:focus-visible{outline:2px solid #f
 .pl-tile-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.pl-tile-art b{position:absolute;right:8px;bottom:8px;font-size:12px;background:rgba(0,0,0,.7);padding:3px 9px;border-radius:999px}
 .pl-tile-actions{display:flex;gap:8px;margin-top:8px}
 @media(max-width:600px){.pl-item img{width:96px}.ep-row{grid-template-columns:44px 1fr}.ep-row em{display:none}}
+
+/* Text-only glossy nav buttons in a narrow display face (Barlow Condensed, self-hosted) */
+@font-face{font-family:"PGH Narrow";font-weight:500;font-display:swap;src:url(./fonts/barlow-condensed-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"PGH Narrow";font-weight:600;font-display:swap;src:url(./fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+.main-nav .nav-icon,.mobile-tabs .nav-icon{display:none!important}
+.main-nav .nav-item,.main-nav a,.main-nav button,.mobile-tabs a,.mobile-tabs button{font-family:"PGH Narrow","Arial Narrow",sans-serif!important;font-weight:500;text-transform:uppercase;letter-spacing:.06em;text-align:center;position:relative;overflow:hidden}
+.main-nav .nav-item,.main-nav a,.main-nav button{font-size:15px!important;line-height:1.05;margin:3px 6px;padding:11px 4px!important;height:auto!important;justify-content:center!important;
+ background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,.05) 48%,rgba(255,255,255,.02) 52%,rgba(255,255,255,.10))!important;
+ border:1px solid rgba(255,255,255,.18)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 14px rgba(0,0,0,.35)!important}
+.main-nav .nav-item::after,.main-nav a::after,.main-nav button::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .5s}
+.main-nav .nav-item:hover::after,.main-nav a:hover::after,.main-nav button:hover::after{left:130%}
+.main-nav .nav-item:active,.main-nav button:active{transform:scale(.96)!important}
+.main-nav .active,.main-nav [aria-current="page"]{background:linear-gradient(180deg,rgba(255,110,130,.65),rgba(255,40,80,.35) 50%,rgba(140,80,255,.45))!important;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 6px 22px var(--g-glow)!important}
+.main-nav .count{position:static;margin-left:4px}
+.mobile-tabs a,.mobile-tabs button{font-size:13px;gap:0;padding:8px 2px}
+@media(min-width:1313px){.main-nav .nav-item,.main-nav a,.main-nav button{font-size:17px!important;padding:11px 14px!important;margin:3px 0}}
