@@ -287,14 +287,61 @@ function homeFeed(chip){
   }
   return out;
 }
+function homeIsShort(v){return /#shorts?\b/i.test(v.title||'')||(Number(v.durationSeconds)>0&&Number(v.durationSeconds)<90)}
+function homeDate(v){return v.published||v.date||''}
+function homeRows(){
+  const clean=l=>uniqueVideos(l.filter(v=>v&&v.embeddable!==false&&v.availableGB!==false&&!homeIsShort(v)));
+  const byDate=l=>[...l].sort((a,b)=>homeDate(b).localeCompare(homeDate(a)));
+  const streams=uniqueVideos([...catVideos('news'),...catVideos('sports'),...catVideos('dramas')].filter(v=>/24\/7|official stream|\blive\b/i.test((v.title||'')+' '+(v.description||''))&&!homeIsShort(v)));
+  const cont=(state.history||[]).map(id=>(state.historyData||{})[id]).filter(Boolean).slice(0,12);
+  return [
+    ['cont','Continue watching',null,cont],
+    ['dramas','New drama episodes','dramas',byDate(clean(catVideos('dramas')).filter(v=>/^\d{4}-/.test(homeDate(v))))],
+    ['movies','Movies','movies',clean(movieVideos())],
+    ['comedy','Comedy & talk shows','comedy',byDate(clean(catVideos('comedy')))],
+    ['live','Live TV','news',streams],
+    ['music','Music','music',byDate(clean(catVideos('music')))],
+    ['creators','Creators & vlogs','youtubers',clean(creatorVideos())],
+    ['sports','Sports','sports',byDate(clean(catVideos('sports')))],
+    ['cooking','Cooking','cooking',clean(cookingVideos())],
+    ['news','News','news',byDate(clean(catVideos('news')))]
+  ].filter(r=>r[3].length);
+}
+function heroImg(v){return v.source==='dailymotion'?vthumb(v):'https://i.ytimg.com/vi/'+encodeURIComponent(v.id)+'/maxresdefault.jpg'}
+function renderHero(items){
+  if(!items.length)return '';
+  return '<section class="home-hero" aria-label="Featured">'+items.map((v,i)=>
+    '<div class="hero-slide'+(i?'':' on')+'" data-hero="'+i+'"><img src="'+heroImg(v)+'" alt="" onerror="this.onerror=null;this.src=\''+vthumb(v)+'\'"><div class="hero-shade"></div>'+
+    '<div class="hero-copy"><span class="hero-tag">'+escapeHTML(v.channel||'')+'</span><h2>'+escapeHTML((v.title||'').split(' | ')[0].replace(/\s*#\S+/g,'').trim())+'</h2>'+
+    '<div class="hero-btns"><a class="hero-play" href="'+vurl(v)+'" data-video="'+escapeHTML(v.id)+'">▶ Watch now</a>'+
+    '<button type="button" class="hero-add" data-pl-add="'+escapeHTML(v.id)+'">+ Playlist</button></div></div></div>').join('')+
+    '<div class="hero-dots">'+items.map((_,i)=>'<button type="button" aria-label="Featured '+(i+1)+'" data-hero-dot="'+i+'"'+(i?'':' class="on"')+'></button>').join('')+'</div></section>';
+}
+function renderShelf([id,title,page,list]){
+  return '<section class="shelf" data-shelf="'+id+'"><div class="shelf-head"><h2>'+escapeHTML(title)+'</h2>'+
+    (page?'<a class="shelf-all" href="'+routeURL(page)+'">See all</a>':'')+'</div>'+
+    '<div class="shelf-row">'+list.slice(0,16).map(videoCard).join('')+'</div></section>';
+}
 function renderHome(){
   const chip=HOME_CHIPS.some(c=>c[0]===state.homeChip)?state.homeChip:'all';
-  const videos=homeFeed(chip);
   const chips=HOME_CHIPS.map(([id,label])=>'<button type="button" class="yt-chip'+(id===chip?' active':'')+'" data-home-chip="'+id+'">'+escapeHTML(label)+'</button>').join('')+
     '<a class="yt-chip" href="https://retroworld.eu.cc/" target="_blank" rel="noopener noreferrer">Games ↗</a>';
-  return '<div class="yt-chips" role="group" aria-label="Browse by category">'+chips+'</div>'+
-    (videos.length?'<div class="media-grid yt-grid">'+videos.map(videoCard).join('')+'</div>'
-      :'<div class="notice-box">Loading the latest videos…</div>');
+  const bar='<div class="yt-chips" role="group" aria-label="Browse by category">'+chips+'</div>';
+  if(chip!=='all'){const videos=homeFeed(chip);
+    return bar+(videos.length?'<div class="media-grid yt-grid">'+videos.map(videoCard).join('')+'</div>':'<div class="notice-box">Loading the latest videos…</div>')}
+  const rows=homeRows();
+  if(!rows.length)return bar+'<div class="notice-box">Loading the latest videos…</div>';
+  const pick=['movies','dramas','comedy','music','creators'].map(k=>(rows.find(r=>r[0]===k)||[])[3]).filter(Boolean).map(l=>l[0]).filter(Boolean);
+  setTimeout(startHero,0);
+  return bar+renderHero(pick)+rows.map(renderShelf).join('');
+}
+let heroTimer=null;
+function startHero(){
+  clearInterval(heroTimer);const box=document.querySelector('.home-hero');if(!box)return;
+  const slides=[...box.querySelectorAll('.hero-slide')],dots=[...box.querySelectorAll('[data-hero-dot]')];let cur=0;
+  const go=n=>{cur=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('on',i===cur));dots.forEach((d,i)=>d.classList.toggle('on',i===cur))};
+  dots.forEach(d=>d.onclick=()=>{go(+d.dataset.heroDot);clearInterval(heroTimer)});
+  if(slides.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches)heroTimer=setInterval(()=>{if(document.body.contains(box))go(cur+1);else clearInterval(heroTimer)},7000);
 }
 function feedSection(vids){if(vids.length)return `<div class="media-grid">${vids.slice(0,8).map(videoCard).join('')}</div>`;return `<div class="notice-box" id="latestNotice"><span class="status-pill ${state.backend?'live':''}"><span class="mini-dot"></span>${state.feedLoading?'Fetching recent uploads…':state.backend?'Recent official uploads indexed':'Starter library available'}</span> &nbsp; ${state.feedLoading?'Loading videos from official channels.':state.backend?'Recent uploads are temporarily unavailable. You can still browse the channels below.':'New uploads appear after scheduled updates. Browse the official channels if listings are currently unavailable.'}</div>`}
 function renderInfo(){return `<div class="notice-box">💡 <b>Watching from outside Pakistan?</b> YouTube decides which videos play in each country, and individual publishers can disable embeds. If an embedded player is unavailable, use <b>Open on YouTube</b>. For some region-restricted shows, you may consider using a VPN at your own discretion, but access is not guaranteed and local laws and platform terms still apply. <b>VPN use is entirely your responsibility:</b> PakTV Ghar does not provide or configure VPNs, control third-party restrictions, or take responsibility for how you use a VPN.</div>`}
