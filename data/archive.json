@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T01:44:25.311812+00:00",
+  "generatedAt": "2026-12-20T01:49:02.424621+00:00",
   "dateTimezone": "UTC",
-  "cursor": 29,
-  "musicCursor": 6,
+  "cursor": 34,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -246,7 +246,7 @@
       "uploadsId": "UU2PYniNHljOED9xNaMpiMiQ",
       "handle": "ARYFilms",
       "checkedAt": "2026-10-12T18:35:15.578265+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "drmmovies": {
       "youtubeId": "UCDmQsP_LTEWPZ2AXS9eWTrQ",
@@ -295,7 +295,7 @@
       "uploadsId": "UUs2-8ztgdlRqpbpHvfFFPFQ",
       "handle": "wasayhabib",
       "checkedAt": "2026-10-18T15:47:35.454766+00:00",
-      "lastFetchedAt": "2026-12-19T21:51:23.160817+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "kidsland": {
       "youtubeId": "UCZMKZS3L9GfhcFkMyBRoVFg",
@@ -351,21 +351,21 @@
       "uploadsId": "UUMlGWm_woMhMcVYhJu8zsvA",
       "handle": "LollywoodCinema",
       "checkedAt": "2026-10-18T17:28:01.603474+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "movieboxmovies": {
       "youtubeId": "UC8Artr_jqToYkRKjgjhezmw",
       "uploadsId": "UU8Artr_jqToYkRKjgjhezmw",
       "handle": "movieboxmovies",
       "checkedAt": "2026-10-18T17:28:01.603474+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "lollywoodclassics": {
       "youtubeId": "UCV-z8APBalmSWNrre62xKxg",
       "uploadsId": "UUV-z8APBalmSWNrre62xKxg",
       "handle": "lollywoodclassics",
       "checkedAt": "2026-10-18T17:48:49.190558+00:00",
-      "lastFetchedAt": "2026-12-20T00:25:08.005112+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "cokestudio": {
       "youtubeId": "UCM1VesJtJ9vTXcMLLr_FfdQ",
@@ -400,28 +400,28 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-20T01:37:04.691865+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2026-12-20T01:37:04.691865+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:37:04.691865+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:37:04.691865+00:00"
+      "lastFetchedAt": "2026-12-20T01:49:02.424621+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
@@ -36730,7 +36730,7 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/FwXjrhKvEIk/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
+      "sourceType": "youtube_uploads_playlist"
     },
     {
       "id": "WcxUmMNi8BM",
@@ -64000,7 +64000,7 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/eSm0_ePBYh8/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
+      "sourceType": "youtube_uploads_playlist"
     },
     {
       "id": "TKJJoj_h2Oc",
@@ -79717,6 +79717,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Doctor Pikachu: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
