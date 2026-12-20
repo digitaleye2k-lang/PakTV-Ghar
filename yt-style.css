@@ -177,3 +177,23 @@ html body,html body .app-shell,html body .content-area,html body main#mainConten
 .up-next .video-body h3{max-height:2.7em}
 .up-next .video-meta{margin-top:6px;display:flex;justify-content:space-between;color:#aaa}
 .comment-note.bad{color:#ff7b7b}.comment-del{background:none;border:0;color:#888;font-size:12px;cursor:pointer;padding:4px 0}.comment-del:hover{color:#f1f1f1}
+
+/* Radio, Random */
+.radio-stage{background:#181818;border:1px solid var(--yt-line);border-radius:16px;padding:16px;margin-bottom:24px}
+.radio-viz-wrap{position:relative;background:radial-gradient(ellipse at 50% 120%,#2a1a24,#0f0f0f 70%);border-radius:12px;overflow:hidden}
+.radio-viz-wrap canvas{width:100%;height:auto;aspect-ratio:8/3;display:block}
+.radio-badge{position:absolute;top:10px;left:12px;font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff}
+.radio-badge.on{background:#e11d48}.radio-badge.bad{background:#7a2230}
+.radio-controls{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:14px}
+.radio-now h2{margin:0;font-size:20px}.radio-buttons{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.radio-vol{display:flex;align-items:center;gap:6px}.radio-modes{display:flex;gap:6px}
+.radio-note{flex-basis:100%;margin:0;color:#f6b26b;font-size:13px}.radio-note:empty{display:none}
+.radio-card{cursor:pointer}.radio-card.active{outline:2px solid #e11d48}
+.radio-card-art{aspect-ratio:16/9;display:grid;place-items:center;font-size:56px;background:linear-gradient(135deg,#2b1d3a,#7a2a45);border-radius:12px}
+.rand-stage{max-width:1100px}.rand-box{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.rand-box iframe{width:100%;height:100%;border:0;display:block}
+.rand-info{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;margin-top:12px}
+.rand-info h2{margin:0;font-size:18px}.rand-actions{display:flex;flex-wrap:wrap;gap:10px}.rand-auto{font-size:13px;color:var(--yt-sub,#aaa)}
+@media(max-width:820px){.mobile-tabs{overflow-x:auto;justify-content:flex-start!important}.mobile-tabs a,.mobile-tabs button{flex:0 0 64px!important}.radio-controls{flex-direction:column;align-items:flex-start}}
+
+.sidebar{overflow-y:auto;scrollbar-width:none}.sidebar::-webkit-scrollbar{display:none}
