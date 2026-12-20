@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T00:45:26.307625+00:00",
+  "generatedAt": "2026-12-20T00:47:14.825365+00:00",
   "dateTimezone": "UTC",
-  "cursor": 60,
-  "musicCursor": 0,
+  "cursor": 64,
+  "musicCursor": 6,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -120,21 +120,21 @@
       "uploadsId": "UUz0M2pV4jOUUQ88lOd2q08A",
       "handle": "MaazSafderWorld",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-19T21:17:20.995469+00:00"
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
     },
     "matiullah": {
       "youtubeId": "UC-hJ0cobUiWlBFTHgLwt8sQ",
       "uploadsId": "UU-hJ0cobUiWlBFTHgLwt8sQ",
       "handle": "MatiullahJanMJtv",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-19T21:17:20.995469+00:00"
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
     },
     "p4pakao": {
       "youtubeId": "UCI9tIvSPsdxNEICjZk7ujUA",
       "uploadsId": "UUI9tIvSPsdxNEICjZk7ujUA",
       "handle": "p4pakaoofficial",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-19T21:17:20.995469+00:00"
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
     },
     "dawnnews": {
       "youtubeId": "UCaxR-D8FjZ-2otbU0_Y2grg",
@@ -372,28 +372,28 @@
       "uploadsId": "UUM1VesJtJ9vTXcMLLr_FfdQ",
       "handle": "cokestudio",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T00:37:37.929339+00:00"
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
     },
     "emipakistan": {
       "youtubeId": "UC52h_LCatoUs6ycLjT9V8bQ",
       "uploadsId": "UU52h_LCatoUs6ycLjT9V8bQ",
       "handle": "EMIPakistanOfficial",
       "checkedAt": "2026-10-18T20:11:10.576823+00:00",
-      "lastFetchedAt": "2026-12-20T00:37:37.929339+00:00"
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
     },
     "talhaanjum": {
       "youtubeId": "UCaHBioELm9IzGYhg70Z1BKg",
       "uploadsId": "UUaHBioELm9IzGYhg70Z1BKg",
       "handle": "talhaanjum",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T00:37:37.929339+00:00"
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
     },
     "youngstunners": {
       "youtubeId": "UCaHpJ-SkCR604NNBnjM9thQ",
       "uploadsId": "UUaHpJ-SkCR604NNBnjM9thQ",
       "handle": "YoungStunners",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T00:37:37.929339+00:00"
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
     },
     "jaubi": {
       "youtubeId": "UC6s1zz1-t7rPf-4scKVYD8g",
@@ -436,6 +436,20 @@
       "handle": "NatashaBaigOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
       "lastFetchedAt": "2026-12-20T00:45:26.307625+00:00"
+    },
+    "zaidalit": {
+      "youtubeId": "UCVBXum_ntfgHgHCOYtGOmEw",
+      "uploadsId": "UUVBXum_ntfgHgHCOYtGOmEw",
+      "handle": "ZaidAliTVlogs",
+      "checkedAt": "2026-12-20T00:47:14.825365+00:00",
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
+    },
+    "shamidrees": {
+      "youtubeId": "UCmnt4lY5v9EQDWWE89OXrhQ",
+      "uploadsId": "UUmnt4lY5v9EQDWWE89OXrhQ",
+      "handle": "shamidrees",
+      "checkedAt": "2026-12-20T00:47:14.825365+00:00",
+      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
     }
   },
   "videos": [
@@ -64394,6 +64408,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "iMY_pZL6T9U",
+      "title": "FAZAL-UD-DIN IS FINALLY BACK! 😂🔥 | Sham Idrees",
+      "channel": "Sham Idrees",
+      "channelId": "shamidrees",
+      "youtubeChannelId": "UCmnt4lY5v9EQDWWE89OXrhQ",
+      "category": "creators",
+      "genre": "Creators & vlogs",
+      "date": "2026-11-27",
+      "published": "2026-11-27T10:00:28Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 152,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/iMY_pZL6T9U/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
       "id": "LCrxfld_CD4",
       "title": "Khaufnaak Hadsa.. Zinda Rehna aik moujza:Nimra Khan #nimrakhan #hasnamanahai #tabishhashmi #shorts",
       "channel": "Geo Classics",
@@ -66281,24 +66313,6 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/Yv6l_MbKvjc/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "AWTVR5rlPvw",
-      "title": "Matiullah Jan MJtv is live",
-      "channel": "Matiullah Jan MJtv",
-      "channelId": "matiullah",
-      "youtubeChannelId": "UC-hJ0cobUiWlBFTHgLwt8sQ",
-      "category": "vloggers",
-      "genre": "News & commentary",
-      "date": "2026-11-25",
-      "published": "2026-11-25T15:41:56Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 2202,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/AWTVR5rlPvw/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -79640,6 +79654,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable; Junaid Akram: channel unavailable",
+  "lastError": "NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Express News: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
