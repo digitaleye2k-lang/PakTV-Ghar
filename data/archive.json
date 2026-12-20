@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T02:14:04.919212+00:00",
+  "generatedAt": "2026-12-20T02:42:43.073191+00:00",
   "dateTimezone": "UTC",
-  "cursor": 64,
-  "musicCursor": 12,
+  "cursor": 69,
+  "musicCursor": 0,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -141,21 +141,21 @@
       "uploadsId": "UUaxR-D8FjZ-2otbU0_Y2grg",
       "handle": "dawnnewspakistan",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:49:11.700593+00:00"
+      "lastFetchedAt": "2026-12-20T02:42:43.073191+00:00"
     },
     "irfanjunejo": {
       "youtubeId": "UCUuDUW0Y6IQZYDvH1QQBsgA",
       "uploadsId": "UUUuDUW0Y6IQZYDvH1QQBsgA",
       "handle": "irfanjunejo",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:49:11.700593+00:00"
+      "lastFetchedAt": "2026-12-20T02:42:43.073191+00:00"
     },
     "kunfoods": {
       "youtubeId": "UCJEGvNxXunjqrcd2Xg9ntMQ",
       "uploadsId": "UUJEGvNxXunjqrcd2Xg9ntMQ",
       "handle": "KunFoods",
       "checkedAt": "2026-10-12T17:34:39.493333+00:00",
-      "lastFetchedAt": "2026-12-20T00:51:23.283107+00:00"
+      "lastFetchedAt": "2026-12-20T02:42:43.073191+00:00"
     },
     "kitchenamna": {
       "youtubeId": "UCQ2P7C8UGoVM6AhqsVx-M0Q",
@@ -428,14 +428,14 @@
       "uploadsId": "UUaQvtCweOs1RpgFIO3-ezMA",
       "handle": "hasanraheem",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
+      "lastFetchedAt": "2026-12-20T02:42:43.073191+00:00"
     },
     "natashabaig": {
       "youtubeId": "UCfoMcYBhl7LM23G6tziMEYw",
       "uploadsId": "UUfoMcYBhl7LM23G6tziMEYw",
       "handle": "NatashaBaigOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
+      "lastFetchedAt": "2026-12-20T02:42:43.073191+00:00"
     },
     "zaidalit": {
       "youtubeId": "UCVBXum_ntfgHgHCOYtGOmEw",
@@ -66685,6 +66685,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "SnkHNxB9XPw",
+      "title": "GERNAIL SINGH (1987) | SUPERHIT PAKISTANI PUNJABI MOVIE | FULL FILM",
+      "channel": "LollywoodCinema",
+      "channelId": "lollywoodcinema",
+      "youtubeChannelId": "UCMlGWm_woMhMcVYhJu8zsvA",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2026-10-09",
+      "published": "2026-10-09T14:00:08Z",
+      "description": "Gernail Singh (1987) ek classic Pakistani Punjabi action film hai, jismein legendary Sultan Rahi ke saath Anjuman, Mustafa Qureshi, Chakori, Kaifee aur Nanha jaise popular artists nazar aate hain. Film 1947 ke Partition ke background mein bravery, sacrifice, conflict aur watan se mohabbat ki kahani ko action aur drama ke saath pesh karti hai.Film ka direction Yunus Malik ne kiya tha aur music",
+      "durationSeconds": 7567,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/SnkHNxB9XPw/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
+    },
+    {
       "id": "-uRX7UTb0aA",
       "title": "Bhooli Bisri Chand Umeedain | Mehdi Hassan | Evergreen Ghazal | EMI Pakistan",
       "channel": "EMI Pakistan",
@@ -66919,6 +66937,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "dLJhDxIDxZc",
+      "title": "MANGA GUJAR (1990) Full Movie | Sultan Rahi | Anjuman | Official Pakistani Movie| Classic Film",
+      "channel": "MovieboxMovies",
+      "channelId": "movieboxmovies",
+      "youtubeChannelId": "UC8Artr_jqToYkRKjgjhezmw",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2026-09-25",
+      "published": "2026-09-25T14:00:20Z",
+      "description": "Makhan Gujjar (1990), a powerful Pakistani Punjabi movie filled with action, drama, emotions, dushmani aur zabardast entertainment. Film mein Sultan Rahi apne damdaar andaaz ke saath powerful action aur memorable performance dete nazar aate hain. Yeh movie Punjabi cinema ke action aur drama ka zabardast combination hai, jisme strong characters, intense situations aur entertaining moments dekhne",
+      "durationSeconds": 9273,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/dLJhDxIDxZc/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
+    },
+    {
       "id": "8Ix-ekSoEdY",
       "title": "Rangeen | Coke Studio Nu.WAV | Hasan Raheem x Izzchughtai x Umair",
       "channel": "Coke Studio Pakistan",
@@ -66953,6 +66989,24 @@
       "embeddable": false,
       "thumbnail": "https://i.ytimg.com/vi/RF4Mh0uksC0/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "DGkWcFPRZu4",
+      "title": "ZABATA (1993) Full Movie | Sultan Rahi & Babra Sharif | Classic Pakistani Film",
+      "channel": "MovieboxMovies",
+      "channelId": "movieboxmovies",
+      "youtubeChannelId": "UC8Artr_jqToYkRKjgjhezmw",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2026-09-11",
+      "published": "2026-09-11T14:00:28Z",
+      "description": "Watch Zabata, a classic Pakistani Punjabi action movie packed with powerful emotions, intense action, drama, revenge, and unforgettable moments. The film takes you into a gripping story where courage, loyalty, family honor, and justice come face to face with evil and betrayal.With powerful performances, dramatic twists, thrilling action scenes, and the traditional flavor of Pakistani Punjabi",
+      "durationSeconds": 7763,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/DGkWcFPRZu4/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "LhnAsHYP010",
@@ -75019,6 +75073,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "dRHQijfLymE",
+      "title": "Phool Mere Gulshan Ka (1974) – Mohammad Ali, Zeba, Waheed Murad, Nisho | Full Pakistani Movie",
+      "channel": "LollywoodCinema",
+      "channelId": "lollywoodcinema",
+      "youtubeChannelId": "UCMlGWm_woMhMcVYhJu8zsvA",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2022-10-06",
+      "published": "2022-10-06T08:00:11Z",
+      "description": "Movie Description/Synopsis : Phool Mere Gulshan Ka is a classic Pakistani romantic drama from 1974, featuring the legendary stars Mohammad Ali, Zeba, Waheed Murad, and Nisho. This timeless film is celebrated for its emotional storytelling, memorable dialogues, and melodious songs that remain popular even today. The movie revolves around love, family values, and emotional conflicts, portraying the",
+      "durationSeconds": 7637,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/dRHQijfLymE/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
+    },
+    {
       "id": "dhegiuF1mCw",
       "title": "Coke Studio | A Kind of Magic | Real Magic Journey | Karakoram",
       "channel": "Coke Studio Pakistan",
@@ -78241,6 +78313,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "Xk6wEFqP0GE",
+      "title": "WOHTI LAI KE JANI AYE – Shaan & Saima|“Main apni izat aur mohabat leke aya hun”|Full Pakistani Movie",
+      "channel": "MovieboxMovies",
+      "channelId": "movieboxmovies",
+      "youtubeChannelId": "UC8Artr_jqToYkRKjgjhezmw",
+      "category": "movies",
+      "genre": "Classic Pakistani Movies",
+      "date": "2019-12-14",
+      "published": "2019-12-14T09:00:07Z",
+      "description": "WOHTI LAI KE JANI AYE – Shaan & Saima A dramatic Punjabi film showcasing honor, love, and family values. Starring Shaan & Saima, this film captures the raw essence of Pakistani cinema. Filled with unforgettable dialogues, emotional drama, and intense storytelling, it remains cherished by audiences who love traditional Punjabi films.",
+      "durationSeconds": 9506,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/Xk6wEFqP0GE/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
+    },
+    {
       "id": "xBxU_OYf2f8",
       "title": "05. Karachi Mera - Talha Anjum ( Prod by Kishore & Jokhay )",
       "channel": "Talha Anjum",
@@ -79625,98 +79715,8 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/QP8dFHxb8eU/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "VKUAIUZTcPk",
-      "title": "Peera Ho | Cover By Natasha Baig",
-      "channel": "Natasha Baig",
-      "channelId": "natashabaig",
-      "youtubeChannelId": "UCfoMcYBhl7LM23G6tziMEYw",
-      "category": "music",
-      "genre": "Covers & Sufi",
-      "date": "2017-02-22",
-      "published": "2017-02-22T13:51:42Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 309,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/VKUAIUZTcPk/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "ojpHAF8-IIU",
-      "title": "Raga Shivranjani",
-      "channel": "Jaubi",
-      "channelId": "jaubi",
-      "youtubeChannelId": "UC6s1zz1-t7rPf-4scKVYD8g",
-      "category": "music",
-      "genre": "Jazz & Fusion",
-      "date": "2016-05-27",
-      "published": "2016-05-27T07:24:28Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 368,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/ojpHAF8-IIU/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "I38WjGEzyBQ",
-      "title": "\"Vicky\" - Jaubi",
-      "channel": "Jaubi",
-      "channelId": "jaubi",
-      "youtubeChannelId": "UC6s1zz1-t7rPf-4scKVYD8g",
-      "category": "music",
-      "genre": "Jazz & Fusion",
-      "date": "2016-03-17",
-      "published": "2016-03-17T08:48:43Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 188,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/I38WjGEzyBQ/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "mzASNgboXc8",
-      "title": "Bayaan - Farda (Official Video)",
-      "channel": "Bayaan",
-      "channelId": "bayaan",
-      "youtubeChannelId": "UCqOLlRNuWqswf30c9AJC-Cg",
-      "category": "music",
-      "genre": "Indie & Alternative",
-      "date": "2015-12-06",
-      "published": "2015-12-06T15:35:46Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 271,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/mzASNgboXc8/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "umsrQSA2iOM",
-      "title": "Bayaan - Nahin Milta (Official Video)",
-      "channel": "Bayaan",
-      "channelId": "bayaan",
-      "youtubeChannelId": "UCqOLlRNuWqswf30c9AJC-Cg",
-      "category": "music",
-      "genre": "Indie & Alternative",
-      "date": "2015-05-17",
-      "published": "2015-05-17T08:02:58Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 303,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/umsrQSA2iOM/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Express News: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable; Asad Toor: channel unavailable; Siddique Jaan: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
