@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T10:24:47.345548+00:00",
+  "generatedAt": "2026-12-20T10:33:03.374089+00:00",
   "dateTimezone": "UTC",
-  "cursor": 84,
-  "musicCursor": 0,
+  "cursor": 8,
+  "musicCursor": 6,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -372,35 +372,35 @@
       "uploadsId": "UUM1VesJtJ9vTXcMLLr_FfdQ",
       "handle": "cokestudio",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T05:15:07.753498+00:00"
+      "lastFetchedAt": "2026-12-20T10:33:03.374089+00:00"
     },
     "emipakistan": {
       "youtubeId": "UC52h_LCatoUs6ycLjT9V8bQ",
       "uploadsId": "UU52h_LCatoUs6ycLjT9V8bQ",
       "handle": "EMIPakistanOfficial",
       "checkedAt": "2026-10-18T20:11:10.576823+00:00",
-      "lastFetchedAt": "2026-12-20T05:15:07.753498+00:00"
+      "lastFetchedAt": "2026-12-20T10:33:03.374089+00:00"
     },
     "talhaanjum": {
       "youtubeId": "UCaHBioELm9IzGYhg70Z1BKg",
       "uploadsId": "UUaHBioELm9IzGYhg70Z1BKg",
       "handle": "talhaanjum",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T05:15:07.753498+00:00"
+      "lastFetchedAt": "2026-12-20T10:33:03.374089+00:00"
     },
     "youngstunners": {
       "youtubeId": "UCaHpJ-SkCR604NNBnjM9thQ",
       "uploadsId": "UUaHpJ-SkCR604NNBnjM9thQ",
       "handle": "YoungStunners",
       "checkedAt": "2026-10-18T19:46:24.753696+00:00",
-      "lastFetchedAt": "2026-12-20T05:15:07.753498+00:00"
+      "lastFetchedAt": "2026-12-20T10:33:03.374089+00:00"
     },
     "jaubi": {
       "youtubeId": "UC6s1zz1-t7rPf-4scKVYD8g",
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-20T10:07:55.585361+00:00"
+      "lastFetchedAt": "2026-12-20T10:33:03.374089+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
@@ -498,21 +498,21 @@
       "uploadsId": "UUqoZcZ5SDuxexeKhCvmqcqg",
       "handle": "DuckyExtra",
       "checkedAt": "2026-12-20T01:44:25.311812+00:00",
-      "lastFetchedAt": "2026-12-20T01:44:25.311812+00:00"
+      "lastFetchedAt": "2026-12-20T10:33:03.374089+00:00"
     },
     "staranonymous": {
       "youtubeId": "UCueAzFc4gCEJfAjQy1kcN3g",
       "uploadsId": "UUueAzFc4gCEJfAjQy1kcN3g",
       "handle": "StarAnonymous",
       "checkedAt": "2026-12-20T01:44:25.311812+00:00",
-      "lastFetchedAt": "2026-12-20T01:44:25.311812+00:00"
+      "lastFetchedAt": "2026-12-20T10:33:03.374089+00:00"
     },
     "mrjayplays": {
       "youtubeId": "UCcl6-m6tAMVqng1pdk_HUkQ",
       "uploadsId": "UUcl6-m6tAMVqng1pdk_HUkQ",
       "handle": "MrJayPlays",
       "checkedAt": "2026-12-20T01:44:25.311812+00:00",
-      "lastFetchedAt": "2026-12-20T01:44:25.311812+00:00"
+      "lastFetchedAt": "2026-12-20T10:33:03.374089+00:00"
     }
   },
   "videos": [
@@ -66415,42 +66415,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "0_5YQak28U0",
-      "title": "i got kidnapped and found myself at Motorway😱Dogar ny Behosh kr dia😭",
-      "channel": "Rajab's Family",
-      "channelId": "rajab",
-      "youtubeChannelId": "UC_niYoJcVwf5IVQZ6pJqgrg",
-      "category": "creators",
-      "genre": "Creators & vlogs",
-      "date": "2026-11-26",
-      "published": "2026-11-26T14:07:21Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 2732,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/0_5YQak28U0/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "XM0h5I8Me4o",
-      "title": "Quetta Ka Special Namkeen Rosh | Traditional Balochi Gosht Recipe | Village Food Secrets",
-      "channel": "Village Food Secrets (Mubashir Saddique)",
-      "channelId": "mubashir",
-      "youtubeChannelId": "UCQexaAjPn3-1MCE4DmBK3Tg",
-      "category": "creators",
-      "genre": "Creators & vlogs",
-      "date": "2026-11-26",
-      "published": "2026-11-26T10:54:24Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 651,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/XM0h5I8Me4o/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "u7eXcP2Kgno",
       "title": "96: ORIGINS - Talha Anjum - Troublesome 96'",
       "channel": "Talha Anjum",
@@ -79715,8 +79679,44 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/VKUAIUZTcPk/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "ojpHAF8-IIU",
+      "title": "Raga Shivranjani",
+      "channel": "Jaubi",
+      "channelId": "jaubi",
+      "youtubeChannelId": "UC6s1zz1-t7rPf-4scKVYD8g",
+      "category": "music",
+      "genre": "Jazz & Fusion",
+      "date": "2016-05-27",
+      "published": "2016-05-27T07:24:28Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 368,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/ojpHAF8-IIU/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "I38WjGEzyBQ",
+      "title": "\"Vicky\" - Jaubi",
+      "channel": "Jaubi",
+      "channelId": "jaubi",
+      "youtubeChannelId": "UC6s1zz1-t7rPf-4scKVYD8g",
+      "category": "music",
+      "genre": "Jazz & Fusion",
+      "date": "2016-03-17",
+      "published": "2016-03-17T08:48:43Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 188,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/I38WjGEzyBQ/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Mekaal Hasan Band: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
