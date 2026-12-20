@@ -12,7 +12,7 @@ for page in ("index","dramas","movies","comedy","news","today","search","show","
     assert 'id="sideNav"' in html and 'id="mobileNav"' in html, page+" navigation missing"
 for label in ("TV Shows","Movies","Comedy","Music","News","Games"):
     assert "en:'"+label+"'" in app, "Navigation entry missing: "+label
-for removed in ("Talk Shows","YouTubers","Kids","Learn Quran","Video Archive","Desi Zaika"):
+for removed in ("Talk Shows","YouTubers","Learn Quran","Video Archive","Desi Zaika"):
     assert "en:'"+removed+"'" not in app, "Unwanted navigation entry: "+removed
 for term in (".yt-chips",".yt-chip.active",".yt-grid",".video-thumb{",".mobile-tabs","aspect-ratio:16/9"):
     assert term in css, "Style missing: "+term

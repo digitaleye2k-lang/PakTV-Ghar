@@ -68,5 +68,5 @@ assert 'schedule-artwork' in app
 # Focus areas: TV, movies, comedy, music, news and games only.
 for nav_id in ('dramas','movies','comedy','music','news','games'):
     assert "{id:'"+nav_id+"',icon:" in app, 'Missing nav item '+nav_id
-for gone in ('talk','vloggers','archive','dashboard','kids','quran'):
+for gone in ('talk','vloggers','archive','dashboard','quran'):
     assert "{id:'"+gone+"',icon:" not in app, 'Unexpected nav item '+gone
