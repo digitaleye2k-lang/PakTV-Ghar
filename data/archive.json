@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T02:05:50.364564+00:00",
+  "generatedAt": "2026-12-20T02:14:04.919212+00:00",
   "dateTimezone": "UTC",
-  "cursor": 59,
-  "musicCursor": 6,
+  "cursor": 64,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -113,28 +113,28 @@
       "uploadsId": "UU44l9XMwecN5nSgIF2Dvivg",
       "handle": "ThePakistanExperience",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:45:26.307625+00:00"
+      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
     },
     "maaz": {
       "youtubeId": "UCz0M2pV4jOUUQ88lOd2q08A",
       "uploadsId": "UUz0M2pV4jOUUQ88lOd2q08A",
       "handle": "MaazSafderWorld",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
+      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
     },
     "matiullah": {
       "youtubeId": "UC-hJ0cobUiWlBFTHgLwt8sQ",
       "uploadsId": "UU-hJ0cobUiWlBFTHgLwt8sQ",
       "handle": "MatiullahJanMJtv",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
+      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
     },
     "p4pakao": {
       "youtubeId": "UCI9tIvSPsdxNEICjZk7ujUA",
       "uploadsId": "UUI9tIvSPsdxNEICjZk7ujUA",
       "handle": "p4pakaoofficial",
       "checkedAt": "2026-10-12T17:32:22.761010+00:00",
-      "lastFetchedAt": "2026-12-20T00:47:14.825365+00:00"
+      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
     },
     "dawnnews": {
       "youtubeId": "UCaxR-D8FjZ-2otbU0_Y2grg",
@@ -400,28 +400,28 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
+      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
+      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
+      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:56:08.108094+00:00"
+      "lastFetchedAt": "2026-12-20T02:14:04.919212+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
@@ -79717,6 +79717,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Junaid Akram: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Express News: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
