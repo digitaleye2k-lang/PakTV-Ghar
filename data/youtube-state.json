@@ -1,6 +1,6 @@
 {
   "quotaDay": "2026-12-20",
-  "dailySearches": 32,
+  "dailySearches": 40,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -1076,22 +1076,6 @@
         "checkedAt": "2026-12-19T21:17:17.891971+00:00"
       },
       {
-        "id": "SuZRTBKVDQo",
-        "title": "Aulaad Episode 8 | Presented by Brite | 9th Feb 2021 | ARY Digital Drama",
-        "episode": 8,
-        "date": "2021-02-09",
-        "published": "2021-02-09T16:00:00Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/SuZRTBKVDQo/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
-      },
-      {
         "id": "maYoMZ2p4m0",
         "title": "Aulaad Episode 7 | Presented By Brite | 2nd Feb 2021 | ARY Digital Drama",
         "episode": 7,
@@ -1430,22 +1414,6 @@
         "checkedAt": "2026-12-19T21:17:17.891971+00:00"
       },
       {
-        "id": "haXSuifWBxU",
-        "title": "Baby Baji Episode 23 | 14th June 2023 (English Subtitles) | ARY Digital Drama",
-        "episode": 23,
-        "date": "2023-06-14",
-        "published": "2023-06-14T15:00:27Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/haXSuifWBxU/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
-      },
-      {
         "id": "XC7DEZNWRUE",
         "title": "Baby Baji Episode 22 | 13th June 2023 (English Subtitles) | ARY Digital Drama",
         "episode": 22,
@@ -1540,22 +1508,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/MfY9QcTrstE/hqdefault.jpg",
         "checkedAt": "2026-12-19T21:17:17.891971+00:00"
-      },
-      {
-        "id": "aXOgP8Ueg3U",
-        "title": "Baby Baji Episode 10 | 1st June 2023 (English Subtitles) ARY Digital Drama",
-        "episode": 10,
-        "date": "2023-06-01",
-        "published": "2023-06-01T15:00:02Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/aXOgP8Ueg3U/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
       },
       {
         "id": "9AegH_e6uB4",
@@ -1816,22 +1768,6 @@
         "checkedAt": "2026-12-19T21:17:17.891971+00:00"
       },
       {
-        "id": "1hdX_VZFyyg",
-        "title": "Baby Baji Ki Bahuwain Episode 62 | 23 November 2024 (Eng Sub) ARY Digital",
-        "episode": 62,
-        "date": "2024-11-23",
-        "published": "2024-11-23T15:00:03Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/1hdX_VZFyyg/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
-      },
-      {
         "id": "-XK1Ti91U0U",
         "title": "Baby Baji Ki Bahuwain Episode 61 | Digitally Presented by Sensodyne | 22 November 2024 (Eng Sub) ARY",
         "episode": 61,
@@ -1960,22 +1896,6 @@
         "checkedAt": "2026-12-19T21:17:17.891971+00:00"
       },
       {
-        "id": "9Zsm_ZwHCyk",
-        "title": "Baby Baji Ki Bahuwain Episode 45 | Digitally Presented by Sensodyne | 6 November 2024 (Eng Sub) ARY",
-        "episode": 45,
-        "date": "2024-11-06",
-        "published": "2024-11-06T15:00:19Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/9Zsm_ZwHCyk/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
-      },
-      {
         "id": "op3D2LkwotU",
         "title": "Baby Baji Ki Bahuwain Episode 44 | Digitally Presented by Sensodyne | 5 November 2024 (Eng Sub) ARY",
         "episode": 44,
@@ -2006,22 +1926,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/49Va0Tm1eFA/hqdefault.jpg",
         "checkedAt": "2026-12-19T21:17:17.891971+00:00"
-      },
-      {
-        "id": "4tQbkbpdJTg",
-        "title": "Baby Baji Ki Bahuwain Episode 37 | Digitally Presented by Sensodyne | 29 October 2024 (Eng Sub) |ARY",
-        "episode": 37,
-        "date": "2024-10-29",
-        "published": "2024-10-29T15:00:07Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/4tQbkbpdJTg/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
       },
       {
         "id": "r1O8zP8DAtM",
@@ -2056,22 +1960,6 @@
         "checkedAt": "2026-12-19T21:17:17.891971+00:00"
       },
       {
-        "id": "5T4UkOmxyPM",
-        "title": "Baby Baji Ki Bahuwain Episode 33 | Digitally Presented by Sensodyne | 25 October 2024 (Eng Sub)| ARY",
-        "episode": 33,
-        "date": "2024-10-25",
-        "published": "2024-10-25T15:05:00Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/5T4UkOmxyPM/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
-      },
-      {
         "id": "r_m_7ycxnEg",
         "title": "Baby Baji Ki Bahuwain Episode 31 | 23 October 2024 (English Subtitles) ARY Digital",
         "episode": 31,
@@ -2086,54 +1974,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/r_m_7ycxnEg/hqdefault.jpg",
         "checkedAt": "2026-12-19T21:17:17.891971+00:00"
-      },
-      {
-        "id": "kpoTTiywfWI",
-        "title": "Baby Baji Ki Bahuwain Episode 28 | 20 October 2024 (English Subtitles) ARY Digital",
-        "episode": 28,
-        "date": "2024-10-20",
-        "published": "2024-10-20T15:00:53Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/kpoTTiywfWI/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
-      },
-      {
-        "id": "UgArgZ437QI",
-        "title": "Baby Baji Ki Bahuwain Episode 27 | 19 October 2024 (English Subtitles) ARY Digital",
-        "episode": 27,
-        "date": "2024-10-19",
-        "published": "2024-10-19T15:00:35Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/UgArgZ437QI/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
-      },
-      {
-        "id": "Nuqa9VoaG1I",
-        "title": "Baby Baji Ki Bahuwain Episode 26 | 18 October 2024 (English Subtitles) ARY Digital",
-        "episode": 26,
-        "date": "2024-10-18",
-        "published": "2024-10-18T15:00:28Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Nuqa9VoaG1I/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
       },
       {
         "id": "ewdmnhqD4Dk",
@@ -2586,22 +2426,6 @@
         "checkedAt": "2026-12-19T21:20:04.037473+00:00"
       },
       {
-        "id": "ptrHA2V6mHA",
-        "title": "Balaa Episode 27 | Bilal Abbas | Ushna Shah | ARY Digital",
-        "episode": 27,
-        "date": "2024-03-21",
-        "published": "2024-03-21T06:30:14Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/ptrHA2V6mHA/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
-      },
-      {
         "id": "LuNV1yQhmo4",
         "title": "Balaa Episode 26 | Bilal Abbas | Ushna Shah | ARY Digital",
         "episode": 26,
@@ -2728,22 +2552,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/FYzBpzmttcI/hqdefault.jpg",
         "checkedAt": "2026-12-19T21:20:04.037473+00:00"
-      },
-      {
-        "id": "Zif1zTOn4to",
-        "title": "Balaa Episode 15 | Bilal Abbas | Ushna Shah | ARY Digital",
-        "episode": 15,
-        "date": "2024-03-15",
-        "published": "2024-03-15T07:00:15Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Zif1zTOn4to/hqdefault.jpg",
-        "checkedAt": "2026-12-06T17:57:59.230392+00:00"
       },
       {
         "id": "Qs3eY_6ftPk",
@@ -18039,7 +17847,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/fLNsys-qTLc/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "XWQTlEv_rBM",
@@ -18055,7 +17863,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/XWQTlEv_rBM/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "rWN7TQ9vD1U",
@@ -18071,7 +17879,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/rWN7TQ9vD1U/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "yI_8w4JQmqU",
@@ -18087,7 +17895,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/yI_8w4JQmqU/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "Hwxl0rOUOgY",
@@ -18103,7 +17911,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Hwxl0rOUOgY/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "CG-CwQFEVHE",
@@ -18119,7 +17927,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/CG-CwQFEVHE/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "TL_HcH8f6dU",
@@ -18135,7 +17943,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/TL_HcH8f6dU/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "JvpZ8IodtWw",
@@ -18151,7 +17959,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/JvpZ8IodtWw/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "2Ovl-iOGutQ",
@@ -18167,7 +17975,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/2Ovl-iOGutQ/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "KuJMhV4E0cc",
@@ -18183,7 +17991,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/KuJMhV4E0cc/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "cz0GKrA0rhc",
@@ -18199,7 +18007,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/cz0GKrA0rhc/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "G4MFizU5pQE",
@@ -18218,6 +18026,22 @@
         "checkedAt": "2026-12-12T14:54:25.047699+00:00"
       },
       {
+        "id": "oABBfT6PNGQ",
+        "title": "Mohabbat Tum Se Nafrat Hai - Episode 15 | Har Pal Geo",
+        "episode": 15,
+        "date": "2017-07-14",
+        "published": "2017-07-14T16:00:07Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/oABBfT6PNGQ/hqdefault.jpg",
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
+      },
+      {
         "id": "7-QqpCPmQ7Q",
         "title": "Mohabbat Tum Se Nafrat Hai - Episode 12 | Har Pal Geo",
         "episode": 12,
@@ -18231,7 +18055,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7-QqpCPmQ7Q/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "a84XJO7w-rw",
@@ -18247,7 +18071,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/a84XJO7w-rw/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "ccunR46zIHg",
@@ -18263,7 +18087,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ccunR46zIHg/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "OFROMOc3Urs",
@@ -18279,7 +18103,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OFROMOc3Urs/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "FEnfS1EaPQo",
@@ -18295,7 +18119,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/FEnfS1EaPQo/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "7TJBR7YpH0Y",
@@ -18311,7 +18135,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7TJBR7YpH0Y/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "6zrTBxpFhGk",
@@ -18327,7 +18151,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6zrTBxpFhGk/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "BqF-Q9Jpb84",
@@ -18343,7 +18167,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/BqF-Q9Jpb84/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "T4DYBziNgdQ",
@@ -18359,7 +18183,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/T4DYBziNgdQ/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       }
     ],
     "harpalgeo-mushk": [
@@ -18377,7 +18201,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/eqTjzTPa2wc/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       },
       {
         "id": "Y-9UnRuhGaM",
@@ -18393,7 +18217,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Y-9UnRuhGaM/hqdefault.jpg",
-        "checkedAt": "2026-12-12T14:54:25.047699+00:00"
+        "checkedAt": "2026-12-20T19:23:17.348952+00:00"
       }
     ],
     "harpalgeo-qalandar": [
@@ -30053,6 +29877,6 @@
       }
     ]
   },
-  "cursor": 80,
+  "cursor": 84,
   "apiValidated": true
 }
