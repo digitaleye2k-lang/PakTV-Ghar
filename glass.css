@@ -139,3 +139,9 @@ body.nav-hidden .topbar{padding-left:64px!important}
 @media(max-width:820px){.yt-chips{margin:0 -12px!important;padding:10px 12px!important}}
 .topbar{z-index:90!important}
 .yt-chips{z-index:85!important}
+
+/* Blur and dim the page behind an open video */
+.player-backdrop{background:rgba(6,7,12,.72)!important;-webkit-backdrop-filter:blur(22px) saturate(120%)!important;backdrop-filter:blur(22px) saturate(120%)!important}
+.player-overlay{-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px)}
+.player-overlay{background:rgba(10,11,16,.86)!important;-webkit-backdrop-filter:blur(26px) saturate(120%)!important;backdrop-filter:blur(26px) saturate(120%)!important}
+@media(min-width:821px){.player-overlay{left:220px!important;transition:left .25s ease}body.nav-hidden .player-overlay{left:0!important}}
