@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T01:56:08.108094+00:00",
+  "generatedAt": "2026-12-20T01:58:55.920131+00:00",
   "dateTimezone": "UTC",
-  "cursor": 49,
-  "musicCursor": 12,
+  "cursor": 54,
+  "musicCursor": 0,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -204,35 +204,35 @@
       "uploadsId": "UUMfwlaPLGMn44BKvHv15yzA",
       "handle": "PTVHomeEntertainment",
       "checkedAt": "2026-10-12T17:59:30.761231+00:00",
-      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
+      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
     },
     "expressent": {
       "youtubeId": "UCU1r97baEf3JJI5fY6NtMpA",
       "uploadsId": "UUU1r97baEf3JJI5fY6NtMpA",
       "handle": "expressentertainment",
       "checkedAt": "2026-10-12T17:59:30.761231+00:00",
-      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
+      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
     },
     "ptvnews": {
       "youtubeId": "UC5RvV_LtR1dxPCVFGw6dxXA",
       "uploadsId": "UU5RvV_LtR1dxPCVFGw6dxXA",
       "handle": "PTVNewsOfficial",
       "checkedAt": "2026-10-12T17:59:30.761231+00:00",
-      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
+      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
     },
     "aajnews": {
       "youtubeId": "UCgBAPAcLsh_MAPvJprIz89w",
       "uploadsId": "UUgBAPAcLsh_MAPvJprIz89w",
       "handle": "aajtvofficial",
       "checkedAt": "2026-10-12T18:00:45.245243+00:00",
-      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
+      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
     },
     "aajent": {
       "youtubeId": "UC2m98kh188cg_9x248IZM9A",
       "uploadsId": "UU2m98kh188cg_9x248IZM9A",
       "handle": "aajentertainment",
       "checkedAt": "2026-10-12T18:00:45.245243+00:00",
-      "lastFetchedAt": "2026-12-20T00:39:00.784450+00:00"
+      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
     },
     "mooroo": {
       "youtubeId": "UC-rP-oFlxQGpSLYHBlhIWkg",
@@ -428,14 +428,14 @@
       "uploadsId": "UUaQvtCweOs1RpgFIO3-ezMA",
       "handle": "hasanraheem",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
+      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
     },
     "natashabaig": {
       "youtubeId": "UCfoMcYBhl7LM23G6tziMEYw",
       "uploadsId": "UUfoMcYBhl7LM23G6tziMEYw",
       "handle": "NatashaBaigOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-20T01:50:25.107126+00:00"
+      "lastFetchedAt": "2026-12-20T01:58:55.920131+00:00"
     },
     "zaidalit": {
       "youtubeId": "UCVBXum_ntfgHgHCOYtGOmEw",
@@ -516,6 +516,24 @@
     }
   },
   "videos": [
+    {
+      "id": "1nHiYzedq3s",
+      "title": "PSL vs IPL | Mohsin Naqvi Exclusive Press Conference | PCB Chairman - Aaj News",
+      "channel": "Aaj TV Official",
+      "channelId": "aajnews",
+      "youtubeChannelId": "UCgBAPAcLsh_MAPvJprIz89w",
+      "category": "news",
+      "genre": "News & politics",
+      "date": "2026-12-20",
+      "published": "2026-12-20T01:56:11Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 6254,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/1nHiYzedq3s/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
     {
       "id": "GSpOdrT9gIQ",
       "title": "NCCIA In Action - Latest News | 6 AM Headlines ARY News | 20th Dec 2026",
@@ -8182,24 +8200,6 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/XQr2tkqeRr0/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "1nHiYzedq3s",
-      "title": "PSL vs IPL | Mohsin Naqvi Exclusive Press Conference | PCB Chairman - Aaj News",
-      "channel": "Aaj TV Official",
-      "channelId": "aajnews",
-      "youtubeChannelId": "UCgBAPAcLsh_MAPvJprIz89w",
-      "category": "news",
-      "genre": "News & politics",
-      "date": "2026-12-19",
-      "published": "2026-12-19T11:31:43Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 6284,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/1nHiYzedq3s/hqdefault.jpg?v=6b266b22",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -79717,6 +79717,6 @@
       "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Imran Riaz Khan: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable; Kashmir The Band: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
