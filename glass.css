@@ -107,3 +107,28 @@ button:focus-visible,a:focus-visible,.yt-chip:focus-visible{outline:2px solid #f
 .yt-chips{background:linear-gradient(180deg,rgba(9,10,16,.35),rgba(9,10,16,.12))!important;-webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);border-bottom:0!important}
 .yt-chips .yt-chip{background:rgba(255,255,255,.08)!important}
 .yt-chips .yt-chip.active{background:linear-gradient(135deg,rgba(255,64,96,.9),rgba(120,90,255,.85))!important}
+
+/* YouTube-style flat sidebar: no bevel, grey highlight on hover, collapsible */
+.main-nav .nav-item,.main-nav a,.main-nav button{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:10px!important;margin:1px 0!important;text-align:left;justify-content:flex-start!important;padding:10px 12px!important}
+.main-nav .nav-item::after,.main-nav a::after,.main-nav button::after{display:none!important}
+.main-nav .nav-item:hover,.main-nav a:hover,.main-nav button:hover{background:rgba(255,255,255,.1)!important;transform:none!important}
+.main-nav .active,.main-nav [aria-current="page"]{background:rgba(255,255,255,.16)!important;box-shadow:none!important;font-weight:600}
+.main-nav .nav-item,.main-nav a,.main-nav button{text-transform:none;letter-spacing:.02em;font-size:17px!important}
+.sidebar .brand{padding-left:60px!important}
+#navToggle{position:fixed;top:8px;left:12px;z-index:80;width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:#f1f1f1;display:grid;place-items:center;cursor:pointer;transition:background .2s}
+#navToggle:hover{background:rgba(255,255,255,.12)}
+.sidebar,.content-area,.topbar{transition:transform .25s ease,margin-left .25s ease,padding-left .25s ease}
+body.nav-hidden .sidebar{transform:translateX(-110%)}
+body.nav-hidden .content-area{margin-left:0!important}
+body.nav-hidden .topbar{padding-left:64px!important}
+@media(max-width:820px){#navToggle{display:none}}
+.sidebar nav .active,.sidebar nav [aria-current="page"]{background:rgba(255,255,255,.16)!important;border:0!important;box-shadow:none!important}
+.sidebar nav button:hover,.sidebar nav a:hover{background:rgba(255,255,255,.1)!important}
+@media(min-width:821px){
+ .sidebar{width:220px!important;padding:8px 12px!important}
+ .content-area{margin-left:220px}
+ .topbar{padding-left:244px!important}
+ .main-nav .nav-item,.main-nav a,.main-nav button{flex-direction:row!important;white-space:nowrap}
+}
+body.nav-hidden .content-area{margin-left:0!important}
+body.nav-hidden .topbar{padding-left:64px!important}
