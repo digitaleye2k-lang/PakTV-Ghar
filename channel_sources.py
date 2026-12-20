@@ -48,7 +48,7 @@ CHANNELS = [
  {'id':'ducky','name':'Ducky Bhai','handle':'duckybhai','category':'vloggers','genre':'Lifestyle & vlogs'},
  {'id':'arynews','name':'ARY News','handle':'ArynewsTvofficial','category':'news','genre':'News & politics'},
  {'id':'rhs','name':'Rana Hamza Saif (RHS)','handle':'ranahamzasaifrhs','category':'vloggers','genre':'Food & travel','channelId':'UCgFG7lz7BI5hsNEifevrWSw'},
- {'id':'dunya','name':'Dunya News','handle':'dunyanews','category':'news','genre':'News & politics'},
+ {'id':'dunya','name':'Dunya News','handle':'DunyanewsOfficial','category':'news','genre':'News & politics'},
  {'id':'villagefood','name':'Village Food Secrets','handle':'villagefoodsecrets','category':'vloggers','genre':'Food & recipes','channelId':'UCQexaAjPn3-1MCE4DmBK3Tg'},
  {'id':'geohasna','name':'Hasna Mana Hai','handle':'GeoHasnaManaHai','category':'comedy','genre':'Comedy & satire'},
  {'id':'streetfoodpk','name':'Street Food PK','handle':'streetfoodpk','category':'vloggers','genre':'Food & travel','channelId':'UCt8NJjYKc2aT3T0TnbcWxSw'},

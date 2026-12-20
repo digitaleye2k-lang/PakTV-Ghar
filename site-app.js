@@ -21,7 +21,7 @@ const CHANNELS = [
  {id:'geonews',name:'Geo News',handle:'geonews',category:'news',initials:'GEO',colors:['#e48f4a','#af5241'],description:'News updates, current affairs and Capital Talk.'},
  {id:'arynews',name:'ARY News',handle:'ArynewsTvofficial',category:'news',initials:'ARY',colors:['#d86c63','#90294a'],description:'Headlines, breaking news and Off The Record.'},
  {id:'samaa',name:'SAMAA TV',handle:'SAMAATV',category:'news',initials:'S',colors:['#7cb3ce','#3f6799'],description:'Pakistan headlines, interviews and political reporting.'},
- {id:'dunya',name:'Dunya News',handle:'dunyanews',category:'news',initials:'DN',colors:['#ae84d2','#5d55a0'],description:'Current affairs, news bulletins and analysis.'},
+ {id:'dunya',name:'Dunya News',handle:'DunyanewsOfficial',category:'news',initials:'DN',colors:['#ae84d2','#5d55a0'],description:'Current affairs, news bulletins and analysis.'},
  {id:'expressnews',name:'Express News',handle:'expressnewspk',category:'news',initials:'EN',colors:['#c45e60','#6a344d'],description:'News bulletins, politics and national headlines.'},
  {id:'dawnnews',name:'Dawn News',handle:'dawnnewspakistan',category:'news',initials:'DN',colors:['#4b86ac','#344b7c'],description:'News reports and Pakistan current affairs.'},
  {id:'imranriaz',name:'Imran Riaz Khan',handle:'ImranRiazKhan',category:'vloggers',initials:'IR',colors:['#7e9ab9','#385d7e'],description:'Independent reporting and political commentary.'},
@@ -79,7 +79,6 @@ const SEED_VIDEOS = [
  {id:'Mx0L1WsHrk0',title:'Suno Chanda — Episode 1',channel:'HUM Comedy',channelId:'hum',category:'dramas',date:'Full episode · Official HUM affiliate',source:'Official affiliate upload',description:'Comedy-drama with Iqra Aziz and Farhan Saeed.'},
  {id:'iG7w18qsahY',title:'Geo News — 24/7 News Stream',channel:'Geo News',channelId:'geonews',category:'news',date:'Official stream · availability can change',source:'Official stream',description:'Pakistan headlines, politics and current affairs, on the original Geo News channel.'},
  {id:'vYTfRrA0rBw',title:'ARY News — 24/7 News Stream',channel:'ARY News',channelId:'arynews',category:'news',date:'Official stream · availability can change',source:'Official stream',description:'Headlines, talk shows and breaking news from ARY News.'},
- {id:'nKlKTKrASXk',title:'Dunya News — News Stream',channel:'Dunya News',channelId:'dunya',category:'news',date:'Official stream · availability can change',source:'Official stream',description:'News, political discussion and Pakistan coverage from Dunya News.'}
 ];
 const LIBRARY = window.PAKTV_CATALOG || [];
 const EXTRA_PROGRAMMES=[

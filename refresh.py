@@ -59,7 +59,7 @@ SOURCES={
 'geonews':('Geo News','geonews','news'),
 'arynews':('ARY News','ArynewsTvofficial','news'),
 'samaa':('SAMAA TV','SAMAATV','news'),
-'dunya':('Dunya News','dunyanews','news'),
+'dunya':('Dunya News','DunyanewsOfficial','news'),
 'expressnews':('Express News','expressnewspk','news'),
 'dawnnews':('Dawn News','dawnnewspakistan','news'),
 'imranriaz':('Imran Riaz Khan','ImranRiazKhan','vloggers'),
