@@ -381,3 +381,27 @@ body.game-open{overflow:hidden}
 .game-ad-label{display:block;font:500 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:0 0 6px}
 .play-art{aspect-ratio:16/10!important}
 @media(max-width:1100px){.game-main.has-ad{grid-template-columns:1fr}.game-ad{position:static;margin:16px auto 0}}
+
+/* Apps page */
+.apps-list{display:grid;gap:22px;margin-bottom:40px}
+.app-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px}
+.app-top{display:flex;gap:20px;align-items:flex-start}
+.app-icon{width:96px;height:96px;border-radius:22px;flex:none;object-fit:cover;background:#1d1d24}
+.app-meta{min-width:0}
+.app-meta h2{margin:0 0 4px;font:700 22px/1.2 "DM Sans",Arial,sans-serif}
+.app-by{color:#aaa;font-size:13px;margin-bottom:8px}
+.app-meta p{margin:0 0 10px;color:#ddd;font-size:15px;line-height:1.5}
+.app-chips{display:flex;flex-wrap:wrap;gap:6px}
+.app-chip{font:500 11px/1 "DM Sans",Arial,sans-serif;letter-spacing:.04em;padding:6px 9px;border-radius:999px;background:rgba(255,255,255,.08);color:#ccc}
+.app-chip.free{background:rgba(62,207,142,.18);color:#5ee2a8}
+.app-btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.app-btn{display:flex;flex-direction:column;gap:3px;padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.08);color:#f1f1f1;text-decoration:none;border:0;cursor:pointer;text-align:left;font:inherit;transition:background .15s}
+.app-btn:hover{background:rgba(255,255,255,.16)}
+.app-btn b{font:600 14px/1.2 "DM Sans",Arial,sans-serif}
+.app-btn small{font-size:12px;color:#aaa}
+.app-btn.primary{background:linear-gradient(135deg,#ff3d6e,#8a5cff)}.app-btn.primary small{color:rgba(255,255,255,.85)}
+.app-play{display:flex!important}
+.app-shots{display:flex;gap:10px;overflow-x:auto;margin-top:18px;padding-bottom:6px;scrollbar-width:thin}
+.app-shots img{height:180px;border-radius:12px;flex:none;object-fit:cover;background:#1d1d24}
+.app-feats{margin:14px 0 0;padding-left:18px;color:#bbb;font-size:14px;line-height:1.6}
+@media(max-width:820px){.app-card{margin:0 12px;padding:16px}.app-icon{width:64px;height:64px;border-radius:16px}.app-shots img{height:140px}}
