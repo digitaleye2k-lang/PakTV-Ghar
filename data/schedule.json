@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
-  "weekday": "Tuesday",
+  "date": "2026-12-23",
+  "weekday": "Wednesday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-22T15:26:15.480858+05:00",
+  "generatedAt": "2026-12-23T00:26:28.889692+05:00",
   "items": [
     {
       "name": "Mera Ghar",
@@ -11,7 +11,7 @@
       "time": "19:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-22",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-23",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
@@ -21,7 +21,7 @@
       "time": "19:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-22",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-23",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
@@ -41,7 +41,7 @@
       "time": "20:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-22",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-23",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
@@ -51,12 +51,12 @@
       "time": "20:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-22",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-23",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
-      "name": "Hurmat",
-      "showId": "hum-hurmat",
+      "name": "MUNAWWARA KA KHADIM",
+      "showId": null,
       "channel": "HUM TV",
       "time": "20:00",
       "episode": null,
@@ -71,7 +71,7 @@
       "time": "21:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-22",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-23",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
@@ -81,7 +81,7 @@
       "time": "21:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-22",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-23",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
@@ -91,7 +91,7 @@
       "time": "22:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-22",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-23",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
@@ -101,7 +101,7 @@
       "time": "22:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-22",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-23",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     }
   ],
