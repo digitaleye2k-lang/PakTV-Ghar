@@ -146,6 +146,7 @@ const NAV = [
  {id:'gaming',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h4M8 7v4"/><path d="M15 8.5h.01M17.5 11h.01" stroke-width="2.6"/><path d="M7 4h10a5 5 0 0 1 5 5v4.5a3.5 3.5 0 0 1-6.3 2.1L14 13h-4l-1.7 2.6A3.5 3.5 0 0 1 2 13.5V9a5 5 0 0 1 5-5z"/></svg>',en:'Gaming',ur:'گیمنگ'},
  {id:'cooking',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v2a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z"/><path d="M9 7.5c0-1.5 1.5-1.5 1.5-3M13.5 7.5c0-1.5 1.5-1.5 1.5-3"/></svg>',en:'Cooking',ur:'کھانا'},
  {id:'kids',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><circle cx="5.5" cy="6" r="2.5"/><circle cx="18.5" cy="6" r="2.5"/><path d="M9.5 15.5a3.5 3.5 0 0 0 5 0"/><path d="M9.6 11.6h.01M14.4 11.6h.01" stroke-width="2.6"/></svg>',en:'Kids',ur:'بچے'},
+ {id:'rasala',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5c3-1.3 6-1.3 9 .8v13c-3-2.1-6-2.1-9-.8z"/><path d="M21 5.5c-3-1.3-6-1.3-9 .8v13c3-2.1 6-2.1 9-.8z"/></svg>',en:'Rasala Zone',ur:'رسالہ زون'},
  {id:'random',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c4 0 6 10 10 10H21M3 17h3.5c1.6 0 2.8-1.6 3.8-3.5M14 9.5C15 8 16 7 17.5 7H21"/><path d="m18.5 4.5 2.5 2.5-2.5 2.5M18.5 14.5l2.5 2.5-2.5 2.5"/></svg>',en:'Random',ur:'رینڈم'},
  {id:'playlists',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h12M4 11h12M4 16h7"/><path d="m15 14 6 3.5-6 3.5z"/></svg>',en:'Playlists',ur:'پلے لسٹ'},
  {id:'games',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><path d="M15.5 11.5h.01M18 13.5h.01" stroke-width="2.6"/></svg>',en:'Games',ur:'گیمز'},
@@ -168,7 +169,7 @@ const catVideos=cat=>{const real=uniqueVideos([...state.archiveVideos,...state.f
   const pool=real.length>=8?real:uniqueVideos([...real,...SEED_VIDEOS.filter(v=>!cat||v.category===cat)]);
   return pool.sort((a,b)=>isoDate(b).localeCompare(isoDate(a)))};
 function uniqueVideos(arr){const seen=new Set();return arr.filter(v=>{if(!(v.source==='dailymotion'?/^[A-Za-z0-9]{6,24}$/:/^[\w-]{11}$/).test(v.id||'')||seen.has(v.id))return false;seen.add(v.id);return true})}
-const PAGE_FILES={shorts:'./shorts.html',kids:'./kids.html',blog:'./blog.html',apps:'./apps.html',gaming:'./gaming.html',games:'./games.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
+const PAGE_FILES={rasala:'./rasala.html',shorts:'./shorts.html',kids:'./kids.html',blog:'./blog.html',apps:'./apps.html',gaming:'./gaming.html',games:'./games.html',home:'./index.html',radio:'./radio.html',cooking:'./cooking.html',youtubers:'./youtubers.html',random:'./random.html',playlists:'./playlists.html',sports:'./sports.html',latest:'./latest.html',music:'./music.html',today:'./today.html',dramas:'./dramas.html',
  movies:'./movies.html',comedy:'./comedy.html',news:'./news.html',
  favourites:'./favourites.html',search:'./search.html'};
 function routeURL(page){return PAGE_FILES[page]||'./index.html'}
@@ -457,6 +458,42 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{if(state.page!=='shorts'||!el('shortsFeed')||/input|textarea/i.test(document.activeElement?.tagName||''))return;
   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();enableShortSound();stepShort(e.key==='ArrowDown'?1:-1)}
   else if(e.key==='m'||e.key==='M'){document.querySelector('[data-short-sound]')?.click()}});
+/* ---------- Rasala Zone ---------- */
+state.rasala=state.rasala||null;state.rasalaTab=state.rasalaTab||'originals';
+function rasalaCover(x,big){const [a,b]=x.cover||['#333','#999'];const ur=x.lang==='ur'?x.title:(x.titleUr||'');const en=x.lang==='ur'?(x.titleEn||''):x.title;
+  return '<div class="ras-cover'+(big?' big':'')+'" style="--a:'+a+';--b:'+b+'"><span class="ras-mast">گھر رسالہ</span>'+(ur?'<span class="ras-ur">'+escapeHTML(ur)+'</span>':'')+'<span class="ras-en">'+escapeHTML(en)+'</span><span class="ras-era">'+escapeHTML(x.era||x.year||'')+'</span></div>'}
+function renderRasala(){document.title='Rasala Zone | PakGharTV';
+  if(!state.rasala&&!state.rasalaLoading){state.rasalaLoading=true;fetch('./data/rasala.json?v=1').then(r=>r.json()).then(d=>{state.rasala=d;if(state.page==='rasala')paint()}).catch(()=>{}).finally(()=>{state.rasalaLoading=false})}
+  const head='<div class="ras-head"><div><span class="ras-kicker">رسالہ زون</span><h1>Rasala Zone</h1><p>Classic Pakistani romance, the way it used to be read: on a rainy afternoon, with a cup of chai.</p></div></div>';
+  const tabs='<div class="shorts-chips ras-tabs">'+[['originals','Ghar Originals'],['classics','Urdu Classics']].map(([id,l])=>'<button type="button" class="yt-chip'+(state.rasalaTab===id?' active':'')+'" data-ras-tab="'+id+'">'+l+'</button>').join('')+'</div>';
+  if(!state.rasala)return head+tabs+'<div class="notice-box">Loading…</div>';
+  let read={};try{read=JSON.parse(localStorage.getItem('pgh_rasala_read')||'{}')}catch{}
+  if(state.rasalaTab==='classics'){
+    return head+tabs+'<p class="ras-note">Out-of-copyright classics of Urdu fiction. Free scans and texts are linked for each title.</p><div class="ras-grid">'+state.rasala.classics.map(x=>'<article class="ras-card classic">'+rasalaCover({...x,lang:'en',era:x.year})+'<div class="ras-meta"><h3>'+escapeHTML(x.title)+' <bdi class="ras-ur-sm">'+escapeHTML(x.titleUr||'')+'</bdi></h3><div class="ras-by">'+escapeHTML(x.author)+(x.authorUr?' · '+escapeHTML(x.authorUr):'')+' · '+escapeHTML(x.year)+'</div><p>'+escapeHTML(x.summary)+'</p><a class="app-btn primary" href="'+escapeHTML(x.read)+'" target="_blank" rel="noopener noreferrer"><b>'+escapeHTML(x.readLabel)+' ↗</b></a></div></article>').join('')+'</div>';
+  }
+  return head+tabs+'<p class="ras-note">Original short stories written for PakGharTV in the spirit of the old digests. All characters are fictional.</p><div class="ras-grid">'+state.rasala.originals.map(x=>'<button type="button" class="ras-card" data-ras-open="'+escapeHTML(x.id)+'">'+rasalaCover(x)+'<div class="ras-meta"><h3'+(x.lang==='ur'?' class="ur"':'')+'>'+escapeHTML(x.title)+'</h3><div class="ras-by">'+(x.lang==='ur'?'اردو':'English')+' · '+escapeHTML(x.era)+' · '+x.mins+' min read'+(read[x.id]?' · <span class="ras-done">'+(read[x.id]>=100?'✓ Read':read[x.id]+'%')+'</span>':'')+'</div></div></button>').join('')+'</div>';
+}
+function openRasala(id){const L=state.rasala&&state.rasala.originals;if(!L)return;const i=L.findIndex(x=>x.id===id);const x=L[i];if(!x)return;
+  let ov=el('rasReader');if(!ov){ov=document.createElement('div');ov.id='rasReader';ov.className='ras-reader';document.body.appendChild(ov);
+    ov.addEventListener('scroll',()=>{const p=Math.min(100,Math.round(ov.scrollTop/(ov.scrollHeight-ov.clientHeight)*100));const bar=ov.querySelector('.ras-progress i');if(bar)bar.style.width=p+'%';
+      try{const r=JSON.parse(localStorage.getItem('pgh_rasala_read')||'{}');if(!r[ov.dataset.id]||p>r[ov.dataset.id]){r[ov.dataset.id]=p;localStorage.setItem('pgh_rasala_read',JSON.stringify(r))}}catch{}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closeRasala()})}
+  let fs=18;try{fs=+localStorage.getItem('pgh_rasala_fs')||18}catch{}
+  const nx=L[(i+1)%L.length];
+  ov.dataset.id=x.id;ov.style.setProperty('--fs',fs+'px');
+  ov.innerHTML='<div class="ras-progress"><i></i></div><div class="ras-bar"><button type="button" class="game-btn" data-ras-close>✕ Close</button><div class="ras-size"><button type="button" class="game-btn" data-ras-fs="-1" aria-label="Smaller text">A−</button><button type="button" class="game-btn" data-ras-fs="1" aria-label="Bigger text">A+</button></div></div>'+
+    '<article class="ras-page'+(x.lang==='ur'?' ur':'')+'" dir="'+(x.lang==='ur'?'rtl':'ltr')+'" lang="'+x.lang+'">'+rasalaCover(x,true)+'<h1>'+escapeHTML(x.title)+'</h1><div class="ras-by">'+escapeHTML(x.author)+' · '+escapeHTML(x.era)+' · '+escapeHTML(x.genre)+'</div>'+
+    x.body.map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+'<div class="ras-end">✦ ✦ ✦</div><p class="ras-fic">'+(x.lang==='ur'?'یہ کہانی فرضی ہے۔ پاک گھر ٹی وی کے لیے لکھی گئی۔':'This story is fiction, written for PakGharTV.')+'</p>'+
+    '<button type="button" class="ras-next" data-ras-open="'+escapeHTML(nx.id)+'"><small>Next story</small><b>'+escapeHTML(nx.title)+'</b></button></article>';
+  ov.hidden=false;ov.scrollTop=0;document.body.classList.add('game-open');
+}
+function closeRasala(){const ov=el('rasReader');if(ov){ov.hidden=true;document.body.classList.remove('game-open');if(state.page==='rasala')paint()}}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-ras-tab]');if(t){state.rasalaTab=t.dataset.rasTab;paint();return}
+  const o=e.target.closest('[data-ras-open]');if(o){openRasala(o.dataset.rasOpen);return}
+  if(e.target.closest('[data-ras-close]')){closeRasala();return}
+  const f=e.target.closest('[data-ras-fs]');if(f){const ov=el('rasReader');let fs=parseInt(getComputedStyle(ov).getPropertyValue('--fs'))||18;fs=Math.max(14,Math.min(28,fs+2*(+f.dataset.rasFs)));ov.style.setProperty('--fs',fs+'px');try{localStorage.setItem('pgh_rasala_fs',fs)}catch{}}
+});
 state.blog=state.blog||[];
 function renderBlog(){document.title='Blog | PakGharTV';
   if(!state.blog.length&&!state.blogLoading){state.blogLoading=true;fetch('./data/blog.json?v=1').then(r=>r.json()).then(l=>{state.blog=Array.isArray(l)?l:[];if(state.page==='blog')paint()}).catch(()=>{}).finally(()=>{state.blogLoading=false})}
@@ -587,7 +624,7 @@ ${q&&!any&&!state.searchLoading?`<div class="empty-state"><div class="empty-emoj
 /* Optional owner-supplied movie banner pictures. Until uploaded, show genuine
    publisher movie thumbnails as fallback rather than broken images. */
 let movieHeadlineTimer=null;
-function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='channel'?renderChannel():state.page==='games'?renderGames():state.page==='apps'?renderApps():state.page==='blog'?renderBlog():state.page==='shorts'?renderShorts():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
+function paint(){renderNav();if(state.page==='radio'){document.documentElement.lang=state.language==='ur'?'ur':'en';return}if(state.page==='random'){renderRandom();return}el('mainContent').innerHTML=state.page==='home'?renderHome():state.page==='today'?renderToday():state.page==='show'?renderShowPage():state.page==='favourites'?renderFavourites():state.page==='playlists'?renderPlaylists():state.page==='channel'?renderChannel():state.page==='games'?renderGames():state.page==='apps'?renderApps():state.page==='blog'?renderBlog():state.page==='shorts'?renderShorts():state.page==='rasala'?renderRasala():state.page==='search'?renderSearch():renderCategory(state.page);document.dispatchEvent(new Event('paktv:paint'));if(state.page==='search'){el('searchInput').value=state.query}document.documentElement.lang=state.language==='ur'?'ur':'en';const s=el('searchInput');s.placeholder=state.language==='ur'?'ڈرامے، خبریں، ٹاک شوز، یوٹیوبرز تلاش کریں...':'Search dramas, movies, videos & more...'}
 function toast(message){el('toast').textContent=message;el('toast').classList.add('show');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>el('toast').classList.remove('show'),2200)}
 function favVideo(id){const set=new Set(state.favoriteVideos);const v=pickVideo(id);if(set.has(id)){set.delete(id);delete state.savedVideoData[id]}else{set.add(id);if(v)state.savedVideoData[id]=v}state.favoriteVideos=[...set];safeSet('pgh_video_favs',state.favoriteVideos);safeSet('pgh_video_data',state.savedVideoData);toast(set.has(id)?'Video saved to favourites ♥':'Video removed from favourites');if(state.currentVideo?.id===id)el('playerFav').textContent=set.has(id)?'♥ Saved':'♡ Save';paint()}
 function favChannel(id){const set=new Set(state.favoriteChannels);set.has(id)?set.delete(id):set.add(id);state.favoriteChannels=[...set];safeSet('pgh_channel_favs',state.favoriteChannels);toast(set.has(id)?'Channel added to favourites ♥':'Channel unpinned');paint()}
@@ -665,7 +702,7 @@ async function loadArchive(){
     state.archiveError=false;
     state.archiveLoaded=true;
     if(state.page==='show'&&LIBRARY.find(s=>s.id===showId())?.type!=='drama')loadEpisodes(0);
-    else if(['archive','home','youtubers','gaming','kids','shorts','games','apps','blog','channel','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
+    else if(['archive','home','youtubers','gaming','kids','shorts','rasala','games','apps','blog','channel','playlists','cooking','random','dramas','latest','music','movies','news','sports','talk','comedy','vloggers','favourites','dashboard','search','show'].includes(state.page))paint();
   }catch{
     state.archiveLoaded=true;
     state.archiveError=true;
