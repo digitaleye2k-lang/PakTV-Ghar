@@ -1,6 +1,6 @@
 {
   "quotaDay": "2026-12-22",
-  "dailySearches": 40,
+  "dailySearches": 48,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -29713,7 +29713,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0Yif1LS-bT4/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+        "checkedAt": "2026-12-23T01:27:47.147869+00:00"
       }
     ],
     "harpalgeo-khafa": [
@@ -30291,8 +30291,26 @@
         "thumbnail": "https://i.ytimg.com/vi/GLVCe0bFBXw/hqdefault.jpg",
         "checkedAt": "2026-12-19T20:50:15.030892+00:00"
       }
+    ],
+    "arydigital-rutba": [
+      {
+        "id": "ocfExtSBdVI",
+        "title": "Rutba EP 23 | 22 Dec 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB",
+        "episode": 23,
+        "date": "2026-12-22",
+        "published": "2026-12-22T16:00:32Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/ocfExtSBdVI/hqdefault.jpg",
+        "checkedAt": "2026-12-23T01:27:47.147869+00:00"
+      }
     ]
   },
-  "cursor": 3,
+  "cursor": 7,
   "apiValidated": true
 }

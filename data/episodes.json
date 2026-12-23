@@ -8,47 +8,27 @@
         "source": "HUM TV",
         "kind": "youtube",
         "date": "2026-12-21"
-      },
-      {
-        "title": "Hurmat - Episode 22 - Flashback | ft. Dananeer Mobeen & Shahveer Jafry - HUM TV",
-        "episode": 22,
-        "id": "5MPXctRzEvI",
-        "source": "HUM TV",
-        "kind": "youtube",
-        "date": "2026-12-21"
-      }
-    ]
-  },
-  "hum-zehar-e-mohabbat": {
-    "episodes": [
-      {
-        "title": "Zehar-e-Mohabbat - Episode 36 Highlights - DEC 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
-        "episode": 36,
-        "id": "rO1_AFtmcm4",
-        "source": "HUM TV",
-        "kind": "youtube",
-        "date": "2026-12-21"
-      },
-      {
-        "id": "dbSx1fO7lb8",
-        "title": "Zehar-e-Mohabbat - Episode 34 [Eng Sub] - 13th Dec 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
-        "episode": 34,
-        "date": "2026-12-13",
-        "published": "2026-12-13T17:00:11Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/dbSx1fO7lb8/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
       }
     ]
   },
   "arydigital-rutba": {
     "episodes": [
+      {
+        "id": "ocfExtSBdVI",
+        "title": "Rutba EP 23 | 22 Dec 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB",
+        "episode": 23,
+        "date": "2026-12-22",
+        "published": "2026-12-22T16:00:32Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/ocfExtSBdVI/hqdefault.jpg",
+        "checkedAt": "2026-12-23T01:27:47.147869+00:00"
+      },
       {
         "title": "Rutba EP 22 | 21 Dec 2026 | Hiba Bukhari | Talha Chahour | Zahid Ahmed | Mehwish Hayat | ENG SUB |",
         "episode": 22,
@@ -113,14 +93,6 @@
         "title": "Lagan Lagi Ep 43 | 21 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
         "episode": 43,
         "id": "_Omb4P1lE6Y",
-        "source": "ARY Digital",
-        "kind": "youtube",
-        "date": "2026-12-21"
-      },
-      {
-        "title": "Lagan Lagi Episode 42 | Highlights | Saad Qureshi | Hina Chaudhary | ARY Digital Drama",
-        "episode": 42,
-        "id": "XjbUeFOTUJI",
         "source": "ARY Digital",
         "kind": "youtube",
         "date": "2026-12-21"
@@ -309,14 +281,6 @@
         "title": "Mohabbat Episode 24 [Eng Sub] Feroze Khan - Nawal Saeed | 21st December 2026 - HAR PAL GEO",
         "episode": 24,
         "id": "BlCgdtzQvfU",
-        "source": "Har Pal Geo",
-        "kind": "youtube",
-        "date": "2026-12-21"
-      },
-      {
-        "title": "Recap Mohabbat Episode 23 - 21st December 2026 - Har Pal Geo",
-        "episode": 23,
-        "id": "QSW-rRwvchc",
         "source": "Har Pal Geo",
         "kind": "youtube",
         "date": "2026-12-21"
@@ -30203,7 +30167,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0Yif1LS-bT4/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+        "checkedAt": "2026-12-23T01:27:47.147869+00:00"
       }
     ]
   },
@@ -30391,6 +30355,26 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ohj-GMdpmZI/hqdefault.jpg",
+        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
+      }
+    ]
+  },
+  "hum-zehar-e-mohabbat": {
+    "episodes": [
+      {
+        "id": "dbSx1fO7lb8",
+        "title": "Zehar-e-Mohabbat - Episode 34 [Eng Sub] - 13th Dec 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
+        "episode": 34,
+        "date": "2026-12-13",
+        "published": "2026-12-13T17:00:11Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/dbSx1fO7lb8/hqdefault.jpg",
         "checkedAt": "2026-12-18T19:49:20.209626+00:00"
       }
     ]

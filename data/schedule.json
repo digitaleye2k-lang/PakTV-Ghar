@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "weekday": "Wednesday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-23T05:39:15.818158+05:00",
+  "generatedAt": "2026-12-23T06:28:05.877336+05:00",
   "items": [
     {
       "name": "Mera Ghar",
@@ -112,7 +112,7 @@
   },
   "errors": [
     "ARY Digital: No scheduled entries in retrieved page",
-    "Har Pal Geo: No scheduled entries in retrieved page"
+    "Har Pal Geo: HTTPError"
   ],
   "note": "Schedule entries are TV slots, not proof episodes were uploaded. Times and reruns can change."
 }
