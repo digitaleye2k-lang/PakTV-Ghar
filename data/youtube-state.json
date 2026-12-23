@@ -1,6 +1,6 @@
 {
   "quotaDay": "2026-12-23",
-  "dailySearches": 8,
+  "dailySearches": 16,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -29661,7 +29661,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ahhLsNlZfoY/hqdefault.jpg",
-        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+        "checkedAt": "2026-12-23T19:05:44.613112+00:00"
       }
     ],
     "hum-tark-e-tamanna": [
@@ -29679,10 +29679,26 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ohj-GMdpmZI/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
+        "checkedAt": "2026-12-23T19:05:44.613112+00:00"
       }
     ],
     "hum-zehar-e-mohabbat": [
+      {
+        "id": "SQCuh7bJK_c",
+        "title": "Zehar-e-Mohabbat - Episode 36 [Eng Sub] - 20th Dec 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
+        "episode": 36,
+        "date": "2026-12-20",
+        "published": "2026-12-20T17:00:15Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/SQCuh7bJK_c/hqdefault.jpg",
+        "checkedAt": "2026-12-23T19:05:44.613112+00:00"
+      },
       {
         "id": "dbSx1fO7lb8",
         "title": "Zehar-e-Mohabbat - Episode 34 [Eng Sub] - 13th Dec 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
@@ -30139,6 +30155,6 @@
       }
     ]
   },
-  "cursor": 15,
+  "cursor": 19,
   "apiValidated": true
 }
