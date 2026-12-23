@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "weekday": "Wednesday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-23T12:20:54.399903+05:00",
+  "generatedAt": "2026-12-23T15:21:56.540232+05:00",
   "items": [
     {
       "name": "Mera Ghar",
@@ -35,8 +35,8 @@
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "RUTBA",
-      "showId": "arydigital-rutba",
+      "name": "HEY FAM",
+      "showId": "arydigital-hey-fam",
       "channel": "ARY Digital",
       "time": "20:00",
       "episode": null,
@@ -45,8 +45,8 @@
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
-      "name": "Mohabbat",
-      "showId": "harpalgeo-mohabbat",
+      "name": "Khafa",
+      "showId": "harpalgeo-khafa",
       "channel": "Geo Entertainment",
       "time": "20:00",
       "episode": null,

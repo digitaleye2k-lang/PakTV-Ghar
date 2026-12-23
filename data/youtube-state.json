@@ -1,6 +1,6 @@
 {
-  "quotaDay": "2026-12-22",
-  "dailySearches": 56,
+  "quotaDay": "2026-12-23",
+  "dailySearches": 8,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -29625,7 +29625,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6xPzMoQ32Ys/hqdefault.jpg",
-        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+        "checkedAt": "2026-12-23T10:21:44.505951+00:00"
       }
     ],
     "hum-gulbahar": [
@@ -29643,7 +29643,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UEEXSMgIApM/hqdefault.jpg",
-        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+        "checkedAt": "2026-12-23T10:21:44.505951+00:00"
       }
     ],
     "hum-khushi": [
@@ -30119,8 +30119,26 @@
         "thumbnail": "https://i.ytimg.com/vi/0w29GOtOjrQ/hqdefault.jpg",
         "checkedAt": "2026-12-23T07:20:43.509319+00:00"
       }
+    ],
+    "hum-hurmat": [
+      {
+        "id": "kn1TTT1gBGE",
+        "title": "Hurmat - Episode 24 [ENG SUB] - 22nd Dec 2026 - [ Dananeer Mobeen & Shahveer Jafry ] - HUM TV",
+        "episode": 24,
+        "date": "2026-12-22",
+        "published": "2026-12-22T16:00:43Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/kn1TTT1gBGE/hqdefault.jpg",
+        "checkedAt": "2026-12-23T10:21:44.505951+00:00"
+      }
     ]
   },
-  "cursor": 11,
+  "cursor": 15,
   "apiValidated": true
 }

@@ -2,6 +2,22 @@
   "hum-hurmat": {
     "episodes": [
       {
+        "id": "kn1TTT1gBGE",
+        "title": "Hurmat - Episode 24 [ENG SUB] - 22nd Dec 2026 - [ Dananeer Mobeen & Shahveer Jafry ] - HUM TV",
+        "episode": 24,
+        "date": "2026-12-22",
+        "published": "2026-12-22T16:00:43Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/kn1TTT1gBGE/hqdefault.jpg",
+        "checkedAt": "2026-12-23T10:21:44.505951+00:00"
+      },
+      {
         "title": "Hurmat - Episode 23 [ENG SUB] - 21st Dec 2026 - [ Dananeer Mobeen & Shahveer Jafry ] - HUM TV",
         "episode": 23,
         "id": "69bCLlhAxng",
@@ -30103,7 +30119,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6xPzMoQ32Ys/hqdefault.jpg",
-        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+        "checkedAt": "2026-12-23T10:21:44.505951+00:00"
       }
     ]
   },
@@ -30123,7 +30139,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UEEXSMgIApM/hqdefault.jpg",
-        "checkedAt": "2026-12-18T12:57:50.386979+00:00"
+        "checkedAt": "2026-12-23T10:21:44.505951+00:00"
       }
     ]
   },
