@@ -485,13 +485,38 @@ function openRasala(id){if(!state.rasala)return;const E=rasalaEps();const L=E.so
   let fs=18;try{fs=+localStorage.getItem('pgh_rasala_fs')||18}catch{}
   const nx=x.serial?(L[i+1]&&L[i+1].serial===x.serial?L[i+1]:null):L[(i+1)%L.length];
   ov.dataset.id=x.id;ov.style.setProperty('--fs',fs+'px');
-  ov.innerHTML='<div class="ras-progress"><i></i></div><div class="ras-bar"><button type="button" class="game-btn" data-ras-close>✕ Close</button><div class="ras-size"><button type="button" class="game-btn" data-ras-fs="-1" aria-label="Smaller text">A−</button><button type="button" class="game-btn" data-ras-fs="1" aria-label="Bigger text">A+</button></div></div>'+
+  ov.innerHTML='<div class="ras-progress"><i></i></div><div class="ras-bar"><button type="button" class="game-btn" data-ras-close>✕ Close</button><div class="ras-size"><button type="button" class="game-btn ras-listen" data-ras-listen>▶ '+(x.lang==='ur'?'سنیں · Listen':'Listen')+'</button><button type="button" class="game-btn" data-ras-rate title="Reading speed">1×</button><button type="button" class="game-btn" data-ras-fs="-1" aria-label="Smaller text">A−</button><button type="button" class="game-btn" data-ras-fs="1" aria-label="Bigger text">A+</button></div></div>'+
     '<article class="ras-page'+(x.lang==='ur'?' ur':'')+'" dir="'+(x.lang==='ur'?'rtl':'ltr')+'" lang="'+x.lang+'">'+rasalaCover(x,true)+(x.series?'<div class="ras-series">'+escapeHTML(x.series)+'</div>':'')+'<h1>'+escapeHTML(x.title)+'</h1><div class="ras-by">'+escapeHTML(x.author)+' · '+escapeHTML(x.era)+' · '+escapeHTML(x.genre)+'</div>'+
-    x.body.map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+'<div class="ras-end">✦ ✦ ✦</div><p class="ras-fic">'+(x.lang==='ur'?'یہ کہانی فرضی ہے۔ پاک گھر ٹی وی کے لیے لکھی گئی۔':'This story is fiction, written for PakGharTV.')+'</p>'+
+    x.body.map((p,k)=>'<p data-k="'+k+'">'+escapeHTML(p)+'</p>').join('')+'<div class="ras-end">✦ ✦ ✦</div><p class="ras-fic">'+(x.lang==='ur'?'یہ کہانی فرضی ہے۔ پاک گھر ٹی وی کے لیے لکھی گئی۔':'This story is fiction, written for PakGharTV.')+'</p>'+
     (nx?'<button type="button" class="ras-next" data-ras-open="'+escapeHTML(nx.id)+'"><small>'+(x.serial?'اگلی قسط · Next episode':'Next story')+'</small><b>'+escapeHTML(nx.title)+'</b></button>':'<button type="button" class="ras-next" data-ras-close><small>Serial complete</small><b>Back to Rasala Zone</b></button>')+'</article>';
-  ov.hidden=false;ov.scrollTop=0;document.body.classList.add('game-open');
+  ov.hidden=false;ov.scrollTop=0;document.body.classList.add('game-open');rasStop();ov.dataset.lang=x.lang;rasCur=x;
 }
-function closeRasala(){const ov=el('rasReader');if(ov){ov.hidden=true;document.body.classList.remove('game-open');if(state.page==='rasala')paint()}}
+/* Rasala narration: recorded MP3 if a story has one, otherwise the device's own voices */
+let rasCur=null,rasQueue=[],rasPlaying=false,rasRate=1,rasAudio=null;
+function rasVoice(lang){const vs=(window.speechSynthesis&&speechSynthesis.getVoices())||[];
+  const pref=lang==='ur'?['ur-PK','ur-IN','ur']:['en-GB','en-IN','en-PK','en-AU','en-US','en'];
+  for(const p of pref){const v=vs.filter(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith(p.toLowerCase()));if(v.length)return v.find(x=>/natural|neural|google|online/i.test(x.name))||v[0]}return null}
+function rasChunks(text){const out=[];let buf='';text.split(/(?<=[.!?۔؟])\s+/).forEach(s=>{if((buf+' '+s).length>220&&buf){out.push(buf);buf=s}else buf=buf?buf+' '+s:s});if(buf)out.push(buf);return out}
+function rasSetBtn(){const b=document.querySelector('[data-ras-listen]');if(b)b.textContent=(rasPlaying?'⏸ ':'▶ ')+(rasCur&&rasCur.lang==='ur'?'سنیں · Listen':'Listen')}
+function rasMark(k){document.querySelectorAll('.ras-page p.reading').forEach(p=>p.classList.remove('reading'));const p=document.querySelector('.ras-page p[data-k="'+k+'"]');if(p){p.classList.add('reading');p.scrollIntoView({behavior:'smooth',block:'center'})}}
+function rasStop(){rasPlaying=false;rasQueue=[];try{speechSynthesis.cancel()}catch(e){}if(rasAudio){rasAudio.pause();rasAudio=null}document.querySelectorAll('.ras-page p.reading').forEach(p=>p.classList.remove('reading'));rasSetBtn()}
+function rasNext(){if(!rasPlaying)return;const it=rasQueue.shift();if(!it){rasStop();return}
+  rasMark(it.k);const u=new SpeechSynthesisUtterance(it.t);const v=rasVoice(rasCur.lang);if(v)u.voice=v;u.lang=v?v.lang:(rasCur.lang==='ur'?'ur-PK':'en-GB');u.rate=rasRate*(rasCur.lang==='ur'?0.95:1);
+  u.onend=()=>rasNext();u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled')rasNext()};speechSynthesis.speak(u)}
+function rasStart(){if(!rasCur)return;
+  if(rasCur.audio){rasAudio=new Audio(rasCur.audio);rasAudio.playbackRate=rasRate;rasAudio.onended=rasStop;rasAudio.play().catch(()=>{});rasPlaying=true;rasSetBtn();return}
+  if(!('speechSynthesis' in window)){alert('Your browser cannot read aloud. Try Chrome or Edge.');return}
+  const v=rasVoice(rasCur.lang);
+  if(!v&&rasCur.lang==='ur'){alert('This device has no Urdu voice yet.\\n\\nAndroid: Settings → Accessibility (or General management) → Text-to-speech → Google → Install voice data → اردو.\\nWindows: Settings → Time & language → Speech → Add voices → Urdu.\\n\\nThe English stories will read aloud on any device.');return}
+  const paras=[...document.querySelectorAll('.ras-page p[data-k]')];const start=Math.max(0,paras.findIndex(p=>p.getBoundingClientRect().bottom>120));
+  rasQueue=[];paras.slice(start).forEach(p=>rasChunks(p.textContent).forEach(t=>rasQueue.push({k:p.dataset.k,t})));
+  try{speechSynthesis.cancel()}catch(e){}rasPlaying=true;rasSetBtn();rasNext()}
+if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
+document.addEventListener('click',e=>{
+  if(e.target.closest('[data-ras-listen]')){if(rasPlaying){rasStop()}else rasStart();return}
+  const r=e.target.closest('[data-ras-rate]');if(r){rasRate=rasRate===1?1.2:rasRate===1.2?0.85:1;r.textContent=rasRate+'×';if(rasAudio)rasAudio.playbackRate=rasRate;else if(rasPlaying){rasStop();rasStart()}}
+});
+function closeRasala(){rasStop();const ov=el('rasReader');if(ov){ov.hidden=true;document.body.classList.remove('game-open');if(state.page==='rasala')paint()}}
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-ras-tab]');if(t){state.rasalaTab=t.dataset.rasTab;paint();return}
   const o=e.target.closest('[data-ras-open]');if(o){openRasala(o.dataset.rasOpen);return}

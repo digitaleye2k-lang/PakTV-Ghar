@@ -559,3 +559,9 @@ html,body{max-width:100%;overflow-x:hidden}
 .ras-ep-s{font:500 12px/1 "DM Sans",Arial,sans-serif;color:#aaa;direction:ltr}
 .ras-series{text-align:center;color:#a4243b;font:700 20px/2 "PGH Nastaliq",serif}
 @media(max-width:820px){.ras-serial{grid-template-columns:1fr;margin:10px 12px 40px;padding:16px}.ras-serial .ras-cover.big{width:160px;margin:0 auto}}
+/* narration */
+.ras-listen{background:linear-gradient(135deg,#ff3d6e,#8a5cff)!important;color:#fff!important;font-weight:600}
+.ras-page p{transition:background .3s;border-radius:8px}
+.ras-page p.reading{background:rgba(164,36,59,.09);box-shadow:-4px 0 0 #a4243b}
+.ras-page.ur p.reading{box-shadow:4px 0 0 #a4243b}
+@media(max-width:600px){.ras-size{gap:5px}.ras-bar .game-btn{padding:0 10px;font-size:13px}}
