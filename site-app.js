@@ -462,29 +462,33 @@ document.addEventListener('keydown',e=>{if(state.page!=='shorts'||!el('shortsFee
 state.rasala=state.rasala||null;state.rasalaTab=state.rasalaTab||'originals';
 function rasalaCover(x,big){const [a,b]=x.cover||['#333','#999'];const ur=x.lang==='ur'?x.title:(x.titleUr||'');const en=x.lang==='ur'?(x.titleEn||''):x.title;
   return '<div class="ras-cover'+(big?' big':'')+'" style="--a:'+a+';--b:'+b+'"><span class="ras-mast">گھر رسالہ</span>'+(ur?'<span class="ras-ur">'+escapeHTML(ur)+'</span>':'')+'<span class="ras-en">'+escapeHTML(en)+'</span><span class="ras-era"><bdi>'+escapeHTML(x.era||x.year||'')+'</bdi></span></div>'}
+function rasalaEps(){const out=[];((state.rasala&&state.rasala.serials)||[]).forEach(se=>se.episodes.forEach(ep=>out.push({id:se.id+'-'+ep.n,lang:'ur',title:ep.title,titleEn:se.titleEn+' · Episode '+ep.n,series:se.title,author:'گھر رسالہ',era:se.era,genre:se.genre,mins:ep.mins,cover:se.cover,body:ep.body,serial:se.id})));return out}
 function renderRasala(){document.title='Rasala Zone | PakGharTV';
-  if(!state.rasala&&!state.rasalaLoading){state.rasalaLoading=true;fetch('./data/rasala.json?v=1').then(r=>r.json()).then(d=>{state.rasala=d;if(state.page==='rasala')paint()}).catch(()=>{}).finally(()=>{state.rasalaLoading=false})}
+  if(!state.rasala&&!state.rasalaLoading){state.rasalaLoading=true;fetch('./data/rasala.json?v=2').then(r=>r.json()).then(d=>{state.rasala=d;if(state.page==='rasala')paint()}).catch(()=>{}).finally(()=>{state.rasalaLoading=false})}
   const head='<div class="ras-head"><div><span class="ras-kicker">رسالہ زون</span><h1>Rasala Zone</h1><p>Classic Pakistani romance, the way it used to be read: on a rainy afternoon, with a cup of chai.</p></div></div>';
-  const tabs='<div class="shorts-chips ras-tabs">'+[['originals','Ghar Originals'],['classics','Urdu Classics']].map(([id,l])=>'<button type="button" class="yt-chip'+(state.rasalaTab===id?' active':'')+'" data-ras-tab="'+id+'">'+l+'</button>').join('')+'</div>';
+  const tabs='<div class="shorts-chips ras-tabs">'+[['originals','Ghar Originals'],['serials','Qist-war Serial'],['classics','Urdu Classics']].map(([id,l])=>'<button type="button" class="yt-chip'+(state.rasalaTab===id?' active':'')+'" data-ras-tab="'+id+'">'+l+'</button>').join('')+'</div>';
   if(!state.rasala)return head+tabs+'<div class="notice-box">Loading…</div>';
   let read={};try{read=JSON.parse(localStorage.getItem('pgh_rasala_read')||'{}')}catch{}
+  if(state.rasalaTab==='serials'){
+    return head+tabs+'<p class="ras-note">Read one episode at a time, the way digests used to publish them: \u201cjari hai\u201d (to be continued).</p>'+(state.rasala.serials||[]).map(se=>'<section class="ras-serial">'+rasalaCover({...se,lang:'ur'},true)+'<div class="ras-serial-meta"><span class="ras-kicker">قسط وار</span><h2 class="ur">'+escapeHTML(se.title)+'</h2><div class="ras-by">'+escapeHTML(se.titleEn)+' · <bdi>'+escapeHTML(se.era)+'</bdi> · '+se.episodes.length+' episodes</div><p>'+escapeHTML(se.blurb)+'</p><div class="ras-eps">'+se.episodes.map(ep=>{const id=se.id+'-'+ep.n;const p=read[id];return '<button type="button" class="ras-ep" data-ras-open="'+id+'"><span class="ras-ep-n">'+ep.n+'</span><span class="ras-ep-t">'+escapeHTML(ep.title)+'</span><span class="ras-ep-s">'+(p>=100?'✓':p?p+'%':ep.mins+' min')+'</span></button>'}).join('')+'</div></div></section>').join('');
+  }
   if(state.rasalaTab==='classics'){
     return head+tabs+'<p class="ras-note">Out-of-copyright classics of Urdu fiction. Free scans and texts are linked for each title.</p><div class="ras-grid">'+state.rasala.classics.map(x=>'<article class="ras-card classic">'+rasalaCover({...x,lang:'en',era:x.year})+'<div class="ras-meta"><h3>'+escapeHTML(x.title)+' <bdi class="ras-ur-sm">'+escapeHTML(x.titleUr||'')+'</bdi></h3><div class="ras-by">'+escapeHTML(x.author)+(x.authorUr?' · <bdi>'+escapeHTML(x.authorUr)+'</bdi>':'')+' · <bdi>'+escapeHTML(x.year)+'</bdi></div><p>'+escapeHTML(x.summary)+'</p><a class="app-btn primary" href="'+escapeHTML(x.read)+'" target="_blank" rel="noopener noreferrer"><b>'+escapeHTML(x.readLabel)+' ↗</b></a></div></article>').join('')+'</div>';
   }
   return head+tabs+'<p class="ras-note">Original short stories written for PakGharTV in the spirit of the old digests. All characters are fictional.</p><div class="ras-grid">'+state.rasala.originals.map(x=>'<button type="button" class="ras-card" data-ras-open="'+escapeHTML(x.id)+'">'+rasalaCover(x)+'<div class="ras-meta"><h3'+(x.lang==='ur'?' class="ur"':'')+'>'+escapeHTML(x.title)+'</h3><div class="ras-by">'+(x.lang==='ur'?'Urdu':'English')+' · <bdi>'+escapeHTML(x.era)+'</bdi> · '+x.mins+' min read'+(read[x.id]?' · <span class="ras-done">'+(read[x.id]>=100?'✓ Read':read[x.id]+'%')+'</span>':'')+'</div></div></button>').join('')+'</div>';
 }
-function openRasala(id){const L=state.rasala&&state.rasala.originals;if(!L)return;const i=L.findIndex(x=>x.id===id);const x=L[i];if(!x)return;
+function openRasala(id){if(!state.rasala)return;const E=rasalaEps();const L=E.some(x=>x.id===id)?E:state.rasala.originals;const i=L.findIndex(x=>x.id===id);const x=L[i];if(!x)return;
   let ov=el('rasReader');if(!ov){ov=document.createElement('div');ov.id='rasReader';ov.className='ras-reader';document.body.appendChild(ov);
     ov.addEventListener('scroll',()=>{const p=Math.min(100,Math.round(ov.scrollTop/(ov.scrollHeight-ov.clientHeight)*100));const bar=ov.querySelector('.ras-progress i');if(bar)bar.style.width=p+'%';
       try{const r=JSON.parse(localStorage.getItem('pgh_rasala_read')||'{}');if(!r[ov.dataset.id]||p>r[ov.dataset.id]){r[ov.dataset.id]=p;localStorage.setItem('pgh_rasala_read',JSON.stringify(r))}}catch{}});
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closeRasala()})}
   let fs=18;try{fs=+localStorage.getItem('pgh_rasala_fs')||18}catch{}
-  const nx=L[(i+1)%L.length];
+  const nx=x.serial?(L[i+1]&&L[i+1].serial===x.serial?L[i+1]:null):L[(i+1)%L.length];
   ov.dataset.id=x.id;ov.style.setProperty('--fs',fs+'px');
   ov.innerHTML='<div class="ras-progress"><i></i></div><div class="ras-bar"><button type="button" class="game-btn" data-ras-close>✕ Close</button><div class="ras-size"><button type="button" class="game-btn" data-ras-fs="-1" aria-label="Smaller text">A−</button><button type="button" class="game-btn" data-ras-fs="1" aria-label="Bigger text">A+</button></div></div>'+
-    '<article class="ras-page'+(x.lang==='ur'?' ur':'')+'" dir="'+(x.lang==='ur'?'rtl':'ltr')+'" lang="'+x.lang+'">'+rasalaCover(x,true)+'<h1>'+escapeHTML(x.title)+'</h1><div class="ras-by">'+escapeHTML(x.author)+' · '+escapeHTML(x.era)+' · '+escapeHTML(x.genre)+'</div>'+
+    '<article class="ras-page'+(x.lang==='ur'?' ur':'')+'" dir="'+(x.lang==='ur'?'rtl':'ltr')+'" lang="'+x.lang+'">'+rasalaCover(x,true)+(x.series?'<div class="ras-series">'+escapeHTML(x.series)+'</div>':'')+'<h1>'+escapeHTML(x.title)+'</h1><div class="ras-by">'+escapeHTML(x.author)+' · '+escapeHTML(x.era)+' · '+escapeHTML(x.genre)+'</div>'+
     x.body.map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+'<div class="ras-end">✦ ✦ ✦</div><p class="ras-fic">'+(x.lang==='ur'?'یہ کہانی فرضی ہے۔ پاک گھر ٹی وی کے لیے لکھی گئی۔':'This story is fiction, written for PakGharTV.')+'</p>'+
-    '<button type="button" class="ras-next" data-ras-open="'+escapeHTML(nx.id)+'"><small>Next story</small><b>'+escapeHTML(nx.title)+'</b></button></article>';
+    (nx?'<button type="button" class="ras-next" data-ras-open="'+escapeHTML(nx.id)+'"><small>'+(x.serial?'اگلی قسط · Next episode':'Next story')+'</small><b>'+escapeHTML(nx.title)+'</b></button>':'<button type="button" class="ras-next" data-ras-close><small>Serial complete</small><b>Back to Rasala Zone</b></button>')+'</article>';
   ov.hidden=false;ov.scrollTop=0;document.body.classList.add('game-open');
 }
 function closeRasala(){const ov=el('rasReader');if(ov){ov.hidden=true;document.body.classList.remove('game-open');if(state.page==='rasala')paint()}}
