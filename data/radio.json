@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:32:33.980841Z",
+  "updatedAt": "2026-12-24T10:36:49.650261Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -11,7 +11,7 @@
       "stream": "https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
-      "bitrate": 256,
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -26,23 +26,23 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
-      "name": "Radio Pakistan Lahore",
-      "city": "Pakistan",
-      "genre": "🌀",
-      "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
-      "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "e441e30a-a8bf-47c4-b294-9335d231cfe5",
       "name": "SOUTUL QURAN PBC FM 93.4 ISLAMABAD",
       "city": "Pakistan",
       "genre": "radio",
       "stream": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
       "homepage": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
+      "name": "Radio Pakistan Lahore",
+      "city": "Pakistan",
+      "genre": "🌀",
+      "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
+      "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
@@ -92,6 +92,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "35e8c983-748e-4e46-b079-493083b2309d",
+      "name": "FM 93 Karachi",
+      "city": "Sindh",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7022/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
       "name": "Radio Pakistan Multan",
       "city": "Pakistan",
@@ -111,6 +122,17 @@
       "homepage": "https://shopen.pk/",
       "codec": "AAC",
       "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
+      "name": "FM 93 Lahore",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -202,17 +224,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "35e8c983-748e-4e46-b079-493083b2309d",
-      "name": "FM 93 Karachi",
-      "city": "Sindh",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7022/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "05a993a1-3718-434a-9f16-39b05810701e",
       "name": "Universal Health Radio (اردو)",
       "city": "Pakistan",
@@ -243,17 +254,6 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 64,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
-      "name": "FM 93 Lahore",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
