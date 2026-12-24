@@ -1,6 +1,6 @@
 {
   "quotaDay": "2026-12-23",
-  "dailySearches": 16,
+  "dailySearches": 24,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -11076,22 +11076,6 @@
         "checkedAt": "2026-12-20T10:07:52.397681+00:00"
       },
       {
-        "id": "Q6qPeEyd1VM",
-        "title": "Dil-e-Momin - Episode 42 - [Eng Sub] - 8th April 2022 - Har Pal Geo",
-        "episode": 42,
-        "date": "2022-04-08",
-        "published": "2022-04-08T16:00:25Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Q6qPeEyd1VM/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
-      },
-      {
         "id": "ctAtG-BXJko",
         "title": "Dil-e-Momin - Episode 41 - [Eng Sub] - 2nd April 2022 - Har Pal Geo",
         "episode": 41,
@@ -11122,22 +11106,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0ffGJnm4IIU/hqdefault.jpg",
         "checkedAt": "2026-12-20T10:07:52.397681+00:00"
-      },
-      {
-        "id": "DDJRBcllZFU",
-        "title": "Dil-e-Momin - Episode 39 - [Eng Sub] - 26th March 2022 - Har Pal Geo",
-        "episode": 39,
-        "date": "2022-03-26",
-        "published": "2022-03-26T16:00:05Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/DDJRBcllZFU/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
       },
       {
         "id": "pG2WF8UpzHA",
@@ -11234,22 +11202,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wW5tyR0D0FU/hqdefault.jpg",
         "checkedAt": "2026-12-20T10:07:52.397681+00:00"
-      },
-      {
-        "id": "5Zs_k5h3TEA",
-        "title": "Dil-e-Momin - Episode 24 - [Eng Sub] - Digitally Presented by Ujooba Beauty Cream - 4th February 22",
-        "episode": 24,
-        "date": "2022-02-04",
-        "published": "2022-02-04T16:00:06Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/5Zs_k5h3TEA/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
       },
       {
         "id": "LRhcMHzf4AM",
@@ -11542,22 +11494,6 @@
         "checkedAt": "2026-12-20T10:24:43.570785+00:00"
       },
       {
-        "id": "bmm1513QgTo",
-        "title": "Farq Episode 41 - [Eng Sub] - Faysal Quraishi - Sehar Khan - Adeel Chaudhry - 20th March 2023",
-        "episode": 41,
-        "date": "2023-03-20",
-        "published": "2023-03-20T16:00:31Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/bmm1513QgTo/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
-      },
-      {
         "id": "AAnIZ9viUzc",
         "title": "Farq Episode 38 - [Eng Sub] - Faysal Quraishi - Sehar Khan - Adeel Chaudhry - 7th March 2023",
         "episode": 38,
@@ -11572,22 +11508,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/AAnIZ9viUzc/hqdefault.jpg",
         "checkedAt": "2026-12-20T10:24:43.570785+00:00"
-      },
-      {
-        "id": "9vApOAK8LTk",
-        "title": "Farq Episode 36 - [Eng Sub] - Faysal Quraishi - Sehar Khan - Adeel Chaudhry - 28th February 2023",
-        "episode": 36,
-        "date": "2023-02-28",
-        "published": "2023-02-28T16:00:05Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/9vApOAK8LTk/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
       },
       {
         "id": "G3L-PBUTt5o",
@@ -11636,70 +11556,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-fhHxDT_bis/hqdefault.jpg",
         "checkedAt": "2026-12-20T10:24:43.570785+00:00"
-      },
-      {
-        "id": "9A7bw1c1RMg",
-        "title": "Farq Episode 32 - [Eng Sub] - Faysal Quraishi - Sehar Khan - Adeel Chaudhry - 14th February 2023",
-        "episode": 32,
-        "date": "2023-02-14",
-        "published": "2023-02-14T16:00:04Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/9A7bw1c1RMg/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
-      },
-      {
-        "id": "vqLYhSaB0P8",
-        "title": "Farq Episode 30 - [Eng Sub] - Faysal Quraishi - Sehar Khan - Adeel Chaudhry - 7th February 2023",
-        "episode": 30,
-        "date": "2023-02-07",
-        "published": "2023-02-07T16:00:18Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/vqLYhSaB0P8/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
-      },
-      {
-        "id": "aLwMOWGO51Y",
-        "title": "Farq Episode 29 - [Eng Sub] - Faysal Quraishi - Sehar Khan - Adeel Chaudhry - 6th February 2023",
-        "episode": 29,
-        "date": "2023-02-06",
-        "published": "2023-02-06T16:00:01Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/aLwMOWGO51Y/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
-      },
-      {
-        "id": "uNu-pCft2J4",
-        "title": "Farq Episode 28 - [Eng Sub] - Faysal Quraishi - Sehar Khan - Adeel Chaudhry - 31st January 2023",
-        "episode": 28,
-        "date": "2023-01-31",
-        "published": "2023-01-31T16:00:16Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/uNu-pCft2J4/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
       },
       {
         "id": "Y_RnsLTwaC4",
@@ -11956,22 +11812,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/RIssigkit24/hqdefault.jpg",
         "checkedAt": "2026-12-20T10:24:43.570785+00:00"
-      },
-      {
-        "id": "SeOt3BK_DxA",
-        "title": "Farq Episode 08 - [Eng Sub] - Faysal Quraishi - Sehar Khan - Adeel Chaudhry - 22nd November 2022",
-        "episode": 8,
-        "date": "2022-11-22",
-        "published": "2022-11-22T16:00:13Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/SeOt3BK_DxA/hqdefault.jpg",
-        "checkedAt": "2026-12-09T21:17:09.268366+00:00"
       },
       {
         "id": "X8ypUi5IFIQ",
@@ -29718,6 +29558,70 @@
     ],
     "arydigital-lagan-lagi": [
       {
+        "id": "dYFTJRuii0I",
+        "title": "Lagan Lagi Ep 45 | 23 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 45,
+        "date": "2026-12-23",
+        "published": "2026-12-23T17:00:27Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/dYFTJRuii0I/hqdefault.jpg",
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+      },
+      {
+        "id": "agl5o1AuVCY",
+        "title": "Lagan Lagi Ep 44 | 22 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 44,
+        "date": "2026-12-22",
+        "published": "2026-12-22T17:00:25Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/agl5o1AuVCY/hqdefault.jpg",
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+      },
+      {
+        "id": "Y1QxZcOgmxk",
+        "title": "Lagan Lagi Ep 43 | 21 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 43,
+        "date": "2026-12-21",
+        "published": "2026-12-21T17:00:14Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/Y1QxZcOgmxk/hqdefault.jpg",
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+      },
+      {
+        "id": "-SWi2jOzsc8",
+        "title": "Lagan Lagi Ep 42 | 18 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB |ARY Digital",
+        "episode": 42,
+        "date": "2026-12-18",
+        "published": "2026-12-18T17:00:27Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/-SWi2jOzsc8/hqdefault.jpg",
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+      },
+      {
         "id": "YzZ_niWu7X0",
         "title": "Lagan Lagi Ep 41 | 17 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
         "episode": 41,
@@ -29731,7 +29635,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/YzZ_niWu7X0/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       },
       {
         "id": "JJBDLzaIQj8",
@@ -29827,7 +29731,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zptfzGBbndw/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       }
     ],
     "arydigital-bas-tera-saath-ho": [
@@ -29845,7 +29749,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xExSgmC8ia4/hqdefault.jpg",
-        "checkedAt": "2026-12-19T00:38:33.150691+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       },
       {
         "id": "Mg5t1PzPYFs",
@@ -29861,7 +29765,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/Mg5t1PzPYFs/hqdefault.jpg",
-        "checkedAt": "2026-12-19T00:38:33.150691+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       },
       {
         "id": "UB9QULJuQaQ",
@@ -29877,7 +29781,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UB9QULJuQaQ/hqdefault.jpg",
-        "checkedAt": "2026-12-19T00:38:33.150691+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       },
       {
         "id": "GscKavABvSU",
@@ -29893,7 +29797,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GscKavABvSU/hqdefault.jpg",
-        "checkedAt": "2026-12-19T00:38:33.150691+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       },
       {
         "id": "8P_NmUEWha4",
@@ -29909,7 +29813,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8P_NmUEWha4/hqdefault.jpg",
-        "checkedAt": "2026-12-19T00:38:33.150691+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       },
       {
         "id": "Ws0MXldTDsY",
@@ -29925,7 +29829,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Ws0MXldTDsY/hqdefault.jpg",
-        "checkedAt": "2026-12-19T00:38:33.150691+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       }
     ],
     "arydigital-kafeel": [
@@ -29943,7 +29847,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/iSsowAULHBM/hqdefault.jpg",
-        "checkedAt": "2026-12-19T00:38:33.150691+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       },
       {
         "id": "frN7IdIbEsI",
@@ -29959,7 +29863,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/frN7IdIbEsI/hqdefault.jpg",
-        "checkedAt": "2026-12-19T00:38:33.150691+00:00"
+        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       }
     ],
     "arydigital-mirza-ki-heer": [
@@ -30155,6 +30059,6 @@
       }
     ]
   },
-  "cursor": 19,
+  "cursor": 23,
   "apiValidated": true
 }
