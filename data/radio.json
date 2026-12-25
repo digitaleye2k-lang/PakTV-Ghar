@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:45:45.406075Z",
+  "updatedAt": "2026-12-25T18:48:30.173180Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -29,7 +29,7 @@
       "id": "e441e30a-a8bf-47c4-b294-9335d231cfe5",
       "name": "SOUTUL QURAN PBC FM 93.4 ISLAMABAD",
       "city": "Pakistan",
-      "genre": "radio",
+      "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
       "homepage": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
       "codec": "MP3",
@@ -64,6 +64,17 @@
       "city": "Sindh",
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:7022/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
+      "name": "FM 93 Lahore",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
@@ -136,17 +147,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
-      "name": "FM 93 Lahore",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
       "name": "Radio Pakistan Multan",
       "city": "Pakistan",
@@ -194,7 +194,7 @@
       "id": "ef58b117-6681-46f8-989f-fca63f34ed89",
       "name": "AK radio Trarkhal",
       "city": "Pakistan",
-      "genre": "❤️",
+      "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
       "homepage": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
       "codec": "MP3",
