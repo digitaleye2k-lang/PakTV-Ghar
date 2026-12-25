@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:25:34.456900Z",
+  "updatedAt": "2026-12-25T10:45:45.406075Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -48,28 +48,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
-      "name": "Hum FM 106.2",
-      "city": "Sindh",
-      "genre": "bollywood",
-      "stream": "https://server.mediacast4u.stream/8002/stream",
-      "homepage": "https://www.1062.fm/",
-      "codec": "MP3",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "755d2c71-1bdd-45b0-a526-02f0e4754af5",
-      "name": "Radio Pakistan Islamabad",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7003/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
       "name": "FM 93 Rawalpindi",
       "city": "Punjab",
@@ -78,17 +56,6 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "028c2a22-b730-4141-a9b4-9a4ac3d30cd8",
-      "name": "Radio Pakistan Peshawar MW",
-      "city": "Khyber Pakhtunkhwa",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8072/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 192,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -114,6 +81,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
+      "name": "Hum FM 106.2",
+      "city": "Sindh",
+      "genre": "bollywood",
+      "stream": "https://server.mediacast4u.stream/8002/stream",
+      "homepage": "https://www.1062.fm/",
+      "codec": "MP3",
+      "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "dedfe164-38f0-4cce-a1f8-a241f3051bd3",
       "name": "BAHAWAL PUR MW STATION",
       "city": "Pakistan",
@@ -125,14 +103,14 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
-      "name": "Radio Pakistan Multan",
+      "id": "755d2c71-1bdd-45b0-a526-02f0e4754af5",
+      "name": "Radio Pakistan Islamabad",
       "city": "Pakistan",
-      "genre": "🇵🇰",
-      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7003/stream",
+      "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
-      "bitrate": 96,
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -147,14 +125,14 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "0ee4a7b1-ea58-4fad-92f0-2393d2c2ecf4",
-      "name": "Shopen Anime Radio",
-      "city": "Pakistan",
+      "id": "028c2a22-b730-4141-a9b4-9a4ac3d30cd8",
+      "name": "Radio Pakistan Peshawar MW",
+      "city": "Khyber Pakhtunkhwa",
       "genre": "Pakistani radio",
-      "stream": "https://s97.radiolize.com:8040/radio.mp3",
-      "homepage": "https://shopen.pk/",
-      "codec": "AAC",
-      "bitrate": 96,
+      "stream": "https://whmsonic.radio.gov.pk:8072/relay",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 192,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -169,14 +147,14 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "ef58b117-6681-46f8-989f-fca63f34ed89",
-      "name": "AK radio Trarkhal",
+      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
+      "name": "Radio Pakistan Multan",
       "city": "Pakistan",
-      "genre": "❤️",
-      "stream": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
-      "homepage": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
       "codec": "MP3",
-      "bitrate": 128,
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -197,6 +175,28 @@
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:8032/stream",
       "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "0ee4a7b1-ea58-4fad-92f0-2393d2c2ecf4",
+      "name": "Shopen Anime Radio",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://s97.radiolize.com:8040/radio.mp3",
+      "homepage": "https://shopen.pk/",
+      "codec": "AAC",
+      "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "ef58b117-6681-46f8-989f-fca63f34ed89",
+      "name": "AK radio Trarkhal",
+      "city": "Pakistan",
+      "genre": "❤️",
+      "stream": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
+      "homepage": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
