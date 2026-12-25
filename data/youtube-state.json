@@ -1,6 +1,6 @@
 {
   "quotaDay": "2026-12-24",
-  "dailySearches": 16,
+  "dailySearches": 24,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -85,7 +85,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/nzE6TeRnstM/hqdefault.jpg",
-        "checkedAt": "2026-12-19T20:50:15.030892+00:00"
+        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
       },
       {
         "id": "bCe2W5uakAY",
@@ -101,7 +101,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/bCe2W5uakAY/hqdefault.jpg",
-        "checkedAt": "2026-12-19T20:50:15.030892+00:00"
+        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
       },
       {
         "id": "ym_DGbtvNNQ",
@@ -117,7 +117,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ym_DGbtvNNQ/hqdefault.jpg",
-        "checkedAt": "2026-12-19T20:50:15.030892+00:00"
+        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
       }
     ],
     "hum-ek-jhooti-kahani": [
@@ -135,7 +135,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/dhJj0oDY58w/hqdefault.jpg",
-        "checkedAt": "2026-12-19T20:50:15.030892+00:00"
+        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
       }
     ],
     "hum-leader": [
@@ -29857,7 +29857,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/LDu-XHAWJM4/hqdefault.jpg",
-        "checkedAt": "2026-12-19T20:50:15.030892+00:00"
+        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
       },
       {
         "id": "Gud4kMK5WrM",
@@ -29947,6 +29947,6 @@
       }
     ]
   },
-  "cursor": 31,
+  "cursor": 35,
   "apiValidated": true
 }
