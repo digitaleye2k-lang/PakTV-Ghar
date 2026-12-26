@@ -1,12 +1,36 @@
 {
-  "hum-hurmat": {
+  "hum-aangan": {
     "episodes": [
       {
-        "id": "kn1TTT1gBGE",
-        "title": "Hurmat - Episode 24 [ENG SUB] - 22nd Dec 2026 - [ Dananeer Mobeen & Shahveer Jafry ] - HUM TV",
+        "title": "Aangan - Episode 25 - [Eng Sub] 25th Dec 2026 [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
+        "episode": 25,
+        "id": "PQyvricpb5c",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Aangan – Episode 24  Recap | Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain | HUM TV",
         "episode": 24,
-        "date": "2026-12-22",
-        "published": "2026-12-22T16:00:43Z",
+        "id": "0NFnGsMhuxQ",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Aangan - Episode 24 - Flashback [ Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain ]",
+        "episode": 24,
+        "id": "-2phenrK1-I",
+        "source": "HUM TV",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "id": "pKvd92RR0sg",
+        "title": "Aangan - Episode 22 - [Eng Sub] 12th Dec 2026 [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
+        "episode": 22,
+        "date": "2026-12-12",
+        "published": "2026-12-12T16:00:18Z",
         "source": "HUM TV",
         "channelId": "hum",
         "sourceType": "youtube_api",
@@ -14,8 +38,20 @@
         "embeddable": true,
         "availableGB": true,
         "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/kn1TTT1gBGE/hqdefault.jpg",
-        "checkedAt": "2026-12-23T10:21:44.505951+00:00"
+        "thumbnail": "https://i.ytimg.com/vi/pKvd92RR0sg/hqdefault.jpg",
+        "checkedAt": "2026-12-18T05:34:03.775326+00:00"
+      }
+    ]
+  },
+  "arydigital-izzat": {
+    "episodes": [
+      {
+        "title": "Ghar Aaye Mehmaan Ko Aisay Kon Be Izzat Karta Hai | Mera Ghar Ep 36 | ARY Digital",
+        "episode": 36,
+        "id": "YfgSWvqoYHY",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
       }
     ]
   },
@@ -38,25 +74,69 @@
         "checkedAt": "2026-12-23T01:27:47.147869+00:00"
       },
       {
-        "title": "Zamanay Ne Loota Sanam Humko Aisa 💔🎶 Rutba Episode 19 | Talha Chahour | Hiba Bukhari | ARY Digital",
+        "title": "Best Scene | Rutba Episode 19 | Zahid Ahmed | ARY Digital",
         "episode": 19,
-        "id": "5r6F529Hxw4",
+        "id": "LCXRnBgV3Dc",
         "source": "ARY Digital",
         "kind": "youtube",
-        "date": "2026-12-22"
+        "date": "2026-12-25"
       },
       {
-        "title": "Rutba Episode 18 Best Scene | Talha Chahour | Hiba Bukhari | ARY Digital",
-        "episode": 18,
-        "id": "7SsVf2O96Rs",
+        "title": "Rutba Episode 19 Best Scene | Hiba Bukhari | ARY Digital",
+        "episode": 19,
+        "id": "UQSqavRpm7U",
         "source": "ARY Digital",
         "kind": "youtube",
-        "date": "2026-12-22"
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  "arydigital-dar-e-nijaat": {
+    "episodes": [
+      {
+        "title": "Dar-e-Nijaat Episode 41 | 25 December 2026 | Sheheryar Munawar | Dur-e-Fishan | ARY Digital",
+        "episode": 41,
+        "id": "UqoZYcpdoes",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Dar-e-Nijaat Episode 41 | 25 Dec 2026 | Sheheryar Munawar | Dur-e-Fishan |  ENG SUB | ARY Digital",
+        "episode": 41,
+        "id": "4hMTSglNbrQ",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
       }
     ]
   },
   "arydigital-lagan-lagi": {
     "episodes": [
+      {
+        "title": "Lagan Lagi Ep 47 | 25 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 47,
+        "id": "NBubH3vXJM0",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Lagan Lagi Ep 47 | 25 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 47,
+        "id": "mis2SrEDsJA",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Lagan Lagi Episode 46 | Highlights | Saad Qureshi | Hina Chaudhary | Haris Waheed | ARY Digital",
+        "episode": 46,
+        "id": "83CPRFTnUqE",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
       {
         "id": "dYFTJRuii0I",
         "title": "Lagan Lagi Ep 45 | 23 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
@@ -74,6 +154,54 @@
         "checkedAt": "2026-12-24T01:32:20.864548+00:00"
       },
       {
+        "title": "Larki Ki Khatir Khud Bhi Barbad Ho Rahay Ho Aur Humein Bhi Karwaoge | Lagan Lagi Ep 44 | ARY Digital",
+        "episode": 44,
+        "id": "ExGQRNW2wU4",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Lagan Lagi Episode 44 | Best Scene | ARY Digital",
+        "episode": 44,
+        "id": "HyRAMGlvRn4",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Biwi Ke Aatay Hi Bhai Apne Bhai Se Naraz | Lagan Lagi Ep 44 | ARY Digital",
+        "episode": 44,
+        "id": "VbWllt9xai0",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Aakhir Kab Tak Apne Shohar Ka Sahara Le Kar Chupti Rahogi | Lagan Lagi Ep 44 | ARY Digital",
+        "episode": 44,
+        "id": "fnVaD8gBrgA",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Agar Zaviyar Ko Pata Chal Gaya Ke Main Shadi Shuda Thi Tou Kya Hoga!  Lagan Lagi Ep 44 | ARY Digital",
+        "episode": 44,
+        "id": "Tv-PSpjOAWI",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Shadi Se Pehle Ki Haqeeqat Shohar Ko Bata Doon Ya Nahi | Lagan Lagi Ep 44 | ARY Digital",
+        "episode": 44,
+        "id": "ohROib2R54o",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
         "id": "agl5o1AuVCY",
         "title": "Lagan Lagi Ep 44 | 22 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
         "episode": 44,
@@ -88,22 +216,6 @@
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/agl5o1AuVCY/hqdefault.jpg",
         "checkedAt": "2026-12-24T01:32:20.864548+00:00"
-      },
-      {
-        "title": "Haqeeqat Ya Sazish? | Lagan Lagi Episode 43",
-        "episode": 43,
-        "id": "1WAAWtbp_vk",
-        "source": "ARY Digital",
-        "kind": "youtube",
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Lagan Lagi Episode 43 | Best Scene | ARY Digital",
-        "episode": 43,
-        "id": "gIsjH3IL7oU",
-        "source": "ARY Digital",
-        "kind": "youtube",
-        "date": "2026-12-22"
       },
       {
         "id": "Y1QxZcOgmxk",
@@ -251,14 +363,114 @@
       }
     ]
   },
-  "harpalgeo-mohabbat": {
+  "arydigital-jeeto-pakistan": {
     "episodes": [
       {
-        "id": "0w29GOtOjrQ",
-        "title": "Mohabbat Episode 25 [Eng Sub] Feroze Khan - Nawal Saeed | 22nd December 2026 - HAR PAL GEO",
-        "episode": 25,
-        "date": "2026-12-22",
-        "published": "2026-12-22T16:00:19Z",
+        "title": "Jeeto Pakistan | Quaid‑e‑Azam Day Special | Powered by PayPak | Fahad Mustafa | 25 December 2026",
+        "episode": null,
+        "id": "tNh3nFN7hKI",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Please Bike Dedein!🥰 - Jeeto Pakistan | ARY Digital",
+        "episode": null,
+        "id": "2d6lY_D3grs",
+        "source": "ARY Digital",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  "harpalgeo-khafa": {
+    "episodes": [
+      {
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟒 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 42,
+        "id": "R6A7NM55VN4",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟑 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 42,
+        "id": "wu5eJd5weH8",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟐 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 42,
+        "id": "2htdMzugiOw",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟏 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 42,
+        "id": "inJIPJA0BEg",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎4 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 42,
+        "id": "NJ-ByByTXJQ",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 42,
+        "id": "AYSPtjAU_6w",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟐 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 42,
+        "id": "r6xXeg1v6lw",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟏 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 42,
+        "id": "KadwDFNNTQA",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Khafa Episode 42 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 24th Dec 2026 | HAR PAL GEO",
+        "episode": 42,
+        "id": "Rut1a3euGyM",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Recap Khafa Episode 41 - 24th December 2026 - Har Pal Geo",
+        "episode": 41,
+        "id": "FalTD-FH8ww",
+        "source": "Har Pal Geo",
+        "kind": "youtube",
+        "date": "2026-12-24"
+      },
+      {
+        "id": "RZrf0VAqKiw",
+        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 40,
+        "date": "2026-12-17",
+        "published": "2026-12-17T21:30:00Z",
         "source": "Har Pal Geo",
         "channelId": "harpalgeo",
         "sourceType": "youtube_api",
@@ -266,40 +478,52 @@
         "embeddable": true,
         "availableGB": true,
         "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/0w29GOtOjrQ/hqdefault.jpg",
-        "checkedAt": "2026-12-23T07:20:43.509319+00:00"
+        "thumbnail": "https://i.ytimg.com/vi/RZrf0VAqKiw/hqdefault.jpg",
+        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
       },
       {
-        "title": "Mohabbat Episode 24 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟒 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
-        "episode": 24,
-        "id": "2W8qcuONWAA",
+        "id": "4hrWj-AWx0c",
+        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟐 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "episode": 40,
+        "date": "2026-12-17",
+        "published": "2026-12-17T20:30:20Z",
         "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
         "kind": "youtube",
-        "date": "2026-12-22"
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/4hrWj-AWx0c/hqdefault.jpg",
+        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
       },
       {
-        "title": "Mohabbat Episode 24 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟑 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
-        "episode": 24,
-        "id": "5mlExePZNUg",
+        "id": "2O_qmHLn5HY",
+        "title": "Khafa Episode 40 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 17th Dec 2026 | HAR PAL GEO",
+        "episode": 40,
+        "date": "2026-12-17",
+        "published": "2026-12-17T16:00:25Z",
         "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
         "kind": "youtube",
-        "date": "2026-12-22"
-      },
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/2O_qmHLn5HY/hqdefault.jpg",
+        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
+      }
+    ]
+  },
+  "arydigital-bulbulay": {
+    "episodes": [
       {
-        "title": "Mohabbat Episode 24 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟐 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
-        "episode": 24,
-        "id": "ImtnCXHIq9U",
-        "source": "Har Pal Geo",
+        "title": "Khoobsurat Ke Papa Bane Bache Ban Gaye! 🤣 | Momo | Non Stop Comedy | Bulbulay",
+        "episode": null,
+        "id": "ggPUhL1XPps",
+        "source": "ARY Digital",
         "kind": "youtube",
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Mohabbat Episode 24 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟏 | Feroze Khan - Saniya Shamshad - Nawal Saeed | HAR PAL GEO",
-        "episode": 24,
-        "id": "I7dQCWSeylc",
-        "source": "Har Pal Geo",
-        "kind": "youtube",
-        "date": "2026-12-22"
+        "date": "2026-12-25"
       }
     ]
   },
@@ -4554,6 +4778,22 @@
   "arydigital-burns-road-kay-romeo-juliet": {
     "episodes": [
       {
+        "id": "_Q3nf2ySFrU",
+        "title": "Burns Road Kay Romeo Juliet | EP 29 (Eng Sub) | Iqra Aziz | Hamza Sohail | 3 June 2024 | ARY Digital",
+        "episode": 29,
+        "date": "2024-06-03",
+        "published": "2024-06-03T16:00:29Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/_Q3nf2ySFrU/hqdefault.jpg",
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
+      },
+      {
         "id": "9ZVt4ASxYIA",
         "title": "Burns Road Kay Romeo Juliet | EP 27 (Eng Sub) | Iqra Aziz | Hamza Sohail | 27 May 2024 | ARY Digital",
         "episode": 27,
@@ -4567,7 +4807,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/9ZVt4ASxYIA/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "EGZzVbYwUjA",
@@ -4583,7 +4823,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/EGZzVbYwUjA/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "5NvMmTpi9kU",
@@ -4599,7 +4839,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/5NvMmTpi9kU/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
+      },
+      {
+        "id": "DKUs9uFdM9o",
+        "title": "Burns Road Kay Romeo Juliet | EP 24 (Eng Sub )| Iqra Aziz | Hamza Sohail | 14 May 2024 | ARY Digital",
+        "episode": 24,
+        "date": "2024-05-14",
+        "published": "2024-05-14T16:00:10Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/DKUs9uFdM9o/hqdefault.jpg",
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "5pvgvtyntLY",
@@ -4615,7 +4871,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/5pvgvtyntLY/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "smG7P1NxyS0",
@@ -4631,7 +4887,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/smG7P1NxyS0/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "7UtzZSBeBdA",
@@ -4647,7 +4903,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7UtzZSBeBdA/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "gty3khrXtfo",
@@ -4679,7 +4935,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/deopu9eJcac/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "LB1jhGHgN_M",
@@ -4727,7 +4983,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/EwVirm0i_PI/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "F0qgKgEgE58",
@@ -4743,7 +4999,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/F0qgKgEgE58/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "SVpDueMLzLM",
@@ -4759,7 +5015,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/SVpDueMLzLM/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "nQJKQKQUt6g",
@@ -4807,7 +5063,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/hI8lgKxpVNQ/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "Ir6DQZDBuw0",
@@ -4823,7 +5079,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Ir6DQZDBuw0/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "VHgdcoRpjxY",
@@ -4839,7 +5095,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/VHgdcoRpjxY/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "LlYAlAH3g3E",
@@ -4855,7 +5111,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/LlYAlAH3g3E/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "u4vlnY_Z4Ng",
@@ -4871,7 +5127,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/u4vlnY_Z4Ng/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "rkzo00t3-Ls",
@@ -4887,7 +5143,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/rkzo00t3-Ls/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "XnLuBZuvoRQ",
@@ -4903,7 +5159,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/XnLuBZuvoRQ/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:20:04.037473+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       }
     ]
   },
@@ -4923,7 +5179,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/odqVRUxKkr8/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "F5YynfX9PjU",
@@ -4955,7 +5211,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xqyJuzcvgg4/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "QSOf8Wr_KIE",
@@ -4971,7 +5227,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/QSOf8Wr_KIE/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "ZoFlrSjAAIU",
@@ -4987,7 +5243,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ZoFlrSjAAIU/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "UMYmHLHb3kA",
@@ -5003,7 +5259,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UMYmHLHb3kA/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "a0rcZCg6oI0",
@@ -5035,7 +5291,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/sPBSFpqpI08/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "qG2NYdW_He8",
@@ -5051,7 +5307,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/qG2NYdW_He8/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "j3DYokYJEOQ",
@@ -5067,7 +5323,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/j3DYokYJEOQ/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "Vlk07V8Zf6I",
@@ -5099,7 +5355,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/3JOrPxwujD0/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "mnxhJ1udfAs",
@@ -5131,7 +5387,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/5LKp39SGcao/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "Ug3-9mYles0",
@@ -5147,7 +5403,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Ug3-9mYles0/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "PN_OcjyMcv4",
@@ -5163,7 +5419,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/PN_OcjyMcv4/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "yndv65aKsTw",
@@ -5195,7 +5451,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/lw15bd4FZqQ/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "UB5jefcb0aI",
@@ -5211,7 +5467,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UB5jefcb0aI/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "8362DhGSURw",
@@ -5227,7 +5483,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8362DhGSURw/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "sfP1XDQgg0w",
@@ -5243,7 +5499,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/sfP1XDQgg0w/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "kKSIap5t7hs",
@@ -5259,7 +5515,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kKSIap5t7hs/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "2EPUIr827Q8",
@@ -5275,7 +5531,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/2EPUIr827Q8/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "0t9y0PGO4mg",
@@ -5291,7 +5547,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0t9y0PGO4mg/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "GKV7Vg3Uvdg",
@@ -5307,7 +5563,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GKV7Vg3Uvdg/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
+      },
+      {
+        "id": "XUiGwAsyrL0",
+        "title": "Do Bol Episode 3 | Affan Waheed | Hira Salman | English Subtitle | ARY Digital",
+        "episode": 3,
+        "date": "2019-03-12",
+        "published": "2019-03-12T17:00:07Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/XUiGwAsyrL0/hqdefault.jpg",
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "aK3Rw6f8T2s",
@@ -5323,7 +5595,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/aK3Rw6f8T2s/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "u2fX8j_hb4Q",
@@ -5339,7 +5611,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/u2fX8j_hb4Q/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       }
     ]
   },
@@ -10579,7 +10851,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/X3BWyyHFaVo/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "pHCAqniAe1A",
@@ -10595,7 +10867,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/pHCAqniAe1A/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "UHFE9l2ShrQ",
@@ -10611,7 +10883,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UHFE9l2ShrQ/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "qUYSZh9QiYM",
@@ -10627,7 +10899,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/qUYSZh9QiYM/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "7AKHDCCeGyQ",
@@ -10643,7 +10915,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7AKHDCCeGyQ/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "XRLdpIh4nIU",
@@ -10659,7 +10931,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/XRLdpIh4nIU/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "vq4Hy2-vpTk",
@@ -10691,7 +10963,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/2dEScKx1qUk/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "t8B3Fgttb8g",
@@ -10707,7 +10979,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/t8B3Fgttb8g/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "_FfIcdN0xnI",
@@ -10723,7 +10995,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/_FfIcdN0xnI/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "mC6E_5Hy-OM",
@@ -10739,7 +11011,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/mC6E_5Hy-OM/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "DLjpVHVSGQ0",
@@ -10755,7 +11027,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/DLjpVHVSGQ0/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "BnJ7Pql1F3g",
@@ -10771,7 +11043,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/BnJ7Pql1F3g/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "KVJxgO5KZQo",
@@ -10787,7 +11059,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/KVJxgO5KZQo/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "H834e1Esyns",
@@ -10803,7 +11075,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/H834e1Esyns/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "ShhunaBUN7o",
@@ -10819,7 +11091,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ShhunaBUN7o/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "Zn04on4Wmew",
@@ -10835,7 +11107,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Zn04on4Wmew/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "316XLxZumb0",
@@ -10851,7 +11123,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/316XLxZumb0/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "fu0p4Aj0wpE",
@@ -10867,7 +11139,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/fu0p4Aj0wpE/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "n-4M9lxXnHI",
@@ -10883,7 +11155,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/n-4M9lxXnHI/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "04cRqs0iom0",
@@ -10899,7 +11171,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/04cRqs0iom0/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "cKbwsm-kFV0",
@@ -10915,7 +11187,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/cKbwsm-kFV0/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "54unvUp4Fp8",
@@ -10931,7 +11203,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/54unvUp4Fp8/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "lLx-9xLqmTk",
@@ -10947,7 +11219,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/lLx-9xLqmTk/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "YmzGksbiPL8",
@@ -10963,7 +11235,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/YmzGksbiPL8/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       },
       {
         "id": "8x76tRGYMaY",
@@ -10995,7 +11267,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wleg4Az3p80/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:27:30.548844+00:00"
+        "checkedAt": "2026-12-26T10:14:45.784864+00:00"
       }
     ]
   },
@@ -29667,58 +29939,6 @@
       }
     ]
   },
-  "harpalgeo-khafa": {
-    "episodes": [
-      {
-        "id": "RZrf0VAqKiw",
-        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
-        "episode": 40,
-        "date": "2026-12-17",
-        "published": "2026-12-17T21:30:00Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/RZrf0VAqKiw/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
-      },
-      {
-        "id": "4hrWj-AWx0c",
-        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟐 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
-        "episode": 40,
-        "date": "2026-12-17",
-        "published": "2026-12-17T20:30:20Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/4hrWj-AWx0c/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
-      },
-      {
-        "id": "2O_qmHLn5HY",
-        "title": "Khafa Episode 40 [Eng Sub] Mikaal Zulfiqar - Hira Mani - Saif Ali Khan | 17th Dec 2026 | HAR PAL GEO",
-        "episode": 40,
-        "date": "2026-12-17",
-        "published": "2026-12-17T16:00:25Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/2O_qmHLn5HY/hqdefault.jpg",
-        "checkedAt": "2026-12-17T22:13:45.868342+00:00"
-      }
-    ]
-  },
   "harpalgeo-uswa": {
     "episodes": [
       {
@@ -29752,26 +29972,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/93v_9OBOUwM/hqdefault.jpg",
         "checkedAt": "2026-12-23T07:20:43.509319+00:00"
-      }
-    ]
-  },
-  "hum-aangan": {
-    "episodes": [
-      {
-        "id": "pKvd92RR0sg",
-        "title": "Aangan - Episode 22 - [Eng Sub] 12th Dec 2026 [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
-        "episode": 22,
-        "date": "2026-12-12",
-        "published": "2026-12-12T16:00:18Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/pKvd92RR0sg/hqdefault.jpg",
-        "checkedAt": "2026-12-18T05:34:03.775326+00:00"
       }
     ]
   },
@@ -30172,6 +30372,46 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GLVCe0bFBXw/hqdefault.jpg",
         "checkedAt": "2026-12-19T20:50:15.030892+00:00"
+      }
+    ]
+  },
+  "harpalgeo-mohabbat": {
+    "episodes": [
+      {
+        "id": "0w29GOtOjrQ",
+        "title": "Mohabbat Episode 25 [Eng Sub] Feroze Khan - Nawal Saeed | 22nd December 2026 - HAR PAL GEO",
+        "episode": 25,
+        "date": "2026-12-22",
+        "published": "2026-12-22T16:00:19Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/0w29GOtOjrQ/hqdefault.jpg",
+        "checkedAt": "2026-12-23T07:20:43.509319+00:00"
+      }
+    ]
+  },
+  "hum-hurmat": {
+    "episodes": [
+      {
+        "id": "kn1TTT1gBGE",
+        "title": "Hurmat - Episode 24 [ENG SUB] - 22nd Dec 2026 - [ Dananeer Mobeen & Shahveer Jafry ] - HUM TV",
+        "episode": 24,
+        "date": "2026-12-22",
+        "published": "2026-12-22T16:00:43Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/kn1TTT1gBGE/hqdefault.jpg",
+        "checkedAt": "2026-12-23T10:21:44.505951+00:00"
       }
     ]
   }

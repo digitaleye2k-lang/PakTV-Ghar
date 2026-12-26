@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:18:02.129526+05:00",
+  "generatedAt": "2026-12-26T15:15:18.665713+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,6 +17,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 25,
+        "time": "16:30",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-26"
       }
     },
     "harpalgeo-nashtar": {
@@ -83,6 +90,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 42,
+        "time": "00:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-26"
       }
     },
     "hum-aangan": {
@@ -822,10 +836,10 @@
       "poster": "https://arydigital.tv/_next/image/?url=https%3A%2F%2Fbackend.arydigital.tv%2Fuploads%2FPoster_Image_280x400_With_Logo_1759165805729_b60d4a7eb8.webp&w=1920&q=75",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 27,
-        "id": "9ZVt4ASxYIA",
-        "title": "Burns Road Kay Romeo Juliet | EP 27 (Eng Sub) | Iqra Aziz | Hamza Sohail | 27 May 2024 | ARY Digital",
-        "date": "2024-05-27",
+        "number": 29,
+        "id": "_Q3nf2ySFrU",
+        "title": "Burns Road Kay Romeo Juliet | EP 29 (Eng Sub) | Iqra Aziz | Hamza Sohail | 3 June 2024 | ARY Digital",
+        "date": "2024-06-03",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
