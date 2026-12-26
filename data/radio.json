@@ -1,19 +1,8 @@
 {
-  "updatedAt": "2026-12-26T17:43:55.962067Z",
+  "updatedAt": "2026-12-26T22:00:00.793787Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
-    {
-      "id": "34cdd9d2-fba9-4a1e-a0d0-35d70252d349",
-      "name": "Radio Pakistan Lahore News and Current Affair AM 1332 KHZ",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
     {
       "id": "7423d8e7-7da9-4e0c-bc66-32e2f22830ef",
       "name": "Radio Pakistan World Service",
@@ -26,12 +15,34 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "34cdd9d2-fba9-4a1e-a0d0-35d70252d349",
+      "name": "Radio Pakistan Lahore News and Current Affair AM 1332 KHZ",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
       "name": "Radio Pakistan Lahore",
       "city": "Pakistan",
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
       "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "755d2c71-1bdd-45b0-a526-02f0e4754af5",
+      "name": "Radio Pakistan Islamabad",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7003/stream",
+      "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
@@ -65,17 +76,6 @@
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
       "homepage": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "755d2c71-1bdd-45b0-a526-02f0e4754af5",
-      "name": "Radio Pakistan Islamabad",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7003/stream",
-      "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
@@ -180,6 +180,28 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "063ba485-300c-4625-aaa0-81c5e1091ec7",
+      "name": "FM 101 Islamabad",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7008/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "ea24a46f-5bb4-4d28-9a72-c2145981a741",
+      "name": "Radio Pakistan Quetta MW",
+      "city": "Balochistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8060/relay",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 64,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "99b56c5c-edbe-4e87-b64b-849227848cae",
       "name": "FM 93 Multan",
       "city": "Punjab",
@@ -221,28 +243,6 @@
       "homepage": "https://www.radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 192,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "063ba485-300c-4625-aaa0-81c5e1091ec7",
-      "name": "FM 101 Islamabad",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7008/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "ea24a46f-5bb4-4d28-9a72-c2145981a741",
-      "name": "Radio Pakistan Quetta MW",
-      "city": "Balochistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8060/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 64,
       "source": "Radio Browser (community directory)"
     },
     {
