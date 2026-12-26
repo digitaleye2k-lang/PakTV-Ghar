@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:48:29.242297+05:00",
+  "generatedAt": "2026-12-26T06:18:02.129526+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,13 +17,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 25,
-        "time": "04:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-25"
       }
     },
     "harpalgeo-nashtar": {
@@ -82,31 +75,24 @@
       "latestPublisherLabel": "Highest full episode listed on broadcaster website",
       "latestPublisherSource": "https://harpalgeo.tv/program/Khafa",
       "latestUpload": {
-        "number": 40,
-        "id": "RZrf0VAqKiw",
-        "title": "Khafa Episode 40 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎𝟑 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
-        "date": "2026-12-17",
+        "number": 42,
+        "id": "R6A7NM55VN4",
+        "title": "Khafa Episode 42 | 𝐁𝐞𝐬𝐭 𝐒𝐜𝐞𝐧𝐞 𝟎𝟒 | Mikaal Zulfiqar - Hira Mani - Ayesha Rajpoot | HAR PAL GEO",
+        "date": "2026-12-25",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 42,
-        "time": "01:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-25"
       }
     },
     "hum-aangan": {
       "poster": "https://humenglish341f88e60e.blob.core.windows.net/humenglish/Hum_Tv/uploads/2026/09/Aangan-500.jpg.jpg",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 24,
-        "id": "TmpbTyo_XR0",
-        "title": "Aangan - Episode 24 - [Eng Sub] 19th Dec 2026 [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
-        "date": "2026-12-19",
+        "number": 25,
+        "id": "PQyvricpb5c",
+        "title": "Aangan - Episode 25 - [Eng Sub] 25th Dec 2026 [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
+        "date": "2026-12-25",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
@@ -214,10 +200,10 @@
       "latestPublisherLabel": "Highest episode listed on broadcaster website",
       "latestPublisherSource": "https://arydigital.tv/drama/izzat/",
       "latestUpload": {
-        "number": 57,
-        "id": "qCnMYXhclVA",
-        "title": "Ab Main Aapki Dost Nahi Ban Sakti | Izzat Episode 57 | ARY Digital",
-        "date": "2026-11-19",
+        "number": 36,
+        "id": "YfgSWvqoYHY",
+        "title": "Ghar Aaye Mehmaan Ko Aisay Kon Be Izzat Karta Hai | Mera Ghar Ep 36 | ARY Digital",
+        "date": "2026-12-25",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
@@ -336,13 +322,13 @@
       "poster": "https://arydigital.tv/_next/image/?url=https%3A%2F%2Fbackend.arydigital.tv%2Fuploads%2FPoster_Image_280x400_With_Logo_1791124391063_c79ece2290.webp&w=1920&q=75",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 45,
-        "id": "dYFTJRuii0I",
-        "title": "Lagan Lagi Ep 45 | 23 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "date": "2026-12-23",
+        "number": 47,
+        "id": "NBubH3vXJM0",
+        "title": "Lagan Lagi Ep 47 | 25 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "date": "2026-12-25",
         "source": "Official YouTube upload",
-        "availableGB": true,
-        "availablePK": false,
+        "availableGB": false,
+        "availablePK": true,
         "embeddable": true
       }
     },
@@ -821,10 +807,10 @@
       "poster": "https://arydigital.tv/_next/image/?url=https%3A%2F%2Fbackend.arydigital.tv%2Fuploads%2FPoster_Image_280x400_With_Logo_1763828758001_fa8db033a4.webp&w=1920&q=75",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 35,
-        "id": "Bcony6DQans",
-        "title": "Bismil Episode 35 | Digitally Presented by Vince Care | 18 Dec 2024 (English Subtitles)| ARY Digital",
-        "date": "2024-12-18",
+        "number": 36,
+        "id": "UaRB_9jVzMo",
+        "title": "Bismil Episode 36 | Digitally Presented by Vince Care | 19 Dec 2024 (English Sub) | ARY Digital",
+        "date": "2024-12-19",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
@@ -1715,10 +1701,10 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-yaqeen-ka-safar": {
-      "lastAttempt": "2026-12-19T05:38:52.247084+05:00"
+      "lastAttempt": "2026-12-26T06:18:02.129233+05:00"
     },
     "hum-zindagi-gulzar-hai": {
-      "lastAttempt": "2026-12-19T05:38:52.247391+05:00",
+      "lastAttempt": "2026-12-26T06:18:02.129355+05:00",
       "latestUpload": {
         "number": 26,
         "id": "6ldpYcSAxOg",

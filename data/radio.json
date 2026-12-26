@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:48:30.173180Z",
+  "updatedAt": "2026-12-26T01:18:02.915497Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -37,33 +37,11 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
-      "name": "Radio Pakistan Lahore",
-      "city": "Pakistan",
-      "genre": "🌀",
-      "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
-      "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
       "name": "FM 93 Rawalpindi",
       "city": "Punjab",
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:8036/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "35e8c983-748e-4e46-b079-493083b2309d",
-      "name": "FM 93 Karachi",
-      "city": "Sindh",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7022/stream",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
@@ -81,14 +59,14 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "c46c844f-7fb2-4201-9cf0-55c4cfe23a79",
-      "name": "Mera FM 107.4 Lahore",
+      "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
+      "name": "Radio Pakistan Lahore",
       "city": "Pakistan",
       "genre": "Pakistani radio",
-      "stream": "https://samaalhr107-itelservices.radioca.st/stream",
-      "homepage": "https://www.merafm.com/radio-stations/",
+      "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
+      "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
       "codec": "MP3",
-      "bitrate": 64,
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -100,6 +78,28 @@
       "homepage": "https://www.1062.fm/",
       "codec": "MP3",
       "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "35e8c983-748e-4e46-b079-493083b2309d",
+      "name": "FM 93 Karachi",
+      "city": "Sindh",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7022/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "c46c844f-7fb2-4201-9cf0-55c4cfe23a79",
+      "name": "Mera FM 107.4 Lahore",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://samaalhr107-itelservices.radioca.st/stream",
+      "homepage": "https://www.merafm.com/radio-stations/",
+      "codec": "MP3",
+      "bitrate": 64,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -191,6 +191,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "063ba485-300c-4625-aaa0-81c5e1091ec7",
+      "name": "FM 101 Islamabad",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7008/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "ef58b117-6681-46f8-989f-fca63f34ed89",
       "name": "AK radio Trarkhal",
       "city": "Pakistan",
@@ -254,17 +265,6 @@
       "homepage": "https://www.radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 192,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "05a993a1-3718-434a-9f16-39b05810701e",
-      "name": "Universal Health Radio (اردو)",
-      "city": "Pakistan",
-      "genre": "cdc,education,fda,health,news,public health,urdu,who",
-      "stream": "https://radio.universalhealthradio.org/uhr-ur.mp3",
-      "homepage": "https://universalhealthradio.org/",
-      "codec": "MP3",
-      "bitrate": 0,
       "source": "Radio Browser (community directory)"
     },
     {
