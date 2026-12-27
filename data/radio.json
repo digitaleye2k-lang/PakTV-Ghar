@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:33:53.750247Z",
+  "updatedAt": "2026-12-27T19:51:52.433758Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -92,6 +92,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
+      "name": "FM 93 Rawalpindi",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
       "name": "Hum FM 106.2",
       "city": "Sindh",
@@ -122,17 +133,6 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
-      "name": "FM 93 Rawalpindi",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {

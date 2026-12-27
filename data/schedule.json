@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-27",
-  "weekday": "Sunday",
+  "date": "2026-12-28",
+  "weekday": "Monday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-27T18:33:49.028661+05:00",
+  "generatedAt": "2026-12-28T00:51:47.102129+05:00",
   "items": [
     {
       "name": "Mohabbat",
@@ -19,7 +19,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "01:00",
-      "episode": 6,
+      "episode": 8,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -29,7 +29,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "02:00",
-      "episode": 7,
+      "episode": 9,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -39,17 +39,17 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "03:00",
-      "episode": 35,
+      "episode": 36,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Khafa",
-      "showId": "harpalgeo-khafa",
+      "name": "Mohabbat",
+      "showId": "harpalgeo-mohabbat",
       "channel": "Har Pal Geo",
       "time": "04:00",
-      "episode": 42,
+      "episode": 25,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -69,7 +69,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "06:00",
-      "episode": 6,
+      "episode": 8,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -79,7 +79,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "07:00",
-      "episode": 7,
+      "episode": 9,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -89,7 +89,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "08:00",
-      "episode": 35,
+      "episode": 36,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -115,11 +115,11 @@
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Mohabbat",
-      "showId": "harpalgeo-mohabbat",
+      "name": "Khafa",
+      "showId": "harpalgeo-khafa",
       "channel": "Har Pal Geo",
       "time": "11:00",
-      "episode": 25,
+      "episode": 42,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -129,7 +129,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "12:00",
-      "episode": 34,
+      "episode": 35,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -139,7 +139,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "13:00",
-      "episode": 35,
+      "episode": 36,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -149,7 +149,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "14:00",
-      "episode": 6,
+      "episode": 8,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -159,17 +159,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "15:00",
-      "episode": 7,
-      "repeat": null,
-      "sourceUrl": "https://harpalgeo.tv/schedule",
-      "sourceLabel": "Official broadcaster"
-    },
-    {
-      "name": "Khafa",
-      "showId": "harpalgeo-khafa",
-      "channel": "Har Pal Geo",
-      "time": "16:00",
-      "episode": 42,
+      "episode": 9,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -178,7 +168,7 @@
       "name": "Mohabbat",
       "showId": "harpalgeo-mohabbat",
       "channel": "Har Pal Geo",
-      "time": "17:00",
+      "time": "16:00",
       "episode": 24,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
@@ -188,8 +178,18 @@
       "name": "Mohabbat",
       "showId": "harpalgeo-mohabbat",
       "channel": "Har Pal Geo",
-      "time": "17:30",
+      "time": "16:30",
       "episode": 25,
+      "repeat": null,
+      "sourceUrl": "https://harpalgeo.tv/schedule",
+      "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Khafa",
+      "showId": "harpalgeo-khafa",
+      "channel": "Har Pal Geo",
+      "time": "17:30",
+      "episode": 42,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -199,7 +199,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "18:30",
-      "episode": 35,
+      "episode": 36,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -211,7 +211,7 @@
       "time": "19:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-27",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-28",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
@@ -229,14 +229,14 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "19:00",
-      "episode": 36,
+      "episode": 37,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Mohabbat Mukhtasir",
-      "showId": "hum-mohabbat-mukhtasir",
+      "name": "Hurmat",
+      "showId": "hum-hurmat",
       "channel": "HUM TV",
       "time": "20:00",
       "episode": null,
@@ -245,31 +245,21 @@
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Dil Darwaish",
-      "showId": null,
+      "name": "Mohabbat",
+      "showId": "harpalgeo-mohabbat",
       "channel": "Har Pal Geo",
       "time": "20:00",
-      "episode": 8,
+      "episode": 26,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Zehar-e-Mohabbat",
-      "showId": "hum-zehar-e-mohabbat",
-      "channel": "HUM TV",
-      "time": "21:00",
-      "episode": null,
-      "repeat": null,
-      "sourceUrl": "https://hum.tv/",
-      "sourceLabel": "Official broadcaster"
-    },
-    {
       "name": "Dil Darwaish",
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "21:00",
-      "episode": 9,
+      "episode": 10,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
@@ -281,7 +271,7 @@
       "time": "22:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-27",
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-28",
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
@@ -299,7 +289,7 @@
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "23:00",
-      "episode": 26,
+      "episode": 27,
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"

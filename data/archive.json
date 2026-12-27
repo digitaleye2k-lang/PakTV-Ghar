@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T13:33:31.035034+00:00",
+  "generatedAt": "2026-12-27T19:51:40.666875+00:00",
   "dateTimezone": "UTC",
-  "cursor": 73,
-  "musicCursor": 6,
+  "cursor": 78,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -190,7 +190,7 @@
       "uploadsId": "UUc1BSASBDsE_XYOTxD9SNmA",
       "handle": "IjazAnsariFoodSecrets",
       "checkedAt": "2026-10-12T17:34:39.493333+00:00",
-      "lastFetchedAt": "2026-12-23T07:20:47.364353+00:00"
+      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
     },
     "greentv": {
       "youtubeId": "UCF2ltLX1dnPa6-L1paPaMzw",
@@ -400,28 +400,28 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-26T21:59:45.900783+00:00"
+      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2026-12-26T21:59:45.900783+00:00"
+      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-26T21:59:45.900783+00:00"
+      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-26T21:59:45.900783+00:00"
+      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
@@ -442,14 +442,14 @@
       "uploadsId": "UUVBXum_ntfgHgHCOYtGOmEw",
       "handle": "ZaidAliTVlogs",
       "checkedAt": "2026-12-20T00:47:14.825365+00:00",
-      "lastFetchedAt": "2026-12-23T07:20:47.364353+00:00"
+      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
     },
     "shamidrees": {
       "youtubeId": "UCmnt4lY5v9EQDWWE89OXrhQ",
       "uploadsId": "UUmnt4lY5v9EQDWWE89OXrhQ",
       "handle": "shamidrees",
       "checkedAt": "2026-12-20T00:47:14.825365+00:00",
-      "lastFetchedAt": "2026-12-23T07:20:47.364353+00:00"
+      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
     },
     "shamvlogs": {
       "youtubeId": "UC7qaNVPckYkv499IUZC8xQw",
@@ -3142,6 +3142,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/0KIqnX8Raw8/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "XlKnm7y5Fwc",
+      "title": "Pulao Recipe By ijaz Ansari | Khushoo Pulao Recipe | Matar Pulao Recipe | Veg Pulao |",
+      "channel": "Ijaz Ansari Food Secrets",
+      "channelId": "ijazfood",
+      "youtubeChannelId": "UCc1BSASBDsE_XYOTxD9SNmA",
+      "category": "vloggers",
+      "genre": "Food & recipes",
+      "date": "2026-12-26",
+      "published": "2026-12-26T02:20:07Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 486,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/XlKnm7y5Fwc/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -15994,6 +16012,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/YEZ-dnKD3ns/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "c1yQvjxF2vc",
+      "title": "Gajar ki Chai Recipe By ijaz Ansari | Gajar Ka Milk Recipe | Gajar Desserts Recipe |",
+      "channel": "Ijaz Ansari Food Secrets",
+      "channelId": "ijazfood",
+      "youtubeChannelId": "UCc1BSASBDsE_XYOTxD9SNmA",
+      "category": "vloggers",
+      "genre": "Food & recipes",
+      "date": "2026-12-24",
+      "published": "2026-12-24T02:00:35Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 295,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/c1yQvjxF2vc/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -66523,42 +66559,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "3yBOT5Po2tA",
-      "title": "Dunya me jannat chahiye..| Biwi achi honi chahiye | Khabarnaak With Aftab Iqbal",
-      "channel": "Geo Classics",
-      "channelId": "geoclassics",
-      "youtubeChannelId": "UCLUfX9--VscMEKnIE6thhbg",
-      "category": "comedy",
-      "genre": "Comedy & satire",
-      "date": "2026-12-01",
-      "published": "2026-12-01T16:30:35Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 650,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/3yBOT5Po2tA/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "3mlAw2Uh-r4",
-      "title": "Nighat Hee Kyun Ammara ko Bhi Jahez Main Gari Dena | Humayoun Ashraf | Sumaiyya Bukhsh | Madaar",
-      "channel": "Green Entertainment",
-      "channelId": "greentv",
-      "youtubeChannelId": "UCF2ltLX1dnPa6-L1paPaMzw",
-      "category": "dramas",
-      "genre": "Dramas",
-      "date": "2026-12-01",
-      "published": "2026-12-01T16:30:15Z",
-      "description": "Madaar | Humayoun Ashraf - Sumaiyya Bukhsh | Green TV Entertainment After the father’s death, Sammar takes on responsibility for his family includes his mother, brothers and sisters, using his growing IT business to support them. But generosity turns into pressure, as relatives grow increasingly dependent and entitled. Amid the chaos, Sammar meets Zoya, an independent, guarded young woman who’s",
-      "durationSeconds": 111,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/3mlAw2Uh-r4/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "Ponou7WNKlk",
       "title": "Diwanay Dil | Studio Version",
       "channel": "Coke Studio Pakistan",
@@ -66647,6 +66647,24 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/4bg-9aCopPU/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "Pxu_ijWWgO8",
+      "title": "PEHLI SI MUHABBAT - FULL MOVIE | SHEHERYAR MUNAWAR | MAYA ALI | ARY FILMS",
+      "channel": "ARY Films",
+      "channelId": "aryfilms",
+      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
+      "category": "movies",
+      "genre": "Pakistani films & TV movies",
+      "date": "2026-11-15",
+      "published": "2026-11-15T15:00:20Z",
+      "description": "PEHLI SI MUHABBAT - FULL MOVIE | SHEHERYAR MUNAWAR | MAYA ALI | 14 Nov 2026 | ARY FILMS Pehli Si Muhabbat will give you a chance to dive into a world full of love, hate and intense emotions as the story revolves around a young guy who is madly in love with a girl to whom love is supreme and family is superior.",
+      "durationSeconds": 8862,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/Pxu_ijWWgO8/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "L1O-Gfahrrw",
@@ -66899,24 +66917,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/mSX94FytWis/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "SnkHNxB9XPw",
-      "title": "GERNAIL SINGH (1987) | SUPERHIT PAKISTANI PUNJABI MOVIE | FULL FILM",
-      "channel": "LollywoodCinema",
-      "channelId": "lollywoodcinema",
-      "youtubeChannelId": "UCMlGWm_woMhMcVYhJu8zsvA",
-      "category": "movies",
-      "genre": "Classic Pakistani Movies",
-      "date": "2026-10-09",
-      "published": "2026-10-09T14:00:08Z",
-      "description": "Gernail Singh (1987) ek classic Pakistani Punjabi action film hai, jismein legendary Sultan Rahi ke saath Anjuman, Mustafa Qureshi, Chakori, Kaifee aur Nanha jaise popular artists nazar aate hain. Film 1947 ke Partition ke background mein bravery, sacrifice, conflict aur watan se mohabbat ki kahani ko action aur drama ke saath pesh karti hai.Film ka direction Yunus Malik ne kiya tha aur music",
-      "durationSeconds": 7567,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/SnkHNxB9XPw/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "-uRX7UTb0aA",
@@ -67189,24 +67189,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "DGkWcFPRZu4",
-      "title": "ZABATA (1993) Full Movie | Sultan Rahi & Babra Sharif | Classic Pakistani Film",
-      "channel": "MovieboxMovies",
-      "channelId": "movieboxmovies",
-      "youtubeChannelId": "UC8Artr_jqToYkRKjgjhezmw",
-      "category": "movies",
-      "genre": "Classic Pakistani Movies",
-      "date": "2026-09-11",
-      "published": "2026-09-11T14:00:28Z",
-      "description": "Watch Zabata, a classic Pakistani Punjabi action movie packed with powerful emotions, intense action, drama, revenge, and unforgettable moments. The film takes you into a gripping story where courage, loyalty, family honor, and justice come face to face with evil and betrayal.With powerful performances, dramatic twists, thrilling action scenes, and the traditional flavor of Pakistani Punjabi",
-      "durationSeconds": 7763,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/DGkWcFPRZu4/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
-    },
-    {
       "id": "LhnAsHYP010",
       "title": "Dil | Music Video Concept",
       "channel": "Coke Studio Pakistan",
@@ -67241,6 +67223,24 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/FRl5nRdStxk/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "VMhPE9PVeKU",
+      "title": "DIL LAGI - FULL MOVIE | MEHWISH HAYAT | HUMAYUN SAEED | ARY FILMS",
+      "channel": "ARY Films",
+      "channelId": "aryfilms",
+      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
+      "category": "movies",
+      "genre": "Pakistani films & TV movies",
+      "date": "2026-09-06",
+      "published": "2026-09-06T15:00:16Z",
+      "description": "DIL LAGI - FULL MOVIE | MEHWISH HAYAT | HUMAYUN SAEED | ARY FILMS | 5 SEPTEMBER 2026 | ARY FILMS Dil Lagi is a story where love is chasing Lovers and Lovers are chasing Love..",
+      "durationSeconds": 8721,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/VMhPE9PVeKU/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "4ZjVJ7xDYHo",
@@ -68537,6 +68537,24 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/Ot-0wmYeHNc/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "db-ee9yNMIg",
+      "title": "MERI ZINDAGI HAI TU - FULL MOVIE | HANIA AAMIR | BILAL ABBAS | ARY FILMS",
+      "channel": "ARY Films",
+      "channelId": "aryfilms",
+      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
+      "category": "movies",
+      "genre": "Pakistani films & TV movies",
+      "date": "2026-05-10",
+      "published": "2026-05-10T16:01:03Z",
+      "description": "MERI ZINDAGI HAI TU - FULL MOVIE | HANIA AAMIR | BILAL ABBAS | 10 MAY 2026 | ARY FILMS Meri Zindagi Hai Tu brings together the most awaited duo, Hania Aamir and Bilal Abbas Khan, in a heartfelt story of love and destiny. Bilal Abbas Khan as Kamyar.",
+      "durationSeconds": 8842,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/db-ee9yNMIg/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "IvZPdew21A4",
@@ -72211,6 +72229,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "bIr7AMOWzzI",
+      "title": "AMANAT - FULL MOVIE | URWA HOCANE | IMRAN ABBAS | ARY FILMS",
+      "channel": "ARY Films",
+      "channelId": "aryfilms",
+      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
+      "category": "movies",
+      "genre": "Pakistani films & TV movies",
+      "date": "2026-01-11",
+      "published": "2026-01-11T15:01:06Z",
+      "description": "AMANAT - FULL MOVIE | URWA HOCANE | IMRAN ABBAS | ARY FILMS Amanat is a story based on values and principles. Zarar is caretaking his friends’ wife upon his request. In the wake of his sudden death, Zarar is left with no choice but to marry her to provide shelter and security. However, Zarar’s love interest, out of revenge, marries his younger brother. Directed By: Shahid Shafaat",
+      "durationSeconds": 9406,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/bIr7AMOWzzI/hqdefault.jpg",
+      "sourceType": "youtube_search_verified_publisher"
+    },
+    {
       "id": "-x_D1J-20S8",
       "title": "Ulfat - SEHER, Abdul Hannan, & Shahmeer Raza Khan (Official Audio)",
       "channel": "Abdul Hannan",
@@ -75269,24 +75305,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/mwm5nU8jlgc/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "dRHQijfLymE",
-      "title": "Phool Mere Gulshan Ka (1974) – Mohammad Ali, Zeba, Waheed Murad, Nisho | Full Pakistani Movie",
-      "channel": "LollywoodCinema",
-      "channelId": "lollywoodcinema",
-      "youtubeChannelId": "UCMlGWm_woMhMcVYhJu8zsvA",
-      "category": "movies",
-      "genre": "Classic Pakistani Movies",
-      "date": "2022-10-06",
-      "published": "2022-10-06T08:00:11Z",
-      "description": "Movie Description/Synopsis : Phool Mere Gulshan Ka is a classic Pakistani romantic drama from 1974, featuring the legendary stars Mohammad Ali, Zeba, Waheed Murad, and Nisho. This timeless film is celebrated for its emotional storytelling, memorable dialogues, and melodious songs that remain popular even today. The movie revolves around love, family values, and emotional conflicts, portraying the",
-      "durationSeconds": 7637,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/dRHQijfLymE/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "dhegiuF1mCw",
@@ -79697,26 +79715,8 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/VQZTTkm89Bo/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "XZV8sKjyv60",
-      "title": "Parchan Shal | Salam Zindagi | Natasha Baig & Faisal Qureshi",
-      "channel": "Natasha Baig",
-      "channelId": "natashabaig",
-      "youtubeChannelId": "UCfoMcYBhl7LM23G6tziMEYw",
-      "category": "music",
-      "genre": "Covers & Sufi",
-      "date": "2017-08-29",
-      "published": "2017-08-29T08:10:42Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 255,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/XZV8sKjyv60/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Siddique Jaan: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; HUM TV Comedy: channel unavailable; Mazaaq Raat: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
