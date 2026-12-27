@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:57:26.406216Z",
+  "updatedAt": "2026-12-27T13:33:53.750247Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -59,6 +59,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
+      "name": "FM 93 Lahore",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "c46c844f-7fb2-4201-9cf0-55c4cfe23a79",
       "name": "Mera FM 107.4 Lahore",
       "city": "Pakistan",
@@ -81,28 +92,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
-      "name": "FM 93 Lahore",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
-      "name": "FM 93 Rawalpindi",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
       "name": "Hum FM 106.2",
       "city": "Sindh",
@@ -114,6 +103,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "36be6e9b-4750-4164-a307-cb7e604f06fe",
+      "name": "Radio Pakistan Hyderabad MW 1008 KHz",
+      "city": "Sindh",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8042/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
       "name": "Radio Pakistan Multan MW",
       "city": "Punjab",
@@ -122,6 +122,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
+      "name": "FM 93 Rawalpindi",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -142,17 +153,6 @@
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4",
       "homepage": "https://www.radio.gov.pk/live-streaming",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "36be6e9b-4750-4164-a307-cb7e604f06fe",
-      "name": "Radio Pakistan Hyderabad MW 1008 KHz",
-      "city": "Sindh",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8042/stream",
-      "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
@@ -246,6 +246,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "ffcdc7e1-089e-4dfb-b11f-c2dcb26ef923",
+      "name": "Love-Islam-Radio",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://stream-52.zeno.fm/f9h69cgbu68uv",
+      "homepage": "https://stream-52.zeno.fm/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "ef58b117-6681-46f8-989f-fca63f34ed89",
       "name": "AK radio Trarkhal",
       "city": "Pakistan",
@@ -254,17 +265,6 @@
       "homepage": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
       "codec": "MP3",
       "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "2b86495f-0dc2-4788-8b46-79c3e4c0e15b",
-      "name": "FunChatCorner Radio",
-      "city": "Pakistan",
-      "genre": "bollywood,desi,hindi,live dj,urdu",
-      "stream": "https://panel.radiochatcorner.com/listen/funchatcorner/radio.mp3",
-      "homepage": "https://funchatcorner.com/",
-      "codec": "MP3",
-      "bitrate": 192,
       "source": "Radio Browser (community directory)"
     },
     {

@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "weekday": "Sunday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-27T10:57:21.647459+05:00",
+  "generatedAt": "2026-12-27T18:33:49.028661+05:00",
   "items": [
     {
       "name": "Mohabbat",
@@ -233,16 +233,6 @@
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
-    },
-    {
-      "name": "Dar-e-Nijaat",
-      "showId": "arydigital-dar-e-nijaat",
-      "channel": "ARY Digital",
-      "time": "20:00",
-      "episode": null,
-      "repeat": null,
-      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-27",
-      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
       "name": "Mohabbat Mukhtasir",
