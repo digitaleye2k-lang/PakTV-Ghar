@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T03:00:00.150088+05:00",
+  "generatedAt": "2026-12-27T10:57:25.664044+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,6 +17,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 25,
+        "time": "00:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-27"
       }
     },
     "harpalgeo-nashtar": {
@@ -83,6 +90,13 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
+      },
+      "tvToday": {
+        "number": 42,
+        "time": "04:00",
+        "channel": "Har Pal Geo",
+        "source": "https://harpalgeo.tv/schedule",
+        "date": "2026-12-27"
       }
     },
     "hum-aangan": {
@@ -1342,10 +1356,10 @@
       "poster": "https://arydigital.tv/_next/image/?url=https%3A%2F%2Fbackend.arydigital.tv%2Fuploads%2F280x400_1761310383206_fd29d4c15c.webp&w=1920&q=75",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 63,
-        "id": "ijwOHgAmZ7g",
-        "title": "Mayi Ri | Episode 63 | 4 October 2023 (English Subtitles) ARY Digital Drama",
-        "date": "2023-10-04",
+        "number": 64,
+        "id": "SJne-ajOCc0",
+        "title": "Mayi Ri | Episode 64 | 5 October 2023 (English Subtitles) ARY Digital Drama",
+        "date": "2023-10-05",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,
@@ -1435,10 +1449,10 @@
       "poster": "https://arydigital.tv/_next/image/?url=https%3A%2F%2Fbackend.arydigital.tv%2Fuploads%2F280x400_1784033838692_88fa5bf15f.webp&w=1920&q=75",
       "posterSource": "Official broadcaster",
       "latestUpload": {
-        "number": 30,
-        "id": "jBOHmuGsUdE",
-        "title": "Noor Jahan Episode 30 | 6 September 2024 (Eng Sub) | ARY Digital",
-        "date": "2024-09-06",
+        "number": 31,
+        "id": "8t90UwKRIvc",
+        "title": "Noor Jahan Episode 31 | 7 September 2024 (Eng Sub) | ARY Digital",
+        "date": "2024-09-07",
         "source": "Official YouTube upload",
         "availableGB": true,
         "availablePK": true,

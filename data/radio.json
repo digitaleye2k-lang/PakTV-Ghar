@@ -1,19 +1,8 @@
 {
-  "updatedAt": "2026-12-26T22:00:00.793787Z",
+  "updatedAt": "2026-12-27T05:57:26.406216Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
-    {
-      "id": "7423d8e7-7da9-4e0c-bc66-32e2f22830ef",
-      "name": "Radio Pakistan World Service",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7005/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
     {
       "id": "34cdd9d2-fba9-4a1e-a0d0-35d70252d349",
       "name": "Radio Pakistan Lahore News and Current Affair AM 1332 KHZ",
@@ -23,6 +12,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "7423d8e7-7da9-4e0c-bc66-32e2f22830ef",
+      "name": "Radio Pakistan World Service",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7005/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -81,22 +81,22 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
-      "name": "FM 93 Rawalpindi",
+      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
+      "name": "FM 93 Lahore",
       "city": "Punjab",
       "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
+      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
-      "name": "FM 93 Lahore",
+      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
+      "name": "FM 93 Rawalpindi",
       "city": "Punjab",
       "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
+      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
