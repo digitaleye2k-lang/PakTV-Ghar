@@ -2,7 +2,7 @@
   "date": "2026-12-28",
   "weekday": "Monday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-28T06:18:42.101289+05:00",
+  "generatedAt": "2026-12-28T16:48:01.523780+05:00",
   "items": [
     {
       "name": "Mohabbat",
@@ -235,6 +235,16 @@
       "sourceLabel": "Official broadcaster"
     },
     {
+      "name": "RUTBA",
+      "showId": "arydigital-rutba",
+      "channel": "ARY Digital",
+      "time": "20:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-28",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+    },
+    {
       "name": "Hurmat",
       "showId": "hum-hurmat",
       "channel": "HUM TV",
@@ -253,6 +263,16 @@
       "repeat": null,
       "sourceUrl": "https://harpalgeo.tv/schedule",
       "sourceLabel": "Official broadcaster"
+    },
+    {
+      "name": "Lagan Lagi",
+      "showId": "arydigital-lagan-lagi",
+      "channel": "ARY Digital",
+      "time": "21:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-28",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
       "name": "Dil Darwaish",

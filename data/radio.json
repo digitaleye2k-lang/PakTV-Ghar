@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:18:47.476573Z",
+  "updatedAt": "2026-12-28T11:48:07.198426Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -26,23 +26,23 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
-      "name": "Radio Pakistan Lahore",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
-      "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "755d2c71-1bdd-45b0-a526-02f0e4754af5",
       "name": "Radio Pakistan Islamabad",
       "city": "Pakistan",
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:7003/stream",
       "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
+      "name": "Radio Pakistan Lahore",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
+      "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
@@ -56,6 +56,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
+      "name": "Hum FM 106.2",
+      "city": "Sindh",
+      "genre": "bollywood",
+      "stream": "https://server.mediacast4u.stream/8002/stream",
+      "homepage": "https://www.1062.fm/",
+      "codec": "MP3",
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -100,17 +111,6 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
-      "name": "Hum FM 106.2",
-      "city": "Sindh",
-      "genre": "bollywood",
-      "stream": "https://server.mediacast4u.stream/8002/stream",
-      "homepage": "https://www.1062.fm/",
-      "codec": "MP3",
-      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -191,17 +191,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "ea24a46f-5bb4-4d28-9a72-c2145981a741",
-      "name": "Radio Pakistan Quetta MW",
-      "city": "Balochistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8060/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 64,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "99b56c5c-edbe-4e87-b64b-849227848cae",
       "name": "FM 93 Multan",
       "city": "Punjab",
@@ -210,6 +199,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "ea24a46f-5bb4-4d28-9a72-c2145981a741",
+      "name": "Radio Pakistan Quetta MW",
+      "city": "Balochistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8060/relay",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 64,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -257,14 +257,14 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "ffcdc7e1-089e-4dfb-b11f-c2dcb26ef923",
-      "name": "Love-Islam-Radio",
+      "id": "6fed7ffa-c8bb-499b-9692-4258b75f2110",
+      "name": "Jeay FM Larkana",
       "city": "Pakistan",
       "genre": "Pakistani radio",
-      "stream": "https://stream-52.zeno.fm/f9h69cgbu68uv",
-      "homepage": "https://stream-52.zeno.fm/",
+      "stream": "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream",
+      "homepage": "https://ssl.rockhost.com/",
       "codec": "MP3",
-      "bitrate": 128,
+      "bitrate": 64,
       "source": "Radio Browser (community directory)"
     },
     {
