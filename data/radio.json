@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:51:52.433758Z",
+  "updatedAt": "2026-12-28T01:18:47.476573Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -246,23 +246,23 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "05a993a1-3718-434a-9f16-39b05810701e",
+      "name": "Universal Health Radio (اردو)",
+      "city": "Pakistan",
+      "genre": "cdc,education,fda,health,news,public health,urdu,who",
+      "stream": "https://radio.universalhealthradio.org/uhr-ur.mp3",
+      "homepage": "https://universalhealthradio.org/",
+      "codec": "MP3",
+      "bitrate": 0,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "ffcdc7e1-089e-4dfb-b11f-c2dcb26ef923",
       "name": "Love-Islam-Radio",
       "city": "Pakistan",
       "genre": "Pakistani radio",
       "stream": "https://stream-52.zeno.fm/f9h69cgbu68uv",
       "homepage": "https://stream-52.zeno.fm/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "ef58b117-6681-46f8-989f-fca63f34ed89",
-      "name": "AK radio Trarkhal",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
-      "homepage": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"

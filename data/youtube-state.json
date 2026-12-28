@@ -1,6 +1,6 @@
 {
   "quotaDay": "2026-12-27",
-  "dailySearches": 16,
+  "dailySearches": 24,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -14313,7 +14313,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/gYVborPPkS4/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "_3c6mRaeTE4",
@@ -14329,7 +14329,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/_3c6mRaeTE4/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "xO-iMrTznmw",
@@ -14409,7 +14409,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/EXwvVZqJOy4/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "ZIwp1hLeFQ4",
@@ -14425,7 +14425,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ZIwp1hLeFQ4/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "AJwr7IZBPvU",
@@ -14505,7 +14505,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/MnhKHB3yYoA/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "nBlXxGS9hIY",
@@ -14540,6 +14540,38 @@
         "checkedAt": "2026-12-20T10:24:43.570785+00:00"
       },
       {
+        "id": "hu4flosH37I",
+        "title": "Jaan Nisar Ep 23 - [Eng Sub] - Digitally Presented by Happilac Paints - 23rd June 2024 - Har Pal Geo",
+        "episode": 23,
+        "date": "2024-06-23",
+        "published": "2024-06-23T16:13:42Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/hu4flosH37I/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "UWPf8-hEXTA",
+        "title": "Jaan Nisar Ep 21 - [Eng Sub] - Digitally Presented by Happilac Paints - 21st June 2024 - Har Pal Geo",
+        "episode": 21,
+        "date": "2024-06-21",
+        "published": "2024-06-21T16:00:07Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/UWPf8-hEXTA/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
         "id": "octKqMbyZTE",
         "title": "Jaan Nisar Episode 20 - [Eng Sub] - Danish Taimoor - Hiba Bukhari - Haroon Shahid - 20th June 2024",
         "episode": 20,
@@ -14553,7 +14585,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/octKqMbyZTE/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "6DOZhCfwZxo",
@@ -14569,7 +14601,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6DOZhCfwZxo/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "n5wvOzmnQi4",
+        "title": "Jaan Nisar Ep 16 - [Eng Sub] - Digitally Presented by Happilac Paints - 14th June 2024 - Har Pal Geo",
+        "episode": 16,
+        "date": "2024-06-14",
+        "published": "2024-06-14T16:00:07Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/n5wvOzmnQi4/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "H4CSfdlaSoE",
@@ -14585,7 +14633,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/H4CSfdlaSoE/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "ZhNaMJ5Iecs",
@@ -14601,7 +14649,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ZhNaMJ5Iecs/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "KR-SzlsBsKQ",
@@ -14617,7 +14665,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/KR-SzlsBsKQ/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "tok1t8HCp0k",
@@ -14633,7 +14681,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/tok1t8HCp0k/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "co7zSpcwOHI",
@@ -14649,7 +14697,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/co7zSpcwOHI/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "U9ALGrR7lPE",
@@ -14665,7 +14713,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/U9ALGrR7lPE/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "_VCSxGO295E",
@@ -14681,7 +14729,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/_VCSxGO295E/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "hbfryDZ8Sw4",
+        "title": "Jaan Nisar Ep 06 - [Eng Sub] - Digitally Presented by Happilac Paints - 19th May 2024 - Har Pal Geo",
+        "episode": 6,
+        "date": "2024-05-19",
+        "published": "2024-05-19T16:00:36Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/hbfryDZ8Sw4/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "AP5ijvyyVqQ",
@@ -14697,7 +14761,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/AP5ijvyyVqQ/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "eBXOcOSlPjM",
@@ -14713,7 +14777,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/eBXOcOSlPjM/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "-7TIA5qsDkc",
@@ -14729,7 +14793,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-7TIA5qsDkc/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "04lNPPVdISI",
@@ -14745,7 +14809,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/04lNPPVdISI/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "0TbObX0dyQQ",
@@ -14761,7 +14825,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0TbObX0dyQQ/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:24:43.570785+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       }
     ],
     "harpalgeo-jhoom": [
@@ -14779,7 +14843,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/aE5aOEq2Kjw/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "yl8mHazCeHM",
@@ -14795,7 +14859,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/yl8mHazCeHM/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "xPh1mkgymCc",
@@ -14811,7 +14875,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xPh1mkgymCc/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "ovwGv47i0Zs",
@@ -14827,7 +14891,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ovwGv47i0Zs/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "xjrkWM2dkQU",
@@ -14843,7 +14907,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xjrkWM2dkQU/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "b1kiLqy1hwU",
@@ -14859,7 +14923,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/b1kiLqy1hwU/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "ooNMtL3ImZQ",
@@ -14875,7 +14939,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ooNMtL3ImZQ/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "-fWoXGckeXU",
@@ -14891,7 +14955,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-fWoXGckeXU/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "SsRg_3kIDuA",
@@ -14923,7 +14987,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7BXWBUTi3FE/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "tXniQtfdi9I",
@@ -14939,7 +15003,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/tXniQtfdi9I/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "-C-OPTx-COc",
@@ -14955,7 +15019,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-C-OPTx-COc/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "O1735ebZdio",
@@ -14971,7 +15035,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/O1735ebZdio/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "UZ177iez0aU",
@@ -14987,7 +15051,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UZ177iez0aU/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "83WtP9PLmaA",
@@ -15003,7 +15067,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/83WtP9PLmaA/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "VUuulgMFo8c",
+        "title": "Jhoom Episode 08 - Haroon Kadwani - Zara Noor Abbas - Haris Waheed -  Sidra Niazi - HAR PAL GEO",
+        "episode": 8,
+        "date": "2026-01-18",
+        "published": "2026-01-18T16:00:48Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/VUuulgMFo8c/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "Eb4C1K7gRok",
@@ -15019,7 +15099,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Eb4C1K7gRok/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "-hx_7tIZtHI",
@@ -15035,7 +15115,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-hx_7tIZtHI/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "7QYpyTfqzD4",
@@ -15051,7 +15131,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7QYpyTfqzD4/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "M6uR7DPc_AA",
@@ -15067,7 +15147,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/M6uR7DPc_AA/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "exU56F8_g5k",
@@ -15083,7 +15163,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/exU56F8_g5k/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "It2kDwa4Hbs",
@@ -15099,7 +15179,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/It2kDwa4Hbs/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "08ze-D1LG30",
@@ -15115,7 +15195,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/08ze-D1LG30/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "xHC5JELXw6Q",
@@ -15131,7 +15211,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xHC5JELXw6Q/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "zgP-Lo_HXLY",
+        "title": "Jhoom Episode 01 | Haroon Kadwani - Zara Noor Abbas - Sidra Niazi | Har Pal Geo | #romantic #jhoom",
+        "episode": 1,
+        "date": "2026-05-27",
+        "published": "2026-05-27T12:00:09Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/zgP-Lo_HXLY/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "F2NU83uHocg",
@@ -15147,7 +15243,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/F2NU83uHocg/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "dI40qFKBjq4",
@@ -15163,7 +15259,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/dI40qFKBjq4/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       }
     ],
     "harpalgeo-kaffara": [
@@ -15181,7 +15277,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/WeZ-RIUlIxQ/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "OW6eA-o_Rts",
@@ -15197,7 +15293,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OW6eA-o_Rts/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "QqTqH866xgg",
@@ -15213,7 +15309,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/QqTqH866xgg/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "eyyhX4OMpGY",
@@ -15229,7 +15325,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/eyyhX4OMpGY/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "MkwhUlpLoG4",
@@ -15261,7 +15357,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wXon3TXopSs/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "N8MSUp2Lebs",
@@ -15277,7 +15373,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/N8MSUp2Lebs/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "mRf7KeKI1Oc",
+        "title": "Kaffara Episode 79 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 7th October 2024",
+        "episode": 79,
+        "date": "2024-10-07",
+        "published": "2024-10-07T17:00:43Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/mRf7KeKI1Oc/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "G4W8SmaO81I",
@@ -15293,7 +15405,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/G4W8SmaO81I/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "nnO48HFlp78",
+        "title": "Kaffara Episode 76 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 5th October 2024",
+        "episode": 76,
+        "date": "2024-10-05",
+        "published": "2024-10-05T17:00:43Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/nnO48HFlp78/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "7l2P-wABVb0",
@@ -15309,7 +15437,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7l2P-wABVb0/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "Kcbo2Pri3MU",
+        "title": "Kaffara Episode 74 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 3rd October 2024",
+        "episode": 74,
+        "date": "2024-10-03",
+        "published": "2024-10-03T17:00:16Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Kcbo2Pri3MU/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "06Lo6ahZaLU",
@@ -15341,7 +15485,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/WuXCyGunJxU/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "4Rw2xABsSSc",
@@ -15357,7 +15501,39 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/4Rw2xABsSSc/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "TzWwwLdll74",
+        "title": "Kaffara Episode 67 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 28th September 2024",
+        "episode": 67,
+        "date": "2024-09-28",
+        "published": "2024-09-28T17:00:16Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/TzWwwLdll74/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "ihdFNyn-Z-4",
+        "title": "Kaffara Episode 60 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 23rd September 2024",
+        "episode": 60,
+        "date": "2024-09-23",
+        "published": "2024-09-23T17:00:28Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/ihdFNyn-Z-4/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "HqiJB-DkOa4",
@@ -15373,7 +15549,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/HqiJB-DkOa4/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "Bf3OqLPZ4Ko",
+        "title": "Kaffara Episode 55 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 19th September 2024",
+        "episode": 55,
+        "date": "2024-09-19",
+        "published": "2024-09-19T16:00:10Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Bf3OqLPZ4Ko/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "74eBtzIAqPI",
@@ -15389,7 +15581,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/74eBtzIAqPI/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "IxjD0LR1Br0",
@@ -15405,7 +15597,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/IxjD0LR1Br0/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "8QQ7pGdHv0c",
@@ -15421,7 +15613,39 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8QQ7pGdHv0c/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "4-7FQDSdQ9o",
+        "title": "Kaffara Episode 49 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 14th September 2024",
+        "episode": 49,
+        "date": "2024-09-14",
+        "published": "2024-09-14T17:00:06Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/4-7FQDSdQ9o/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "r4McJZFq8Hw",
+        "title": "Kaffara Episode 48 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 13th September 2024",
+        "episode": 48,
+        "date": "2024-09-13",
+        "published": "2024-09-13T17:00:51Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/r4McJZFq8Hw/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "25fD8YooAJk",
@@ -15456,6 +15680,38 @@
         "checkedAt": "2026-12-20T10:32:59.304591+00:00"
       },
       {
+        "id": "GFRzw29gXdE",
+        "title": "Kaffara Episode 45 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 10th September 2024",
+        "episode": 45,
+        "date": "2024-09-10",
+        "published": "2024-09-10T17:00:15Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/GFRzw29gXdE/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "rcZdrQC1Cdg",
+        "title": "Kaffara Episode 44 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 9th September 2024",
+        "episode": 44,
+        "date": "2024-09-09",
+        "published": "2024-09-09T17:00:44Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/rcZdrQC1Cdg/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
         "id": "d01any4V6Xc",
         "title": "Kaffara Episode 42 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 7th September 2024",
         "episode": 42,
@@ -15485,7 +15741,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/w3ujlameuFY/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "OQzSWxk37tw",
+        "title": "Kaffara Episode 31 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 27th Aug 2024 - HAR PAL GEO",
+        "episode": 31,
+        "date": "2024-08-27",
+        "published": "2024-08-27T17:00:29Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/OQzSWxk37tw/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "vR8qLJEDlN8",
@@ -15517,7 +15789,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/y-WqldEGUmQ/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "4kYPX2PtnyU",
@@ -15565,7 +15837,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/H54oWz5cfGQ/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "d862zOfdTCA",
@@ -15581,7 +15853,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/d862zOfdTCA/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "vSZLRF7tKew",
@@ -15661,7 +15933,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/6aVedbb-zWE/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "50FwBkg9raw",
@@ -15677,7 +15949,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/50FwBkg9raw/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "lDhHbzC9fzo",
+        "title": "Kaffara Episode 11 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 6th Aug 2024 - HAR PAL GEO",
+        "episode": 11,
+        "date": "2024-08-06",
+        "published": "2024-08-06T17:00:36Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/lDhHbzC9fzo/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "jrnG1jgrTOU",
@@ -15693,7 +15981,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/jrnG1jgrTOU/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "qufX0JLsTPI",
@@ -15709,7 +15997,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/qufX0JLsTPI/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "UlyhO5_b_88",
@@ -15725,7 +16013,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UlyhO5_b_88/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "Sn6EHkJ3pzQ",
@@ -15757,7 +16045,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xOc-vQvKWmE/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
+      },
+      {
+        "id": "cStJOkpW4Qk",
+        "title": "Kaffara Episode 05 - [Eng Sub] - Ali Ansari - Laiba Khan - Zoya Nasir - 31st July 2024 - HAR PAL GEO",
+        "episode": 5,
+        "date": "2024-07-31",
+        "published": "2024-07-31T17:00:27Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/cStJOkpW4Qk/hqdefault.jpg",
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "QX4T2Ndndd4",
@@ -15773,7 +16077,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/QX4T2Ndndd4/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "CQnMwNkideo",
@@ -15789,7 +16093,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/CQnMwNkideo/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       },
       {
         "id": "TujCFlBMNLo",
@@ -15821,7 +16125,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OAzNGqVD8G8/hqdefault.jpg",
-        "checkedAt": "2026-12-20T10:32:59.304591+00:00"
+        "checkedAt": "2026-12-28T01:18:27.393921+00:00"
       }
     ],
     "harpalgeo-khaali-haath": [
@@ -19844,22 +20148,6 @@
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
       },
       {
-        "id": "c-TeErvXb9c",
-        "title": "Tere Aany Se Episode 11 - [Eng Sub] - Ft. Komal Meer - Muneeb Butt - 2nd April 2023  - HAR PAL GEO",
-        "episode": 11,
-        "date": "2023-04-02",
-        "published": "2023-04-02T17:00:24Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/c-TeErvXb9c/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
         "id": "2856W7M1zAk",
         "title": "Tere Aany Se Episode 10 - [Eng Sub] - Ft. Komal Meer - Muneeb Butt - 1st April 2023  - HAR PAL GEO",
         "episode": 10,
@@ -19874,22 +20162,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/2856W7M1zAk/hqdefault.jpg",
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
-      },
-      {
-        "id": "aszNEHONMtY",
-        "title": "Tere Aany Se Episode 09 - [Eng Sub] - Ft. Komal Meer - Muneeb Butt - 31st March 2023  - HAR PAL GEO",
-        "episode": 9,
-        "date": "2023-03-31",
-        "published": "2023-03-31T17:00:01Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/aszNEHONMtY/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
       },
       {
         "id": "EN96QmI-F-M",
@@ -19922,22 +20194,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/jIvkM8BygSk/hqdefault.jpg",
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
-      },
-      {
-        "id": "Z0sssM5rt2M",
-        "title": "Tere Aany Se Episode 04 - [Eng Sub] - Ft. Komal Meer - Muneeb Butt - 26th March 2023  - HAR PAL GEO",
-        "episode": 4,
-        "date": "2023-03-26",
-        "published": "2023-03-26T17:01:56Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/Z0sssM5rt2M/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
       },
       {
         "id": "_zov1NjEibg",
@@ -20006,22 +20262,6 @@
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
       },
       {
-        "id": "5L72m71en8k",
-        "title": "Tere Bin 2nd Last Ep 57 - [Eng Sub] - Digitally Presented by Nisa BB Cream - Yumna Zaidi - Wahaj Ali",
-        "episode": 57,
-        "date": "2023-06-28",
-        "published": "2023-06-28T16:00:18Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/5L72m71en8k/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
         "id": "216nH_n1E2w",
         "title": "Tere Bin Ep 53 - [Eng Sub] - Digitally Presented by Nisa BB Cream - Yumna Zaidi - Wahaj Ali",
         "episode": 53,
@@ -20086,22 +20326,6 @@
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
       },
       {
-        "id": "I9_C9C8aUfc",
-        "title": "Tere Bin Ep 46 - [Eng Sub] - Digitally Presented by Jhalak Beauty Cream - Yumna Zaidi - Wahaj Ali",
-        "episode": 46,
-        "date": "2023-05-18",
-        "published": "2023-05-18T16:01:19Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/I9_C9C8aUfc/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
         "id": "QM5fXif4X6o",
         "title": "Tere Bin Ep 45 - [Eng Sub] - Digitally Presented by Nisa BB Cream - Yumna Zaidi - Wahaj Ali",
         "episode": 45,
@@ -20116,38 +20340,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/QM5fXif4X6o/hqdefault.jpg",
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
-      },
-      {
-        "id": "g20pMJrClds",
-        "title": "Tere Bin Ep 44 - [Eng Sub] - Digitally Presented by Jhalak Beauty Cream - Yumna Zaidi - Wahaj Ali",
-        "episode": 44,
-        "date": "2023-05-11",
-        "published": "2023-05-11T16:00:25Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/g20pMJrClds/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
-        "id": "j6kIEzhN1H0",
-        "title": "Tere Bin Ep 43 - [Eng Sub] - Digitally Presented by Nisa Hair Removal Cream- Yumna Zaidi - Wahaj Ali",
-        "episode": 43,
-        "date": "2023-05-10",
-        "published": "2023-05-10T16:00:19Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/j6kIEzhN1H0/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
       },
       {
         "id": "UBRYh3taTT8",
@@ -20182,54 +20374,6 @@
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
       },
       {
-        "id": "J9SKgMsC2z0",
-        "title": "Tere Bin Ep 39 - [Eng Sub] - Digitally Presented by Nisa Hair Removal Cream- Yumna Zaidi - Wahaj Ali",
-        "episode": 39,
-        "date": "2023-05-01",
-        "published": "2023-05-01T16:00:08Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/J9SKgMsC2z0/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
-        "id": "9rdXO6wXrlg",
-        "title": "Tere Bin Ep 37 - [Eng Sub] - Digitally Presented by Nisa BB Cream - Yumna Zaidi - Wahaj Ali",
-        "episode": 37,
-        "date": "2023-04-26",
-        "published": "2023-04-26T16:00:26Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/9rdXO6wXrlg/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
-        "id": "yswxzpqE4QE",
-        "title": "Tere Bin Ep 36 - [Eng Sub] - Digitally Presented by Jhalak Beauty Cream - Yumna Zaidi - Wahaj Ali",
-        "episode": 36,
-        "date": "2023-04-25",
-        "published": "2023-04-25T16:00:21Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/yswxzpqE4QE/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
         "id": "-1sm2hvTTg8",
         "title": "Tere Bin Ep 35 - [Eng Sub] - Digitally Presented by Nisa Hair Removal Cream- Yumna Zaidi - Wahaj Ali",
         "episode": 35,
@@ -20244,22 +20388,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-1sm2hvTTg8/hqdefault.jpg",
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
-      },
-      {
-        "id": "ckMUvGh_Bdo",
-        "title": "Tere Bin Ep 34 - [Eng Sub] - Digitally Presented by Jhalak Beauty Cream - Yumna Zaidi - Wahaj Ali",
-        "episode": 34,
-        "date": "2023-04-20",
-        "published": "2023-04-20T16:00:10Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": false,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/ckMUvGh_Bdo/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
       },
       {
         "id": "R5bjgrfYYko",
@@ -20532,22 +20660,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wDOvlUC3i-g/hqdefault.jpg",
         "checkedAt": "2026-12-21T10:49:19.203371+00:00"
-      },
-      {
-        "id": "YDmxNgXvSW8",
-        "title": "Tere Bin Ep 12 - [Eng Sub] - Digitally Presented by Jhalak Beauty Cream - Yumna Zaidi - Wahaj Ali",
-        "episode": 12,
-        "date": "2023-02-02",
-        "published": "2023-02-02T16:00:17Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/YDmxNgXvSW8/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
       },
       {
         "id": "ui3ApOB2jfI",
@@ -20890,54 +21002,6 @@
         "checkedAt": "2026-12-21T21:09:13.116629+00:00"
       },
       {
-        "id": "5JiQIEc_7eQ",
-        "title": "Alif Allah Aur Insaan Episode #27 HUM TV Drama",
-        "episode": 27,
-        "date": "2019-08-04",
-        "published": "2019-08-04T15:00:02Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/5JiQIEc_7eQ/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
-        "id": "z97uy2b2SU0",
-        "title": "Alif Allah Aur Insaan Episode #26 HUM TV Drama",
-        "episode": 26,
-        "date": "2019-08-04",
-        "published": "2019-08-04T15:00:08Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/z97uy2b2SU0/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
-        "id": "iin7l6zBTzs",
-        "title": "Alif Allah Aur Insaan Episode #25 HUM TV Drama",
-        "episode": 25,
-        "date": "2019-08-04",
-        "published": "2019-08-04T14:30:00Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/iin7l6zBTzs/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
-      },
-      {
         "id": "rhwnQRkOZYI",
         "title": "Alif Allah Aur Insaan Episode #24 HUM TV Drama",
         "episode": 24,
@@ -20952,22 +21016,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/rhwnQRkOZYI/hqdefault.jpg",
         "checkedAt": "2026-12-21T21:09:13.116629+00:00"
-      },
-      {
-        "id": "tXmlldvBMhA",
-        "title": "Alif Allah Aur Insaan Episode #21 HUM TV Drama",
-        "episode": 21,
-        "date": "2019-08-04",
-        "published": "2019-08-04T14:30:02Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/tXmlldvBMhA/hqdefault.jpg",
-        "checkedAt": "2026-12-13T21:52:44.649728+00:00"
       },
       {
         "id": "WTSJO4szKa0",
@@ -30443,6 +30491,6 @@
       }
     ]
   },
-  "cursor": 71,
+  "cursor": 75,
   "apiValidated": true
 }
