@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:23:13.697937Z",
+  "updatedAt": "2026-12-29T23:45:29.822559Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -158,17 +158,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "99b56c5c-edbe-4e87-b64b-849227848cae",
-      "name": "FM 93 Multan",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8032/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "028c2a22-b730-4141-a9b4-9a4ac3d30cd8",
       "name": "Radio Pakistan Peshawar MW",
       "city": "Khyber Pakhtunkhwa",
@@ -177,6 +166,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 192,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "99b56c5c-edbe-4e87-b64b-849227848cae",
+      "name": "FM 93 Multan",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8032/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -235,17 +235,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "82d0c589-9c97-4ca1-896a-1653e351ec93",
-      "name": "Mera FM 107.4",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://samaakhi107-itelservices.radioca.st/stream",
-      "homepage": "https://www.merafm.com/",
-      "codec": "MP3",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "7b2908dc-bc8b-4e2b-a33c-f88e3587d3cd",
       "name": "Radio Pakistan Peshawar",
       "city": "Khyber Pakhtunkhwa",
@@ -254,6 +243,17 @@
       "homepage": "https://www.radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 192,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "82d0c589-9c97-4ca1-896a-1653e351ec93",
+      "name": "Mera FM 107.4",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://samaakhi107-itelservices.radioca.st/stream",
+      "homepage": "https://www.merafm.com/",
+      "codec": "MP3",
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {

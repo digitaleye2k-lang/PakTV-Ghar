@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:23:12.955080+05:00",
+  "generatedAt": "2026-12-30T04:45:29.019197+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,13 +17,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 27,
-        "time": "20:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-29"
       }
     },
     "harpalgeo-nashtar": {
@@ -92,11 +85,11 @@
         "embeddable": true
       },
       "tvToday": {
-        "number": 42,
-        "time": "00:00",
+        "number": 43,
+        "time": "20:00",
         "channel": "Har Pal Geo",
         "source": "https://harpalgeo.tv/schedule",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       }
     },
     "hum-aangan": {
