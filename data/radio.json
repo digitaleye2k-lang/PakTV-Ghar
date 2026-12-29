@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:39:15.892557Z",
+  "updatedAt": "2026-12-29T07:20:43.693320Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -70,6 +70,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "36be6e9b-4750-4164-a307-cb7e604f06fe",
+      "name": "Radio Pakistan Hyderabad MW 1008 KHz",
+      "city": "Sindh",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8042/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
       "name": "FM 93 Lahore",
       "city": "Punjab",
@@ -103,28 +114,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
-      "name": "FM 93 Rawalpindi",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "36be6e9b-4750-4164-a307-cb7e604f06fe",
-      "name": "Radio Pakistan Hyderabad MW 1008 KHz",
-      "city": "Sindh",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8042/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
       "name": "Radio Pakistan Multan MW",
       "city": "Punjab",
@@ -136,23 +125,12 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "028c2a22-b730-4141-a9b4-9a4ac3d30cd8",
-      "name": "Radio Pakistan Peshawar MW",
-      "city": "Khyber Pakhtunkhwa",
+      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
+      "name": "FM 93 Rawalpindi",
+      "city": "Punjab",
       "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8072/relay",
+      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
       "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 192,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "dedfe164-38f0-4cce-a1f8-a241f3051bd3",
-      "name": "BAHAWAL PUR MW STATION",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4",
-      "homepage": "https://www.radio.gov.pk/live-streaming",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
@@ -180,12 +158,23 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "063ba485-300c-4625-aaa0-81c5e1091ec7",
-      "name": "FM 101 Islamabad",
+      "id": "028c2a22-b730-4141-a9b4-9a4ac3d30cd8",
+      "name": "Radio Pakistan Peshawar MW",
+      "city": "Khyber Pakhtunkhwa",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8072/relay",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 192,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "dedfe164-38f0-4cce-a1f8-a241f3051bd3",
+      "name": "BAHAWAL PUR MW STATION",
       "city": "Pakistan",
       "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7008/stream",
-      "homepage": "https://radio.gov.pk/",
+      "stream": "https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4",
+      "homepage": "https://www.radio.gov.pk/live-streaming",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
@@ -196,6 +185,17 @@
       "city": "Punjab",
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:8032/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "063ba485-300c-4625-aaa0-81c5e1091ec7",
+      "name": "FM 101 Islamabad",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7008/stream",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
@@ -213,17 +213,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "0ee4a7b1-ea58-4fad-92f0-2393d2c2ecf4",
-      "name": "Shopen Anime Radio",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://s97.radiolize.com:8040/radio.mp3",
-      "homepage": "https://shopen.pk/",
-      "codec": "AAC",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "fcca7b76-244f-424d-aa81-cc5468ac855c",
       "name": "Radio Pakistan WS",
       "city": "Pakistan",
@@ -232,6 +221,17 @@
       "homepage": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
       "codec": "MP3",
       "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "0ee4a7b1-ea58-4fad-92f0-2393d2c2ecf4",
+      "name": "Shopen Anime Radio",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://s97.radiolize.com:8040/radio.mp3",
+      "homepage": "https://shopen.pk/",
+      "codec": "AAC",
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
