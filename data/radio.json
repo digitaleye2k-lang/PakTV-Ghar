@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:20:43.693320Z",
+  "updatedAt": "2026-12-29T17:23:13.697937Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -48,17 +48,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "35e8c983-748e-4e46-b079-493083b2309d",
-      "name": "FM 93 Karachi",
-      "city": "Sindh",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7022/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
       "name": "Hum FM 106.2",
       "city": "Sindh",
@@ -67,6 +56,39 @@
       "homepage": "https://www.1062.fm/",
       "codec": "MP3",
       "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
+      "name": "FM 93 Lahore",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
+      "name": "Radio Pakistan Multan MW",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "35e8c983-748e-4e46-b079-493083b2309d",
+      "name": "FM 93 Karachi",
+      "city": "Sindh",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7022/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -81,11 +103,11 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
-      "name": "FM 93 Lahore",
+      "id": "441f7112-15a2-4e0b-9ef4-ee665f413196",
+      "name": "FM 93 Faisalabad",
       "city": "Punjab",
       "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
+      "stream": "https://whmsonic.radio.gov.pk:8022/relay",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
@@ -114,12 +136,12 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
-      "name": "Radio Pakistan Multan MW",
-      "city": "Punjab",
+      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
+      "name": "Radio Pakistan Multan",
+      "city": "Pakistan",
       "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8034/stream",
-      "homepage": "https://radio.gov.pk/",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
       "codec": "MP3",
       "bitrate": 96,
       "source": "Radio Browser (community directory)"
@@ -136,22 +158,11 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
-      "name": "Radio Pakistan Multan",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "codec": "MP3",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "441f7112-15a2-4e0b-9ef4-ee665f413196",
-      "name": "FM 93 Faisalabad",
+      "id": "99b56c5c-edbe-4e87-b64b-849227848cae",
+      "name": "FM 93 Multan",
       "city": "Punjab",
       "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8022/relay",
+      "stream": "https://whmsonic.radio.gov.pk:8032/stream",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
@@ -180,17 +191,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "99b56c5c-edbe-4e87-b64b-849227848cae",
-      "name": "FM 93 Multan",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8032/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "063ba485-300c-4625-aaa0-81c5e1091ec7",
       "name": "FM 101 Islamabad",
       "city": "Pakistan",
@@ -213,6 +213,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "0ee4a7b1-ea58-4fad-92f0-2393d2c2ecf4",
+      "name": "Shopen Anime Radio",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://s97.radiolize.com:8040/radio.mp3",
+      "homepage": "https://shopen.pk/",
+      "codec": "AAC",
+      "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "fcca7b76-244f-424d-aa81-cc5468ac855c",
       "name": "Radio Pakistan WS",
       "city": "Pakistan",
@@ -224,13 +235,13 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "0ee4a7b1-ea58-4fad-92f0-2393d2c2ecf4",
-      "name": "Shopen Anime Radio",
+      "id": "82d0c589-9c97-4ca1-896a-1653e351ec93",
+      "name": "Mera FM 107.4",
       "city": "Pakistan",
       "genre": "Pakistani radio",
-      "stream": "https://s97.radiolize.com:8040/radio.mp3",
-      "homepage": "https://shopen.pk/",
-      "codec": "AAC",
+      "stream": "https://samaakhi107-itelservices.radioca.st/stream",
+      "homepage": "https://www.merafm.com/",
+      "codec": "MP3",
       "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
@@ -254,17 +265,6 @@
       "homepage": "https://universalhealthradio.org/",
       "codec": "MP3",
       "bitrate": 0,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "6fed7ffa-c8bb-499b-9692-4258b75f2110",
-      "name": "Jeay FM Larkana",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream",
-      "homepage": "https://ssl.rockhost.com/",
-      "codec": "MP3",
-      "bitrate": 64,
       "source": "Radio Browser (community directory)"
     },
     {
