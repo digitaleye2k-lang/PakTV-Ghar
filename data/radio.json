@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:45:48.409652Z",
+  "updatedAt": "2026-12-30T20:04:15.571909Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -48,17 +48,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
-      "name": "Hum FM 106.2",
-      "city": "Sindh",
-      "genre": "bollywood",
-      "stream": "https://server.mediacast4u.stream/8002/stream",
-      "homepage": "https://www.1062.fm/",
-      "codec": "MP3",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
       "name": "Radio Pakistan Multan MW",
       "city": "Punjab",
@@ -67,6 +56,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "441f7112-15a2-4e0b-9ef4-ee665f413196",
+      "name": "FM 93 Faisalabad",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8022/relay",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -89,6 +89,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "a754b1cb-4a13-47ab-9215-10473d5a13c8",
+      "name": "Hum FM 106.2",
+      "city": "Sindh",
+      "genre": "bollywood",
+      "stream": "https://server.mediacast4u.stream/8002/stream",
+      "homepage": "https://www.1062.fm/",
+      "codec": "MP3",
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -133,17 +144,6 @@
       "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
       "codec": "MP3",
       "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "441f7112-15a2-4e0b-9ef4-ee665f413196",
-      "name": "FM 93 Faisalabad",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8022/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -202,6 +202,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "fcca7b76-244f-424d-aa81-cc5468ac855c",
+      "name": "Radio Pakistan WS",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "7b2908dc-bc8b-4e2b-a33c-f88e3587d3cd",
       "name": "Radio Pakistan Peshawar",
       "city": "Khyber Pakhtunkhwa",
@@ -232,17 +243,6 @@
       "homepage": "https://shopen.pk/",
       "codec": "AAC",
       "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "fcca7b76-244f-424d-aa81-cc5468ac855c",
-      "name": "Radio Pakistan WS",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
-      "homepage": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
-      "codec": "MP3",
-      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
