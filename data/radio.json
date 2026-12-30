@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:45:29.822559Z",
+  "updatedAt": "2026-12-30T06:45:48.409652Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -59,6 +59,28 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
+      "name": "Radio Pakistan Multan MW",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
+      "name": "FM 93 Rawalpindi",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
       "name": "FM 93 Lahore",
       "city": "Punjab",
@@ -70,14 +92,14 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
-      "name": "Radio Pakistan Multan MW",
-      "city": "Punjab",
+      "id": "028c2a22-b730-4141-a9b4-9a4ac3d30cd8",
+      "name": "Radio Pakistan Peshawar MW",
+      "city": "Khyber Pakhtunkhwa",
       "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8034/stream",
+      "stream": "https://whmsonic.radio.gov.pk:8072/relay",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
-      "bitrate": 96,
+      "bitrate": 192,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -100,6 +122,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
+      "name": "Radio Pakistan Multan",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "codec": "MP3",
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -136,39 +169,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
-      "name": "Radio Pakistan Multan",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "codec": "MP3",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "7ba74437-f804-4526-aaa5-6105c9f534f8",
-      "name": "FM 93 Rawalpindi",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8036/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "028c2a22-b730-4141-a9b4-9a4ac3d30cd8",
-      "name": "Radio Pakistan Peshawar MW",
-      "city": "Khyber Pakhtunkhwa",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8072/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 192,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "99b56c5c-edbe-4e87-b64b-849227848cae",
       "name": "FM 93 Multan",
       "city": "Punjab",
@@ -191,17 +191,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "063ba485-300c-4625-aaa0-81c5e1091ec7",
-      "name": "FM 101 Islamabad",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7008/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "ea24a46f-5bb4-4d28-9a72-c2145981a741",
       "name": "Radio Pakistan Quetta MW",
       "city": "Balochistan",
@@ -210,6 +199,28 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 64,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "7b2908dc-bc8b-4e2b-a33c-f88e3587d3cd",
+      "name": "Radio Pakistan Peshawar",
+      "city": "Khyber Pakhtunkhwa",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9](https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9",
+      "homepage": "https://www.radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 192,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "063ba485-300c-4625-aaa0-81c5e1091ec7",
+      "name": "FM 101 Islamabad",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7008/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -232,17 +243,6 @@
       "homepage": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
       "codec": "MP3",
       "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "7b2908dc-bc8b-4e2b-a33c-f88e3587d3cd",
-      "name": "Radio Pakistan Peshawar",
-      "city": "Khyber Pakhtunkhwa",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9](https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9",
-      "homepage": "https://www.radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 192,
       "source": "Radio Browser (community directory)"
     },
     {
