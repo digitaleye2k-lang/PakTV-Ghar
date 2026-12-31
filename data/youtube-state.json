@@ -1,6 +1,6 @@
 {
-  "quotaDay": "2026-12-30",
-  "dailySearches": 24,
+  "quotaDay": "2026-12-31",
+  "dailySearches": 8,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -28181,7 +28181,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/uAVW_qeRVS4/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "ibCaImzcFTQ",
@@ -28197,7 +28197,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ibCaImzcFTQ/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "VqYcJWuyYw8",
@@ -28213,7 +28213,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/VqYcJWuyYw8/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "uG2qQyDwpyE",
@@ -28229,7 +28229,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/uG2qQyDwpyE/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "zdKV3byBbrg",
+        "title": "Sang-e-Mah EP 22 [Eng Sub] 5 June 22 - Presented by Dawlance & Itel Mobile, Powered By Master Paints",
+        "episode": 22,
+        "date": "2022-06-05",
+        "published": "2022-06-05T16:00:11Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": false,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/zdKV3byBbrg/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "d9e64CMCbSg",
@@ -28245,7 +28261,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/d9e64CMCbSg/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "ucIRw1UgdtU",
@@ -28261,7 +28277,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ucIRw1UgdtU/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "2fPu0sYgvPg",
@@ -28293,7 +28309,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7V6sZoKchWs/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "mATdJOvgZ9w",
@@ -28309,7 +28325,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/mATdJOvgZ9w/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "qCa0-gDzgc0",
@@ -28325,7 +28341,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/qCa0-gDzgc0/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "eorxGJQLQ60",
@@ -28341,7 +28357,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/eorxGJQLQ60/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "krEig3sKdrI",
@@ -28373,7 +28389,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kWahbWeQxYs/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "blGlAL2k2dc",
@@ -28389,7 +28405,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/blGlAL2k2dc/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "D6-ZSkseBKM",
@@ -28405,7 +28421,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/D6-ZSkseBKM/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "yfv_sC0ASh4",
@@ -28421,7 +28437,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/yfv_sC0ASh4/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "ENJzbNBUnwY",
@@ -28437,7 +28453,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ENJzbNBUnwY/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "HIPU9tEBI_k",
@@ -28453,7 +28469,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/HIPU9tEBI_k/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "1si_1bXu7wU",
@@ -28469,7 +28485,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/1si_1bXu7wU/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "0CBTSppzY9U",
@@ -28485,7 +28501,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0CBTSppzY9U/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "XimDbZMj2k4",
@@ -28501,7 +28517,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/XimDbZMj2k4/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "V1-Fss_l6Pw",
@@ -28517,7 +28533,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/V1-Fss_l6Pw/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "5xjJnSfQ-7w",
@@ -28533,7 +28549,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/5xjJnSfQ-7w/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "KRJVQtNOg4U",
@@ -28549,7 +28565,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/KRJVQtNOg4U/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "Si2E7we0jE4",
@@ -28565,7 +28581,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Si2E7we0jE4/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "fQ_V5DmrRC4",
@@ -28581,7 +28597,7 @@
         "availableGB": false,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/fQ_V5DmrRC4/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "XrmRQ2rRytY",
@@ -28597,7 +28613,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/XrmRQ2rRytY/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:44:53.796514+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       }
     ],
     "hum-suno-chanda": [
@@ -28631,7 +28647,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/NDN55JTkAUQ/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "lh8kLyeL3n0",
+        "title": "Suno Chanda Season 2 - Episode 27 - Iqra Aziz - Farhan Saeed - Mashal Khan- HUM TV",
+        "episode": 27,
+        "date": "2022-04-29",
+        "published": "2022-04-29T13:00:23Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/lh8kLyeL3n0/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "xAAS4npEtQc",
@@ -28647,7 +28679,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xAAS4npEtQc/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "E1gEl-CSJLA",
@@ -28679,7 +28711,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/w6FCUjAHuRw/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "2lYJyMs3PlI",
+        "title": "Suno Chanda Episode #24 HUM TV Drama 9 June 2018",
+        "episode": 24,
+        "date": "2018-06-09",
+        "published": "2018-06-09T17:51:57Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/2lYJyMs3PlI/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "wF-5A2wS-lA",
@@ -28695,7 +28743,39 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wF-5A2wS-lA/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "fzZXU59cmfs",
+        "title": "Suno Chanda Episode #22 HUM TV Drama 7 June 2018",
+        "episode": 22,
+        "date": "2018-06-07",
+        "published": "2018-06-07T18:14:33Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/fzZXU59cmfs/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "b3E2RTuA2Bg",
+        "title": "Suno Chanda Episode #20 HUM TV Drama 5 June 2018",
+        "episode": 20,
+        "date": "2018-06-05",
+        "published": "2018-06-05T18:21:59Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/b3E2RTuA2Bg/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "2ZtyMBLF8rM",
@@ -28727,7 +28807,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UCDXtroK87E/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "ixnz-lcSB7A",
@@ -28743,7 +28823,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ixnz-lcSB7A/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "uOrc14ck12A",
@@ -28759,7 +28839,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/uOrc14ck12A/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "xEL1_mG8RxA",
@@ -28775,7 +28855,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xEL1_mG8RxA/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "FHQW7tmHf_U",
@@ -28807,7 +28887,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/R-O90t9VCSI/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "BAp43w2_2eI",
@@ -28839,7 +28919,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/S3inUFFobW4/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "XtxaTpmEuQU",
+        "title": "Suno Chanda Episode #13 HUM TV Drama 29 May 2018",
+        "episode": 13,
+        "date": "2018-05-29",
+        "published": "2018-05-29T18:09:36Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/XtxaTpmEuQU/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "Jr2tB1F3NBE",
@@ -28855,7 +28951,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Jr2tB1F3NBE/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "-48mbgNXR8k",
@@ -28903,7 +28999,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0E0E1gJeIFg/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "COFNJPd1x1M",
@@ -28919,7 +29015,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/COFNJPd1x1M/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "Orcm3GzV_SM",
@@ -28951,7 +29047,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/OtHrg9FHZiI/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "cZg9aVIvQrY",
@@ -28983,7 +29079,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/cUKZJ4PPxOM/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "X0MIqs5u7_w",
+        "title": "Suno Chanda Season 2 - Episode 06 - Iqra Aziz - Farhan Saeed - Mashal Khan- HUM TV",
+        "episode": 6,
+        "date": "2022-04-08",
+        "published": "2022-04-08T13:00:30Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/X0MIqs5u7_w/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "HLkbJRcFmL4",
@@ -29015,7 +29127,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/SYhMtAFrn5w/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "ZlFc9Pu9-00",
@@ -29031,7 +29143,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ZlFc9Pu9-00/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "_awIUj6vXA4",
@@ -29047,7 +29159,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/_awIUj6vXA4/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "wOLLUrf-ESI",
@@ -29063,7 +29175,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wOLLUrf-ESI/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "mORJfTHAY10",
@@ -29079,7 +29191,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/mORJfTHAY10/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "6aQPcJKztws",
+        "title": "OPPO presents Suno Chanda Season 2 Episode #01 HUM TV Drama 7 May 2019",
+        "episode": 1,
+        "date": "2019-05-07",
+        "published": "2019-05-07T17:21:11Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/6aQPcJKztws/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "ODl-DYTyNyM",
@@ -29095,7 +29223,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ODl-DYTyNyM/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       }
     ],
     "hum-udaari": [
@@ -29113,7 +29241,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/5nEvb6b5Mbk/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "YkQE0JUNdOw",
@@ -29129,7 +29257,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/YkQE0JUNdOw/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "ydgrm_GkcV0",
@@ -29145,7 +29273,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ydgrm_GkcV0/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "99Bbeou_qjY",
@@ -29161,7 +29289,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/99Bbeou_qjY/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "9GFogAX41Es",
@@ -29177,7 +29305,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/9GFogAX41Es/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "cUcAc7BJ8kk",
@@ -29193,7 +29321,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/cUcAc7BJ8kk/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "y2XFdg_DecM",
@@ -29225,7 +29353,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ijI4zYgnP0o/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "HDUn0tDIkIU",
@@ -29241,7 +29369,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/HDUn0tDIkIU/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "TB67afm9kIQ",
@@ -29257,7 +29385,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/TB67afm9kIQ/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "7D33h4Eilnc",
@@ -29273,7 +29401,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/7D33h4Eilnc/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "yQS4yvRAhOM",
@@ -29289,7 +29417,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/yQS4yvRAhOM/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "xGyrqCi8EuM",
@@ -29305,7 +29433,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xGyrqCi8EuM/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "h7twZR2pn20",
+        "title": "Udaari - Episode 15 - [ HD ] - ( Ahsan Khan - Urwa Hocane - Farhan Saeed ) - HUM TV Drama",
+        "episode": 15,
+        "date": "2022-08-31",
+        "published": "2022-08-31T12:00:59Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/h7twZR2pn20/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "W06OkpR9Nug",
@@ -29321,7 +29465,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/W06OkpR9Nug/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "tgt9ecJlJwY",
+        "title": "Udaari - Episode 14 - [ HD ] - ( Ahsan Khan - Urwa Hocane - Farhan Saeed ) - HUM TV Drama",
+        "episode": 14,
+        "date": "2022-08-30",
+        "published": "2022-08-30T12:00:24Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/tgt9ecJlJwY/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "ACFiGLNsZgU",
@@ -29353,7 +29513,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/w-DG2bTLywY/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "wnwh_K-qa8s",
@@ -29369,7 +29529,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/wnwh_K-qa8s/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "R5cKjFjkLLk",
@@ -29385,7 +29545,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/R5cKjFjkLLk/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "NFeipypofWA",
@@ -29401,7 +29561,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/NFeipypofWA/hqdefault.jpg",
-        "checkedAt": "2026-12-17T10:00:40.624802+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "2ZJKWgeYCQc",
@@ -29417,7 +29577,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/2ZJKWgeYCQc/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "IjGx3P0xwGQ",
@@ -29433,7 +29593,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/IjGx3P0xwGQ/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "Rb4YxCK_Cqs",
@@ -29449,7 +29609,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/Rb4YxCK_Cqs/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "thEg4MYecMw",
@@ -29465,7 +29625,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/thEg4MYecMw/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
+      },
+      {
+        "id": "Dj-sh3XSBQs",
+        "title": "Udaari Episode 5 HUM TV Drama",
+        "episode": 5,
+        "date": "2019-10-07",
+        "published": "2019-10-07T18:37:15Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/Dj-sh3XSBQs/hqdefault.jpg",
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "f2AByMb0SvM",
@@ -29481,7 +29657,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/f2AByMb0SvM/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "zXhmKT93aow",
@@ -29497,7 +29673,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zXhmKT93aow/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "4eF78oT9-3I",
@@ -29513,7 +29689,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/4eF78oT9-3I/hqdefault.jpg",
-        "checkedAt": "2026-12-17T10:00:40.624802+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "aw8iyRdRea4",
@@ -29529,7 +29705,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/aw8iyRdRea4/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       },
       {
         "id": "3GA5XA3t60k",
@@ -29545,7 +29721,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/3GA5XA3t60k/hqdefault.jpg",
-        "checkedAt": "2026-12-22T23:48:20.793982+00:00"
+        "checkedAt": "2026-12-31T17:18:58.952417+00:00"
       }
     ],
     "hum-zindagi-gulzar-hai": [
@@ -29660,22 +29836,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/1c_AzEbLplU/hqdefault.jpg",
         "checkedAt": "2026-12-23T00:38:54.529790+00:00"
-      },
-      {
-        "id": "wnpngeBPUZ8",
-        "title": "Zindagi Gulzar Hai - Episode 19 - [ HD ] - ( Fawad Khan & Sanam Saeed ) - HUM TV Drama",
-        "episode": 19,
-        "date": "2023-01-27",
-        "published": "2023-01-27T18:00:26Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/wnpngeBPUZ8/hqdefault.jpg",
-        "checkedAt": "2026-12-17T10:00:40.624802+00:00"
       },
       {
         "id": "fMj6X4sM5wE",
@@ -29964,22 +30124,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/dRMcj2K6Bhg/hqdefault.jpg",
         "checkedAt": "2026-12-23T00:38:54.529790+00:00"
-      },
-      {
-        "id": "4x932mV1tkc",
-        "title": "Zindagi Gulzar Hai - Episode 01 [HD] - ( Fawad Khan & Sanam Saeed ) - HUM TV Drama",
-        "episode": 1,
-        "date": "2023-01-06",
-        "published": "2023-01-06T18:00:02Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/4x932mV1tkc/hqdefault.jpg",
-        "checkedAt": "2026-12-17T10:00:40.624802+00:00"
       },
       {
         "id": "OrkuogQOKuQ",
@@ -30761,6 +30905,6 @@
       }
     ]
   },
-  "cursor": 111,
+  "cursor": 115,
   "apiValidated": true
 }

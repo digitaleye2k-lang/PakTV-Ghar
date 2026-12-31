@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "weekday": "Thursday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2026-12-31T11:43:56.896512+05:00",
+  "generatedAt": "2026-12-31T22:19:24.465718+05:00",
   "items": [
     {
       "name": "Bayhiss",
@@ -225,14 +225,14 @@
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
-      "name": "ZARA SI MOHABBAT",
+      "name": "Zara Si Mohabbat",
       "showId": null,
       "channel": "HUM TV",
       "time": "19:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://hum.tv/",
-      "sourceLabel": "Official broadcaster"
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-31",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
       "name": "Bayhiss",
@@ -255,14 +255,14 @@
       "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
-      "name": "MUNAWWARA KA KHADIM",
+      "name": "Munawwara Ka Khadim",
       "showId": null,
       "channel": "HUM TV",
       "time": "20:00",
       "episode": null,
       "repeat": null,
-      "sourceUrl": "https://hum.tv/",
-      "sourceLabel": "Official broadcaster"
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-31",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
     },
     {
       "name": "Khafa",
@@ -278,6 +278,16 @@
       "name": "Lagan Lagi",
       "showId": "arydigital-lagan-lagi",
       "channel": "ARY Digital",
+      "time": "21:00",
+      "episode": null,
+      "repeat": null,
+      "sourceUrl": "https://dramas.pk/?pdhs_date=2026-12-31",
+      "sourceLabel": "Dramas.pk TV guide (backup, not broadcaster)"
+    },
+    {
+      "name": "Tere Mere Darmiyan",
+      "showId": null,
+      "channel": "HUM TV",
       "time": "21:00",
       "episode": null,
       "repeat": null,
@@ -316,11 +326,12 @@
     }
   ],
   "sources": {
-    "hum": "official",
+    "hum": "independent guide fallback",
     "arydigital": "independent guide fallback",
     "harpalgeo": "official"
   },
   "errors": [
+    "HUM TV: TimeoutError",
     "ARY Digital: No scheduled entries in retrieved page"
   ],
   "note": "Schedule entries are TV slots, not proof episodes were uploaded. Times and reruns can change."
