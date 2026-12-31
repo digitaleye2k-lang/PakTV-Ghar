@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:44:05.664740Z",
+  "updatedAt": "2026-12-31T06:44:01.600464Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -48,6 +48,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
+      "name": "FM 93 Lahore",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
       "name": "Radio Pakistan Multan MW",
       "city": "Punjab",
@@ -75,17 +86,6 @@
       "city": "Punjab",
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:8036/relay",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "a9592d38-17fc-4fd7-9d8a-f0526906c5ed",
-      "name": "FM 93 Lahore",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8088/stream",
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
@@ -202,17 +202,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "fcca7b76-244f-424d-aa81-cc5468ac855c",
-      "name": "Radio Pakistan WS",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
-      "homepage": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "7b2908dc-bc8b-4e2b-a33c-f88e3587d3cd",
       "name": "Radio Pakistan Peshawar",
       "city": "Khyber Pakhtunkhwa",
@@ -221,6 +210,17 @@
       "homepage": "https://www.radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 192,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "fcca7b76-244f-424d-aa81-cc5468ac855c",
+      "name": "Radio Pakistan WS",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
