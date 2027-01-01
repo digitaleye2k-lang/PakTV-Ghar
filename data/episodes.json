@@ -27,6 +27,42 @@
       }
     ]
   },
+  "hum-aangan": {
+    "episodes": [
+      {
+        "id": "1c3AuSTAQWs",
+        "title": "Aangan - Last Ep 27 [Eng Sub] 1st Jan 2027  [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
+        "episode": 27,
+        "date": "2027-01-01",
+        "published": "2027-01-01T16:00:12Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": false,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/1c3AuSTAQWs/hqdefault.jpg",
+        "checkedAt": "2027-01-01T17:34:19.036312+00:00"
+      },
+      {
+        "id": "jTnnEFsorIA",
+        "title": "Aangan - Episode 26 - Flashback [ Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain ]",
+        "episode": 26,
+        "date": "2027-01-01",
+        "published": "2027-01-01T14:45:35Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/jTnnEFsorIA/hqdefault.jpg",
+        "checkedAt": "2027-01-01T17:34:19.036312+00:00"
+      }
+    ]
+  },
   "arydigital-rutba": {
     "episodes": [
       {
@@ -272,86 +308,6 @@
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/YzZ_niWu7X0/hqdefault.jpg",
         "checkedAt": "2026-12-24T01:32:20.864548+00:00"
-      },
-      {
-        "id": "JJBDLzaIQj8",
-        "title": "Lagan Lagi Ep 40 | 16 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 40,
-        "date": "2026-12-16",
-        "published": "2026-12-16T17:00:33Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/JJBDLzaIQj8/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
-      },
-      {
-        "id": "OSxoWDD6YHs",
-        "title": "Lagan Lagi Ep 39 | 15 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 39,
-        "date": "2026-12-15",
-        "published": "2026-12-15T17:00:34Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/OSxoWDD6YHs/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
-      },
-      {
-        "id": "d1fVXG2LRow",
-        "title": "Lagan Lagi Ep 38 | 14 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 38,
-        "date": "2026-12-14",
-        "published": "2026-12-14T17:08:24Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/d1fVXG2LRow/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
-      },
-      {
-        "id": "u1ehzCsq6s0",
-        "title": "Lagan Lagi Ep 37 | 11 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB |",
-        "episode": 37,
-        "date": "2026-12-11",
-        "published": "2026-12-11T17:00:10Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/u1ehzCsq6s0/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
-      },
-      {
-        "id": "zkIJRY3vtHE",
-        "title": "Lagan Lagi Ep 36 | 10 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
-        "episode": 36,
-        "date": "2026-12-10",
-        "published": "2026-12-10T17:00:08Z",
-        "source": "ARY Digital",
-        "channelId": "arydigital",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": false,
-        "thumbnail": "https://i.ytimg.com/vi/zkIJRY3vtHE/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
       },
       {
         "id": "zptfzGBbndw",
@@ -30891,7 +30847,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ahhLsNlZfoY/hqdefault.jpg",
-        "checkedAt": "2026-12-23T19:05:44.613112+00:00"
+        "checkedAt": "2027-01-01T23:49:29.352058+00:00"
       }
     ]
   },
@@ -30911,7 +30867,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/ohj-GMdpmZI/hqdefault.jpg",
-        "checkedAt": "2026-12-23T19:05:44.613112+00:00"
+        "checkedAt": "2027-01-01T23:49:29.352058+00:00"
       }
     ]
   },
@@ -30932,22 +30888,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/SQCuh7bJK_c/hqdefault.jpg",
         "checkedAt": "2026-12-23T19:05:44.613112+00:00"
-      },
-      {
-        "id": "dbSx1fO7lb8",
-        "title": "Zehar-e-Mohabbat - Episode 34 [Eng Sub] - 13th Dec 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
-        "episode": 34,
-        "date": "2026-12-13",
-        "published": "2026-12-13T17:00:11Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/dbSx1fO7lb8/hqdefault.jpg",
-        "checkedAt": "2026-12-18T19:49:20.209626+00:00"
       }
     ]
   },
@@ -31232,42 +31172,6 @@
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GLVCe0bFBXw/hqdefault.jpg",
         "checkedAt": "2026-12-19T20:50:15.030892+00:00"
-      }
-    ]
-  },
-  "hum-aangan": {
-    "episodes": [
-      {
-        "id": "1c3AuSTAQWs",
-        "title": "Aangan - Last Ep 27 [Eng Sub] 1st Jan 2027  [Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain]",
-        "episode": 27,
-        "date": "2027-01-01",
-        "published": "2027-01-01T16:00:12Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": false,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/1c3AuSTAQWs/hqdefault.jpg",
-        "checkedAt": "2027-01-01T17:34:19.036312+00:00"
-      },
-      {
-        "id": "jTnnEFsorIA",
-        "title": "Aangan - Episode 26 - Flashback [ Sajal Ali, Ahad Raza Mir, Ahsan Khan, Mawra Hussain ]",
-        "episode": 26,
-        "date": "2027-01-01",
-        "published": "2027-01-01T14:45:35Z",
-        "source": "HUM TV",
-        "channelId": "hum",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/jTnnEFsorIA/hqdefault.jpg",
-        "checkedAt": "2027-01-01T17:34:19.036312+00:00"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:34:31.834720+05:00",
+  "generatedAt": "2027-01-02T04:49:48.104475+05:00",
   "shows": {
     "harpalgeo-mohabbat": {
       "lastAttempt": "2026-10-12T20:10:58.070876+05:00",
@@ -17,13 +17,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 27,
-        "time": "04:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2027-01-01"
       }
     },
     "harpalgeo-nashtar": {
@@ -45,7 +38,7 @@
       }
     },
     "harpalgeo-kaisa-yeh-ishq": {
-      "lastAttempt": "2026-12-25T23:48:27.948934+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.669487+05:00",
       "latestUpload": {
         "number": 62,
         "id": "0Yif1LS-bT4",
@@ -60,7 +53,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-uswa": {
-      "lastAttempt": "2026-12-25T23:48:27.950124+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.670940+05:00",
       "latestUpload": {
         "number": 61,
         "id": "txp-YOoDTys",
@@ -90,13 +83,6 @@
         "availableGB": true,
         "availablePK": true,
         "embeddable": true
-      },
-      "tvToday": {
-        "number": 44,
-        "time": "01:00",
-        "channel": "Har Pal Geo",
-        "source": "https://harpalgeo.tv/schedule",
-        "date": "2027-01-01"
       }
     },
     "hum-aangan": {
@@ -289,7 +275,7 @@
       }
     },
     "arydigital-tamasha-season-5": {
-      "lastAttempt": "2026-12-25T23:48:27.949278+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.669775+05:00",
       "fetchWarning": "HTTPError",
       "latestUpload": {
         "number": 76,
@@ -347,7 +333,7 @@
       }
     },
     "hum-aye-dil-aazma-nahi": {
-      "lastAttempt": "2026-12-25T23:48:27.950596+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.671278+05:00",
       "latestUpload": {
         "number": 36,
         "id": "LDu-XHAWJM4",
@@ -380,7 +366,7 @@
       }
     },
     "harpalgeo-beti-ka-ghar-konsa": {
-      "lastAttempt": "2026-12-25T23:48:27.950799+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.671524+05:00",
       "latestUpload": {
         "number": 65,
         "id": "_kbFqp2nfmM",
@@ -395,7 +381,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-deewar": {
-      "lastAttempt": "2026-12-25T23:48:27.950978+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.671694+05:00",
       "latestUpload": {
         "number": 84,
         "id": "nzE6TeRnstM",
@@ -418,7 +404,7 @@
       "latestPublisherSource": "https://arydigital.tv/drama/dr-bahu/"
     },
     "hum-ek-jhooti-kahani": {
-      "lastAttempt": "2026-12-25T23:48:27.951213+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.671964+05:00",
       "latestUpload": {
         "number": 28,
         "id": "dhJj0oDY58w",
@@ -433,7 +419,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-hadd": {
-      "lastAttempt": "2026-12-25T23:48:27.951242+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.671995+05:00",
       "latestUpload": {
         "number": 84,
         "id": "kbJ0_aO-2w0",
@@ -481,7 +467,7 @@
       }
     },
     "hum-leader": {
-      "lastAttempt": "2026-12-25T23:48:27.951509+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.672225+05:00",
       "latestUpload": {
         "number": 28,
         "id": "EQ-baUqmNaA",
@@ -519,7 +505,7 @@
       }
     },
     "hum-muamma": {
-      "lastAttempt": "2026-12-25T23:48:27.951531+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.672249+05:00",
       "latestUpload": {
         "number": 35,
         "id": "GYARaiI6JCo",
@@ -542,7 +528,7 @@
       "latestPublisherSource": "https://harpalgeo.tv/program/Muhafiz"
     },
     "hum-musafat": {
-      "lastAttempt": "2026-12-25T23:48:27.951728+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.672519+05:00",
       "latestUpload": {
         "number": 54,
         "id": "wqiKk2kIMA0",
@@ -557,7 +543,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-pehli-barish": {
-      "lastAttempt": "2026-12-25T23:48:27.951748+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.672541+05:00",
       "latestUpload": {
         "number": 41,
         "id": "vbSfVB_VkrM",
@@ -590,7 +576,7 @@
       }
     },
     "hum-sirf-shabana": {
-      "lastAttempt": "2026-12-25T23:48:27.952123+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.672675+05:00",
       "latestUpload": {
         "number": 31,
         "id": "T-rg8ZWoMeI",
@@ -659,40 +645,40 @@
       }
     },
     "geonews-dolly-darling": {
-      "lastAttempt": "2026-12-25T23:48:27.952352+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.672890+05:00"
     },
     "dunya-g-sarkar": {
-      "lastAttempt": "2026-12-25T23:48:27.952381+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.672922+05:00"
     },
     "dunya-hasb-e-haal": {
-      "lastAttempt": "2026-12-25T23:48:27.952969+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.673394+05:00"
     },
     "geonews-hasna-mana-hai": {
-      "lastAttempt": "2026-12-25T23:48:27.952993+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.673417+05:00"
     },
     "dunya-joke-dar-joke": {
-      "lastAttempt": "2026-12-25T23:48:27.953047+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.673444+05:00"
     },
     "expressnews-khabardar": {
-      "lastAttempt": "2026-12-25T23:48:27.953061+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.674086+05:00"
     },
     "geonews-khabarnaak": {
-      "lastAttempt": "2026-12-25T23:48:27.953070+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.674125+05:00"
     },
     "dunya-mazaaq-raat-muzakraat": {
-      "lastAttempt": "2026-12-25T23:48:27.953078+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.674144+05:00"
     },
     "dunya-siyasi-theatre": {
-      "lastAttempt": "2026-12-25T23:48:27.953098+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.674171+05:00"
     },
     "dunya-zaban-daraz": {
-      "lastAttempt": "2026-12-25T23:48:27.953108+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.674183+05:00"
     },
     "harpalgeo-aik-thi-rania": {
-      "lastAttempt": "2026-12-25T23:48:27.953118+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.674193+05:00"
     },
     "hum-alif": {
-      "lastAttempt": "2026-12-25T23:48:27.953254+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.674379+05:00",
       "latestUpload": {
         "number": 42,
         "id": "pDRBv-wvO-4",
@@ -707,7 +693,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "arydigital-angna": {
-      "lastAttempt": "2026-12-25T23:48:27.953285+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.674402+05:00",
       "fetchWarning": "HTTPError",
       "latestUpload": {
         "number": 66,
@@ -786,7 +772,7 @@
       }
     },
     "arydigital-beti": {
-      "lastAttempt": "2026-12-25T23:48:27.953470+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.674685+05:00",
       "fetchWarning": "HTTPError",
       "latestUpload": {
         "number": 43,
@@ -802,7 +788,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-bin-roye": {
-      "lastAttempt": "2026-12-25T23:48:27.953625+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.674848+05:00",
       "latestUpload": {
         "number": 16,
         "id": "TurBvNv76Q4",
@@ -847,7 +833,7 @@
       }
     },
     "arydigital-chand-tara": {
-      "lastAttempt": "2026-12-25T23:48:27.953657+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.674879+05:00",
       "fetchWarning": "HTTPError"
     },
     "arydigital-cheekh": {
@@ -866,7 +852,7 @@
       }
     },
     "hum-chupke-chupke": {
-      "lastAttempt": "2026-12-25T23:48:27.953846+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.675130+05:00",
       "latestUpload": {
         "number": 26,
         "id": "AJZuPyQQvN8",
@@ -881,7 +867,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-dewangi": {
-      "lastAttempt": "2026-12-25T23:48:27.953873+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.675161+05:00"
     },
     "harpalgeo-dil-e-momin": {
       "lastAttempt": "2026-10-12T20:10:59.966258+05:00",
@@ -902,7 +888,7 @@
       }
     },
     "hum-diyar-e-dil": {
-      "lastAttempt": "2026-12-25T23:48:28.152343+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.840417+05:00",
       "latestUpload": {
         "number": 32,
         "id": "MECejw5F6wU",
@@ -947,7 +933,7 @@
       }
     },
     "hum-ehd-e-wafa": {
-      "lastAttempt": "2026-12-25T23:48:28.152396+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.840456+05:00",
       "latestUpload": {
         "number": 24,
         "id": "r9GHXVoxRVs",
@@ -962,7 +948,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-fairy-tale": {
-      "lastAttempt": "2026-12-25T23:48:28.152419+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.840473+05:00",
       "latestUpload": {
         "number": 30,
         "id": "7Q8HIxnOuOs",
@@ -977,7 +963,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-fairy-tale-2": {
-      "lastAttempt": "2026-12-25T23:48:28.152434+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.840487+05:00",
       "latestUpload": {
         "number": 30,
         "id": "7Q8HIxnOuOs",
@@ -1043,7 +1029,7 @@
       }
     },
     "harpalgeo-heer-da-hero": {
-      "lastAttempt": "2026-12-25T23:48:28.152449+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.840501+05:00",
       "latestUpload": {
         "number": 30,
         "id": "fG2WXTfjl7M",
@@ -1058,7 +1044,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-hum-tum": {
-      "lastAttempt": "2026-12-25T23:48:28.153064+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.840945+05:00",
       "latestUpload": {
         "number": 30,
         "id": "5mFVH0zIQeo",
@@ -1073,7 +1059,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-humsafar": {
-      "lastAttempt": "2026-12-25T23:48:28.153096+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.840980+05:00",
       "latestUpload": {
         "number": 22,
         "id": "VQAE_Qz6G48",
@@ -1103,7 +1089,7 @@
       }
     },
     "hum-ishq-murshid": {
-      "lastAttempt": "2026-12-25T23:48:28.153111+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.840994+05:00",
       "latestUpload": {
         "number": 31,
         "id": "3dCQ4g1DwB0",
@@ -1118,7 +1104,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-jaan-nisar": {
-      "lastAttempt": "2026-12-25T23:48:28.153132+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.841007+05:00",
       "latestUpload": {
         "number": 65,
         "id": "gYVborPPkS4",
@@ -1133,7 +1119,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-jaan-se-pyara-juni": {
-      "lastAttempt": "2026-12-25T23:48:28.172695+05:00"
+      "lastAttempt": "2027-01-02T04:49:46.946169+05:00"
     },
     "arydigital-jaan-e-jahan": {
       "lastAttempt": "2026-10-12T20:13:27.715764+05:00",
@@ -1151,7 +1137,7 @@
       }
     },
     "hum-jafaa": {
-      "lastAttempt": "2026-12-25T23:48:28.222242+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.959231+05:00",
       "latestUpload": {
         "number": 32,
         "id": "UlzboTWVVkk",
@@ -1181,7 +1167,7 @@
       }
     },
     "arydigital-jeeto-pakistan": {
-      "lastAttempt": "2026-12-25T23:48:28.222269+05:00",
+      "lastAttempt": "2027-01-02T04:49:46.959260+05:00",
       "fetchWarning": "HTTPError"
     },
     "harpalgeo-jhoom": {
@@ -1236,11 +1222,11 @@
       }
     },
     "arydigital-kaisi-teri-khudgarzi": {
-      "lastAttempt": "2026-12-25T23:48:28.266453+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.038604+05:00",
       "fetchWarning": "HTTPError"
     },
     "harpalgeo-khaali-haath": {
-      "lastAttempt": "2026-12-25T23:48:28.424238+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.042345+05:00",
       "latestUpload": {
         "number": 25,
         "id": "6AeiH2oGo8M",
@@ -1273,16 +1259,16 @@
       }
     },
     "dunya-khabaryar": {
-      "lastAttempt": "2026-12-25T23:48:28.427503+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.109624+05:00"
     },
     "dunya-khabarzar": {
-      "lastAttempt": "2026-12-25T23:48:28.427528+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.109656+05:00"
     },
     "harpalgeo-khuda-aur-muhabbat-3": {
-      "lastAttempt": "2026-12-25T23:48:28.427544+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.109672+05:00"
     },
     "hum-kuch-ankahi": {
-      "lastAttempt": "2026-12-25T23:48:28.433608+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.111211+05:00"
     },
     "arydigital-kuch-ankahi": {
       "lastAttempt": "2026-10-12T20:13:27.913486+05:00",
@@ -1300,11 +1286,11 @@
       }
     },
     "arydigital-loose-talk": {
-      "lastAttempt": "2026-12-25T23:48:28.433628+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.111232+05:00",
       "fetchWarning": "HTTPError"
     },
     "harpalgeo-mann-mast-malang": {
-      "lastAttempt": "2026-12-25T23:48:28.438426+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.185530+05:00",
       "latestUpload": {
         "number": 56,
         "id": "_tPCT_22sQk",
@@ -1319,7 +1305,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-mann-mayal": {
-      "lastAttempt": "2026-12-25T23:48:28.448773+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.190897+05:00",
       "latestUpload": {
         "number": 32,
         "id": "14wo7UNycVA",
@@ -1334,7 +1320,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-mannat-murad": {
-      "lastAttempt": "2026-12-25T23:48:28.448795+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.190929+05:00",
       "latestUpload": {
         "number": 33,
         "id": "OPmT7x3da5w",
@@ -1349,7 +1335,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-mast-mohabbat": {
-      "lastAttempt": "2026-12-25T23:48:28.453028+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.202609+05:00"
     },
     "arydigital-mayi-ri": {
       "lastAttempt": "2026-10-12T20:13:28.129706+05:00",
@@ -1367,7 +1353,7 @@
       }
     },
     "hum-meem-se-mohabbat": {
-      "lastAttempt": "2026-12-25T23:48:28.462281+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.218497+05:00",
       "latestUpload": {
         "number": 33,
         "id": "IkyPXN9BtfU",
@@ -1382,7 +1368,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-mere-humnasheen": {
-      "lastAttempt": "2026-12-25T23:48:28.462303+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.218519+05:00"
     },
     "arydigital-mere-humsafar": {
       "lastAttempt": "2026-10-12T20:13:28.355389+05:00",
@@ -1400,7 +1386,7 @@
       }
     },
     "harpalgeo-mohabbat-tumse-nafrat-hai": {
-      "lastAttempt": "2026-12-25T23:48:28.463222+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.255718+05:00",
       "latestUpload": {
         "number": 29,
         "id": "fLNsys-qTLc",
@@ -1415,7 +1401,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-mushk": {
-      "lastAttempt": "2026-12-25T23:48:28.640920+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.262337+05:00",
       "latestUpload": {
         "number": 49,
         "id": "eqTjzTPa2wc",
@@ -1430,7 +1416,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-nadaan": {
-      "lastAttempt": "2026-12-25T23:48:28.649377+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.374765+05:00",
       "latestUpload": {
         "number": 8,
         "id": "6Ui0psrX1MY",
@@ -1460,7 +1446,7 @@
       }
     },
     "hum-parizaad": {
-      "lastAttempt": "2026-12-25T23:48:28.649398+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.374796+05:00",
       "latestUpload": {
         "number": 27,
         "id": "ItJJFiDNDA8",
@@ -1490,7 +1476,7 @@
       }
     },
     "hum-pyar-ke-sadqay": {
-      "lastAttempt": "2026-12-25T23:48:28.649411+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.374810+05:00",
       "latestUpload": {
         "number": 30,
         "id": "IEvPIitFvZc",
@@ -1523,7 +1509,7 @@
       }
     },
     "arydigital-quddusi-sahab-ki-bewah": {
-      "lastAttempt": "2026-12-25T23:48:28.649423+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.374823+05:00",
       "fetchWarning": "HTTPError"
     },
     "arydigital-qurban": {
@@ -1542,10 +1528,10 @@
       }
     },
     "harpalgeo-radd": {
-      "lastAttempt": "2026-12-25T23:48:28.660403+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.460979+05:00"
     },
     "hum-ranjha-ranjha-kardi": {
-      "lastAttempt": "2026-12-25T23:48:28.711892+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.482497+05:00",
       "latestUpload": {
         "number": 31,
         "id": "f-_RICU3NLs",
@@ -1560,7 +1546,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-raqs-e-bismil": {
-      "lastAttempt": "2026-12-25T23:48:28.711915+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.482525+05:00"
     },
     "harpalgeo-ruposh": {
       "lastAttempt": "2026-10-12T20:13:28.894750+05:00",
@@ -1568,7 +1554,7 @@
       "posterSource": "Official broadcaster"
     },
     "hum-sang-e-mah": {
-      "lastAttempt": "2026-12-25T23:48:28.711929+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.482543+05:00",
       "latestUpload": {
         "number": 26,
         "id": "uAVW_qeRVS4",
@@ -1583,10 +1569,10 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "dunya-seeti-41": {
-      "lastAttempt": "2026-12-25T23:48:28.711940+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.482558+05:00"
     },
     "harpalgeo-sirf-tum": {
-      "lastAttempt": "2026-12-25T23:48:28.711952+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.482573+05:00",
       "latestUpload": {
         "number": 48,
         "id": "6bLBGa00gaQ",
@@ -1634,7 +1620,7 @@
       }
     },
     "hum-suno-chanda": {
-      "lastAttempt": "2026-12-25T23:48:28.726419+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.519526+05:00",
       "latestUpload": {
         "number": 29,
         "id": "dwtEbx-1W7c",
@@ -1649,10 +1635,10 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "hum-suno-chanda-2": {
-      "lastAttempt": "2026-12-25T23:48:28.726439+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.519552+05:00"
     },
     "harpalgeo-tere-aany-se": {
-      "lastAttempt": "2026-12-25T23:48:28.726453+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.519570+05:00",
       "latestUpload": {
         "number": 37,
         "id": "tv32nY1IIEw",
@@ -1667,7 +1653,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-tere-bin": {
-      "lastAttempt": "2026-12-25T23:48:28.751711+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.569133+05:00",
       "latestUpload": {
         "number": 58,
         "id": "DQRz8reIU8c",
@@ -1682,7 +1668,7 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "harpalgeo-tere-bin-2": {
-      "lastAttempt": "2026-12-25T23:48:28.753059+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.630588+05:00",
       "latestUpload": {
         "number": 57,
         "id": "5L72m71en8k",
@@ -1697,10 +1683,10 @@
       "posterSource": "Official YouTube thumbnail"
     },
     "geonews-the-shareef-show-mubarak-ho": {
-      "lastAttempt": "2026-12-25T23:48:28.876156+05:00"
+      "lastAttempt": "2027-01-02T04:49:47.716555+05:00"
     },
     "hum-udaari": {
-      "lastAttempt": "2026-12-25T23:48:28.876189+05:00",
+      "lastAttempt": "2027-01-02T04:49:47.716579+05:00",
       "latestUpload": {
         "number": 25,
         "id": "5nEvb6b5Mbk",

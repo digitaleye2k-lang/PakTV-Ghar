@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:34:32.539788Z",
+  "updatedAt": "2027-01-01T23:49:48.843587Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -37,17 +37,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
-      "name": "Radio Pakistan Multan MW",
-      "city": "Punjab",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8034/stream",
-      "homepage": "https://radio.gov.pk/",
-      "codec": "MP3",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
       "name": "Radio Pakistan Lahore",
       "city": "Pakistan",
@@ -56,6 +45,17 @@
       "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
       "codec": "MP3",
       "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
+      "name": "Radio Pakistan Multan MW",
+      "city": "Punjab",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream",
+      "homepage": "https://radio.gov.pk/",
+      "codec": "MP3",
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
