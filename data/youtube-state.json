@@ -1,6 +1,6 @@
 {
-  "quotaDay": "2026-12-31",
-  "dailySearches": 24,
+  "quotaDay": "2027-01-01",
+  "dailySearches": 8,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -30157,7 +30157,23 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/0Yif1LS-bT4/hqdefault.jpg",
-        "checkedAt": "2026-12-23T01:27:47.147869+00:00"
+        "checkedAt": "2027-01-01T16:24:48.692770+00:00"
+      },
+      {
+        "id": "OgVDeLaWZwU",
+        "title": "Kaisa Yeh Ishq 2nd Last Episode 61 [Eng Sub] Zoha Tauqeer - Hashaam Khan | 11th October 2026",
+        "episode": 61,
+        "date": "2026-10-11",
+        "published": "2026-10-11T17:00:19Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/OgVDeLaWZwU/hqdefault.jpg",
+        "checkedAt": "2027-01-01T16:24:48.692770+00:00"
       }
     ],
     "harpalgeo-uswa": [
@@ -30819,8 +30835,42 @@
         "thumbnail": "https://i.ytimg.com/vi/V3dPZzKCLHo/hqdefault.jpg",
         "checkedAt": "2026-12-31T23:41:50.216045+00:00"
       }
+    ],
+    "harpalgeo-khafa": [
+      {
+        "id": "a9dQf24F62I",
+        "title": "Khafa Last Episode 44 | 𝐁𝐞𝐬𝐭 𝐌𝐨𝐦𝐞𝐧𝐭 𝟎4 | Mikaal Zulfiqar - Hira Mani | HAR PAL GEO",
+        "episode": 44,
+        "date": "2026-12-31",
+        "published": "2026-12-31T22:30:01Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/a9dQf24F62I/hqdefault.jpg",
+        "checkedAt": "2027-01-01T16:24:48.692770+00:00"
+      },
+      {
+        "id": "gSq6N9R56Uw",
+        "title": "Khafa Last Episode 44 [Eng Sub] Mikaal Zulfiqar - Hira Mani | 31st December 2026 | HAR PAL GEO",
+        "episode": 44,
+        "date": "2026-12-31",
+        "published": "2026-12-31T16:00:07Z",
+        "source": "Har Pal Geo",
+        "channelId": "harpalgeo",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/gSq6N9R56Uw/hqdefault.jpg",
+        "checkedAt": "2027-01-01T16:24:48.692770+00:00"
+      }
     ]
   },
-  "cursor": 6,
+  "cursor": 10,
   "apiValidated": true
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:10:31.617889Z",
+  "updatedAt": "2027-01-01T16:25:13.130811Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -114,6 +114,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
+      "name": "Radio Pakistan Multan",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "codec": "MP3",
+      "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "35e8c983-748e-4e46-b079-493083b2309d",
       "name": "FM 93 Karachi",
       "city": "Sindh",
@@ -144,17 +155,6 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
-      "name": "Radio Pakistan Multan",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "codec": "MP3",
-      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {

@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "weekday": "Friday",
   "timezone": "Asia/Karachi",
-  "generatedAt": "2027-01-01T12:10:26.725575+05:00",
+  "generatedAt": "2027-01-01T21:25:07.920038+05:00",
   "items": [
     {
       "name": "Bayhiss",
@@ -235,8 +235,8 @@
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "HEY FAM",
-      "showId": "arydigital-hey-fam",
+      "name": "Dar-e-Nijaat",
+      "showId": "arydigital-dar-e-nijaat",
       "channel": "ARY Digital",
       "time": "20:00",
       "episode": null,
@@ -255,7 +255,7 @@
       "sourceLabel": "Official broadcaster"
     },
     {
-      "name": "Sheroes - Feature...",
+      "name": "Sheroes",
       "showId": null,
       "channel": "Har Pal Geo",
       "time": "20:00",
