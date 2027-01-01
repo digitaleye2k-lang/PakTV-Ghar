@@ -1,30 +1,294 @@
-[{"id":"new-pakghartv","date":"2026-12-20","title":"Welcome to the new PakGharTV","sub":"A brand-new look, a new name, and a lot of new things to watch, play and install. Here's everything that changed, and what's coming next.","tag":"Announcement","read":"7 min read",
-"body":[
-["p","PakGharTV started life as \"PakTV Ghar\": a simple page of links to Pakistani dramas on YouTube. It worked, but it looked dated, it was cluttered, and finding the next episode of a show took far too many clicks. Over the past few weeks we rebuilt almost all of it. This post walks through what's new, what's gone, and what's on the way."],
-["h2","A new name and a new look"],
-["p","We're now <b>PakGharTV</b>, to match our web address, pakghartv.eu.cc. The old red play-button logo looked a bit too much like YouTube, so it's been replaced by the new <b>pak<i>ghar</i>tv</b> wordmark, with a small rooftop over \"ghar\", because this is meant to feel like home."],
-["p","The whole site now follows a layout you already know how to use. If you've used YouTube, you'll feel at home straight away."],
-["ul",["A clean sidebar with simple line icons, grouped into <b>Explore</b> and <b>You</b>. Hover over an item for a soft grey highlight.","A ☰ button to hide the sidebar completely, so videos get the whole screen. The site remembers your choice.","A search bar and category chips that stay pinned together at the top as you scroll, and turn see-through so they don't block the videos.","Video cards with the length in the corner, a red LIVE badge for live streams, the channel's badge, and \"2 hours ago\" in place of raw dates.","The heart and playlist buttons now appear on the thumbnail itself when you hover, so the cards stay tidy.","On phones, a simple five-tab bar at the bottom (Home, TV Shows, Movies, Playlists and More), with everything else one tap away."]],
-["h2","A better place to watch"],
-["p","The watch page got the biggest rework. When you open a video, the page behind it now blurs and dims, so nothing distracts from what you're watching. The player comes first, then the title, the channel and all your buttons in one tidy row, then the description and comments. On the right, a compact <b>Up next</b> list keeps the next video ready."],
-["ul",["<b>Likes, dislikes and comments</b> are shared with everyone watching on PakGharTV.","<b>Full episode lists:</b> when you open a drama, every episode we can find is listed under the player, in order.","<b>Continue watching</b> on the home page takes you straight back to where you left off.","Videos that can't play on other websites open on YouTube instead, rather than showing a broken player."]],
-["h2","Everything you can find now"],
-["p","PakGharTV now pulls the latest uploads automatically from the official channels of Pakistani broadcasters and creators, every few hours. We only list official channels, and we check subscriber counts so impostor channels can't sneak in. The site now has:"],
-["ul",["<b>TV Shows:</b> HUM TV, ARY Digital, Har Pal Geo, Green TV and more, newest episodes first.","<b>Movies:</b> full-length Pakistani films from the official film channels.","<b>Comedy, Music, Sports and News</b>, plus live 24/7 news streams. News now stays in its own tab rather than filling your home page.","<b>Live Radio:</b> 29 Pakistani stations, with animated visualisers while they play.","<b>Creators:</b> famous Pakistani YouTubers and vloggers, from Zaid Ali T and Sham Idrees to Rajab's Family, Shahveer Jafry, Sistrology and Waqar Zaka.","<b>Gaming:</b> Pakistani gamers like MrJayPlays and Star Anonymous, including their live streams.","<b>Cooking:</b> recipes from Pakistan's favourite food channels.","<b>Random:</b> can't decide? Press 🎲 and we'll pick something for you.","<b>Channel pages:</b> tap any channel name to see all of its videos in one place.","<b>Dailymotion:</b> recent videos from official Pakistani channels on Dailymotion, alongside YouTube."]],
-["h2","Your own playlists and favourites"],
-["p","Make as many playlists as you like and play them back to back, with Next, Previous and Shuffle. Anything you heart goes straight into a ❤️ <b>Favourites</b> playlist automatically. Everything is saved on your own device: no account, no sign-up, nothing to remember."],
-["h2","Free games, right here"],
-["p","We teamed up with our sister site <b>Retro World</b> to bring over 100 free games to PakGharTV. They play right inside the site, with no download and no new tab: ludo, chess, snooker, racing, puzzles, platformers and much more. A fresh set of <b>Playables</b> is featured on the home page every month, and the full collection lives in the <b>Games</b> tab."],
-["h2","PakGharTV as an app"],
-["p","The new <b>Apps</b> tab has the brand-new <b>PakGharTV app for Android</b>. It's tiny, and it plays videos full-screen in landscape with the back button working like you'd expect. Not on Android? Press <b>Install on this device</b> to add PakGharTV to your PC, iPhone or tablet straight from your browser. You'll also find our other free apps there, including the <b>GymStart</b> beginner gym coach and the Retro World games apps."],
-["h2","What we removed"],
-["p","A cleaner site meant letting a few things go. The visitor counter, the old pop-up ads, the community chat and the extra side pages (Yaadein, Apna Pakistan and Desi Zaika) are gone. The old category pages that kept breaking have all been rebuilt."],
-["h2","Coming soon: share your own videos, games and music"],
-["p","This is the part we're most excited about. We're building a way for <b>you</b> to upload to PakGharTV and Retro World:"],
-["ul",["🎬 <b>Your videos:</b> short films, vlogs, cooking, comedy and more.","🎮 <b>Your games:</b> browser games you've made, playable by everyone on Retro World and PakGharTV.","🎵 <b>Your songs:</b> original music from Pakistani artists, big and small."]],
-["p","Creators will also be able to <b>earn money</b> from what they share, through a monetisation programme across PakGharTV and Retro World. We'll share the details, including how it works, how earnings are shared and who can join, before it opens. For now: it's coming, and we want Pakistani creators to be paid for their work."],
-["callout","<b>Coming soon.</b> Uploads and creator monetisation aren't open yet. Keep an eye on this blog, where we'll announce when you can start."],
-["h2","Thank you"],
-["p","PakGharTV is made for Pakistanis at home and the millions of us living abroad who miss our dramas, our music and our news. If something doesn't work, or you have an idea, we'd love to hear it. Shukriya for watching, and welcome home."],
-["sign","The PakGharTV team"]
-]}]
+[
+ {
+  "id": "spotlight-launch",
+  "date": "2027-01-01",
+  "title": "Introducing Ghar Spotlight: your video, on PakGharTV",
+  "sub": "Pakistani creators can now send us their YouTube videos. We check every one by hand, and the best are featured for viewers at home and abroad",
+  "tag": "New feature",
+  "read": "6 min read",
+  "body": [
+   [
+    "img",
+    {
+     "src": "./images/spotlight/spotlight-hero.jpg",
+     "alt": "Ghar Spotlight: your video, on PakGharTV",
+     "cap": ""
+    }
+   ],
+   [
+    "p",
+    "Happy New Year from all of us at PakGharTV! We're starting 2027 with something we've wanted to build since day one: a place on PakGharTV for <b>your</b> videos."
+   ],
+   [
+    "p",
+    "Pakistan is full of talented people making brilliant things on YouTube: food vloggers in Lahore, travel channels exploring Hunza and Swat, comedians in Karachi, musicians recording in their bedrooms in Birmingham and Bradford, students explaining science in Urdu. Many of them make wonderful videos that too few people ever see. <b>Ghar Spotlight</b> is our way of helping to change that."
+   ],
+   [
+    "h2",
+    "What is Ghar Spotlight?"
+   ],
+   [
+    "p",
+    "Ghar Spotlight is a new section of PakGharTV where we feature videos sent in by the community. If you've made something you're proud of, you can send us the YouTube link. Our team reviews every submission by hand, and approved videos appear on the Spotlight page, with the best ones also shown on the PakGharTV home page."
+   ],
+   [
+    "callout",
+    "<b>The best part:</b> your video plays through YouTube's own player. Every view counts on your channel, and any YouTube ad money stays with you. We never download, copy or re-upload anything."
+   ],
+   [
+    "h2",
+    "How it works"
+   ],
+   [
+    "img",
+    {
+     "src": "./images/spotlight/spotlight-steps.jpg",
+     "alt": "Four steps: paste your link, instant check, team review, you're featured",
+     "cap": ""
+    }
+   ],
+   [
+    "ul",
+    [
+     "<b>1. Paste your link.</b> Open the Spotlight page, choose <b>Submit a video</b>, and paste the link to your YouTube video. Normal videos and Shorts both work.",
+     "<b>2. Instant check.</b> The site checks straight away that the video is Public and that embedding is allowed. It also fills in the title and channel name for you.",
+     "<b>3. Team review.</b> A real person from PakGharTV watches your video and checks it against YouTube's rules and ours. We aim to do this within 7 days.",
+     "<b>4. You're featured.</b> Once approved, your video goes live on Spotlight. Special picks get a gold <b>★ Featured</b> badge and a place on the home page."
+    ]
+   ],
+   [
+    "p",
+    "You don't need an account or an email address. The <b>My submissions</b> tab shows whether each of your videos is waiting, live or not accepted, and gives a short reason when a video isn't accepted."
+   ],
+   [
+    "h2",
+    "The rules"
+   ],
+   [
+    "p",
+    "We want Spotlight to be something the whole family can enjoy, and something creators can trust. That means every video must follow <b>YouTube's Community Guidelines</b> and the <b>PakGharTV rules</b>."
+   ],
+   [
+    "img",
+    {
+     "src": "./images/spotlight/spotlight-rules.jpg",
+     "alt": "What we feature and what is not allowed",
+     "cap": ""
+    }
+   ],
+   [
+    "ul",
+    [
+     "<b>It must be yours.</b> Send videos from your own channel, or from a channel that has given you permission.",
+     "<b>Public, with embedding on.</b> Private, unlisted-only and age-restricted videos can't play on other sites, so we can't show them.",
+     "<b>100% original.</b> No re-uploads of TV dramas, films, cricket matches, news clips, or songs you don't own. Background music must be licensed or royalty-free.",
+     "<b>Family-friendly and respectful.</b> No adult content, graphic violence, hate, or mocking any religion, sect, ethnicity, province or community.",
+     "<b>No politics or campaigning</b>, and no content attacking institutions or other countries.",
+     "<b>Honest.</b> No fake news, miracle cures, clickbait thumbnails, impersonation, betting, gambling, loan apps or crypto schemes.",
+     "<b>Children stay safe.</b> If children appear, they must be safe, supervised and appropriately dressed."
+    ]
+   ],
+   [
+    "p",
+    "We can decline any video, and we can remove an approved video at any time, for example if it changes after approval or receives a copyright claim. Being featured is free, and it doesn't mean we endorse a channel. If you ever want your video taken down, just email us and we'll remove it."
+   ],
+   [
+    "h2",
+    "How to turn on embedding"
+   ],
+   [
+    "p",
+    "Most videos already allow embedding, but if our check says yours doesn't, it only takes a minute to fix:"
+   ],
+   [
+    "ul",
+    [
+     "Open <b>YouTube Studio</b> and go to <b>Content</b>.",
+     "Click the video's title to open its details, then scroll down and click <b>Show more</b>.",
+     "Under <b>License</b>, tick <b>Allow embedding</b>, then press <b>Save</b>.",
+     "Come back to Spotlight and paste the link again."
+    ]
+   ],
+   [
+    "h2",
+    "What kind of videos are we looking for?"
+   ],
+   [
+    "p",
+    "Anything that celebrates Pakistan and Pakistanis: food and cooking, travel and vlogs, comedy and sketches, original music, short films and dramas, tech and gaming, sport and fitness, learning and how-to, and culture and heritage. Videos in Urdu, English, Punjabi, Sindhi, Pashto, Balochi, Saraiki and every other language of Pakistan are welcome, and so are creators from the Pakistani community anywhere in the world."
+   ],
+   [
+    "callout",
+    "<b>Be one of the first.</b> The Spotlight page is open now. The first videos we approve will be featured on the PakGharTV home page, so this is a great moment to get in early."
+   ],
+   [
+    "cta",
+    {
+     "href": "./spotlight.html",
+     "text": "★ Submit your video to Ghar Spotlight"
+    }
+   ],
+   [
+    "h2",
+    "Help us spread the word"
+   ],
+   [
+    "p",
+    "Know someone who makes great videos? Send them to <b>pakghartv.eu.cc/spotlight</b>. And if you're a creator who gets featured, tell your followers: the more people who visit, the more people see your work."
+   ],
+   [
+    "p",
+    "Shukriya for watching, sharing and being part of PakGharTV. We can't wait to see what you've made."
+   ],
+   [
+    "sign",
+    "The PakGharTV team"
+   ]
+  ]
+ },
+ {
+  "id": "new-pakghartv",
+  "date": "2026-12-20",
+  "title": "Welcome to the new PakGharTV",
+  "sub": "A brand-new look, a new name, and a lot of new things to watch, play and install. Here's everything that changed, and what's coming next.",
+  "tag": "Announcement",
+  "read": "7 min read",
+  "body": [
+   [
+    "p",
+    "PakGharTV started life as \"PakTV Ghar\": a simple page of links to Pakistani dramas on YouTube. It worked, but it looked dated, it was cluttered, and finding the next episode of a show took far too many clicks. Over the past few weeks we rebuilt almost all of it. This post walks through what's new, what's gone, and what's on the way."
+   ],
+   [
+    "h2",
+    "A new name and a new look"
+   ],
+   [
+    "p",
+    "We're now <b>PakGharTV</b>, to match our web address, pakghartv.eu.cc. The old red play-button logo looked a bit too much like YouTube, so it's been replaced by the new <b>pak<i>ghar</i>tv</b> wordmark, with a small rooftop over \"ghar\", because this is meant to feel like home."
+   ],
+   [
+    "p",
+    "The whole site now follows a layout you already know how to use. If you've used YouTube, you'll feel at home straight away."
+   ],
+   [
+    "ul",
+    [
+     "A clean sidebar with simple line icons, grouped into <b>Explore</b> and <b>You</b>. Hover over an item for a soft grey highlight.",
+     "A ☰ button to hide the sidebar completely, so videos get the whole screen. The site remembers your choice.",
+     "A search bar and category chips that stay pinned together at the top as you scroll, and turn see-through so they don't block the videos.",
+     "Video cards with the length in the corner, a red LIVE badge for live streams, the channel's badge, and \"2 hours ago\" in place of raw dates.",
+     "The heart and playlist buttons now appear on the thumbnail itself when you hover, so the cards stay tidy.",
+     "On phones, a simple five-tab bar at the bottom (Home, TV Shows, Movies, Playlists and More), with everything else one tap away."
+    ]
+   ],
+   [
+    "h2",
+    "A better place to watch"
+   ],
+   [
+    "p",
+    "The watch page got the biggest rework. When you open a video, the page behind it now blurs and dims, so nothing distracts from what you're watching. The player comes first, then the title, the channel and all your buttons in one tidy row, then the description and comments. On the right, a compact <b>Up next</b> list keeps the next video ready."
+   ],
+   [
+    "ul",
+    [
+     "<b>Likes, dislikes and comments</b> are shared with everyone watching on PakGharTV.",
+     "<b>Full episode lists:</b> when you open a drama, every episode we can find is listed under the player, in order.",
+     "<b>Continue watching</b> on the home page takes you straight back to where you left off.",
+     "Videos that can't play on other websites open on YouTube instead, rather than showing a broken player."
+    ]
+   ],
+   [
+    "h2",
+    "Everything you can find now"
+   ],
+   [
+    "p",
+    "PakGharTV now pulls the latest uploads automatically from the official channels of Pakistani broadcasters and creators, every few hours. We only list official channels, and we check subscriber counts so impostor channels can't sneak in. The site now has:"
+   ],
+   [
+    "ul",
+    [
+     "<b>TV Shows:</b> HUM TV, ARY Digital, Har Pal Geo, Green TV and more, newest episodes first.",
+     "<b>Movies:</b> full-length Pakistani films from the official film channels.",
+     "<b>Comedy, Music, Sports and News</b>, plus live 24/7 news streams. News now stays in its own tab rather than filling your home page.",
+     "<b>Live Radio:</b> 29 Pakistani stations, with animated visualisers while they play.",
+     "<b>Creators:</b> famous Pakistani YouTubers and vloggers, from Zaid Ali T and Sham Idrees to Rajab's Family, Shahveer Jafry, Sistrology and Waqar Zaka.",
+     "<b>Gaming:</b> Pakistani gamers like MrJayPlays and Star Anonymous, including their live streams.",
+     "<b>Cooking:</b> recipes from Pakistan's favourite food channels.",
+     "<b>Random:</b> can't decide? Press 🎲 and we'll pick something for you.",
+     "<b>Channel pages:</b> tap any channel name to see all of its videos in one place.",
+     "<b>Dailymotion:</b> recent videos from official Pakistani channels on Dailymotion, alongside YouTube."
+    ]
+   ],
+   [
+    "h2",
+    "Your own playlists and favourites"
+   ],
+   [
+    "p",
+    "Make as many playlists as you like and play them back to back, with Next, Previous and Shuffle. Anything you heart goes straight into a ❤️ <b>Favourites</b> playlist automatically. Everything is saved on your own device: no account, no sign-up, nothing to remember."
+   ],
+   [
+    "h2",
+    "Free games, right here"
+   ],
+   [
+    "p",
+    "We teamed up with our sister site <b>Retro World</b> to bring over 100 free games to PakGharTV. They play right inside the site, with no download and no new tab: ludo, chess, snooker, racing, puzzles, platformers and much more. A fresh set of <b>Playables</b> is featured on the home page every month, and the full collection lives in the <b>Games</b> tab."
+   ],
+   [
+    "h2",
+    "PakGharTV as an app"
+   ],
+   [
+    "p",
+    "The new <b>Apps</b> tab has the brand-new <b>PakGharTV app for Android</b>. It's tiny, and it plays videos full-screen in landscape with the back button working like you'd expect. Not on Android? Press <b>Install on this device</b> to add PakGharTV to your PC, iPhone or tablet straight from your browser. You'll also find our other free apps there, including the <b>GymStart</b> beginner gym coach and the Retro World games apps."
+   ],
+   [
+    "h2",
+    "What we removed"
+   ],
+   [
+    "p",
+    "A cleaner site meant letting a few things go. The visitor counter, the old pop-up ads, the community chat and the extra side pages (Yaadein, Apna Pakistan and Desi Zaika) are gone. The old category pages that kept breaking have all been rebuilt."
+   ],
+   [
+    "h2",
+    "Coming soon: share your own videos, games and music"
+   ],
+   [
+    "p",
+    "This is the part we're most excited about. We're building a way for <b>you</b> to upload to PakGharTV and Retro World:"
+   ],
+   [
+    "ul",
+    [
+     "🎬 <b>Your videos:</b> short films, vlogs, cooking, comedy and more.",
+     "🎮 <b>Your games:</b> browser games you've made, playable by everyone on Retro World and PakGharTV.",
+     "🎵 <b>Your songs:</b> original music from Pakistani artists, big and small."
+    ]
+   ],
+   [
+    "p",
+    "Creators will also be able to <b>earn money</b> from what they share, through a monetisation programme across PakGharTV and Retro World. We'll share the details, including how it works, how earnings are shared and who can join, before it opens. For now: it's coming, and we want Pakistani creators to be paid for their work."
+   ],
+   [
+    "callout",
+    "<b>Coming soon.</b> Uploads and creator monetisation aren't open yet. Keep an eye on this blog, where we'll announce when you can start."
+   ],
+   [
+    "h2",
+    "Thank you"
+   ],
+   [
+    "p",
+    "PakGharTV is made for Pakistanis at home and the millions of us living abroad who miss our dramas, our music and our news. If something doesn't work, or you have an idea, we'd love to hear it. Shukriya for watching, and welcome home."
+   ],
+   [
+    "sign",
+    "The PakGharTV team"
+   ]
+  ]
+ }
+]
