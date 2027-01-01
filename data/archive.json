@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T16:24:52.414295+00:00",
+  "generatedAt": "2027-01-01T17:34:22.352679+00:00",
   "dateTimezone": "UTC",
-  "cursor": 73,
-  "musicCursor": 6,
+  "cursor": 78,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -190,7 +190,7 @@
       "uploadsId": "UUc1BSASBDsE_XYOTxD9SNmA",
       "handle": "IjazAnsariFoodSecrets",
       "checkedAt": "2026-10-12T17:34:39.493333+00:00",
-      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
+      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
     },
     "greentv": {
       "youtubeId": "UCF2ltLX1dnPa6-L1paPaMzw",
@@ -400,28 +400,28 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2026-12-31T23:41:53.605944+00:00"
+      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2026-12-31T23:41:53.605944+00:00"
+      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-31T23:41:53.605944+00:00"
+      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2026-12-31T23:41:53.605944+00:00"
+      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
@@ -442,14 +442,14 @@
       "uploadsId": "UUVBXum_ntfgHgHCOYtGOmEw",
       "handle": "ZaidAliTVlogs",
       "checkedAt": "2026-12-20T00:47:14.825365+00:00",
-      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
+      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
     },
     "shamidrees": {
       "youtubeId": "UCmnt4lY5v9EQDWWE89OXrhQ",
       "uploadsId": "UUmnt4lY5v9EQDWWE89OXrhQ",
       "handle": "shamidrees",
       "checkedAt": "2026-12-20T00:47:14.825365+00:00",
-      "lastFetchedAt": "2026-12-27T19:51:40.666875+00:00"
+      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
     },
     "shamvlogs": {
       "youtubeId": "UC7qaNVPckYkv499IUZC8xQw",
@@ -17038,6 +17038,24 @@
       "availablePK": true,
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/AEhqSGUllNg/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "9F6XL69dvoo",
+      "title": "MFC Dil Wala Chicken Burger Recipe By ijaz Ansari | Famous Dil Wala Burger | MFC burger Recipe |",
+      "channel": "Ijaz Ansari Food Secrets",
+      "channelId": "ijazfood",
+      "youtubeChannelId": "UCc1BSASBDsE_XYOTxD9SNmA",
+      "category": "vloggers",
+      "genre": "Food & recipes",
+      "date": "2026-12-28",
+      "published": "2026-12-28T02:00:22Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 438,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/9F6XL69dvoo/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
     },
     {
@@ -66505,6 +66523,24 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
+      "id": "1luw9Cgkmyc",
+      "title": "Chicken Soup Recipe By ijaz Ansari | Restaurant Style Chicken Soup Banana Ka Tarika | Hot & Sour",
+      "channel": "Ijaz Ansari Food Secrets",
+      "channelId": "ijazfood",
+      "youtubeChannelId": "UCc1BSASBDsE_XYOTxD9SNmA",
+      "category": "vloggers",
+      "genre": "Food & recipes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T02:15:52Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 387,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/1luw9Cgkmyc/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
       "id": "Mvk3oV76WxU",
       "title": "Ya Ali Mushkil Kusha - Agha Khan Museum Toronto | Natasha Baig Live",
       "channel": "Natasha Baig",
@@ -66611,24 +66647,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/4bg-9aCopPU/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "Pxu_ijWWgO8",
-      "title": "PEHLI SI MUHABBAT - FULL MOVIE | SHEHERYAR MUNAWAR | MAYA ALI | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-11-15",
-      "published": "2026-11-15T15:00:20Z",
-      "description": "PEHLI SI MUHABBAT - FULL MOVIE | SHEHERYAR MUNAWAR | MAYA ALI | 14 Nov 2026 | ARY FILMS Pehli Si Muhabbat will give you a chance to dive into a world full of love, hate and intense emotions as the story revolves around a young guy who is madly in love with a girl to whom love is supreme and family is superior.",
-      "durationSeconds": 8862,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/Pxu_ijWWgO8/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "L1O-Gfahrrw",
@@ -67189,24 +67207,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "VMhPE9PVeKU",
-      "title": "DIL LAGI - FULL MOVIE | MEHWISH HAYAT | HUMAYUN SAEED | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-09-06",
-      "published": "2026-09-06T15:00:16Z",
-      "description": "DIL LAGI - FULL MOVIE | MEHWISH HAYAT | HUMAYUN SAEED | ARY FILMS | 5 SEPTEMBER 2026 | ARY FILMS Dil Lagi is a story where love is chasing Lovers and Lovers are chasing Love..",
-      "durationSeconds": 8721,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/VMhPE9PVeKU/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
-    },
-    {
       "id": "4ZjVJ7xDYHo",
       "title": "A Heartfelt Tribute to Pakistan Army | Ae Watan Ke Sajeele Jawano | Defence Day",
       "channel": "EMI Pakistan",
@@ -67241,24 +67241,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/e-1zjovjWiA/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "qHaUmAGJl0s",
-      "title": "NEELI ZINDA HAI - FULL MOVIE | URWA HOCANE | MOHIB MIRZA | SONIA MISHAL | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-08-23",
-      "published": "2026-08-23T15:00:34Z",
-      "description": "NEELI ZINDA HAI - FULL MOVIE | URWA HOCANE | MOHIB MIRZA | SONIA MISHAL | ARY FILMS | 22 AUGUST 2026 | ARY FILMS The story of a married couple Aman and Sumbul, who are trying to make up for lost time while dealing with supernatural forces. Directed By: Qasim Ali Mureed",
-      "durationSeconds": 8801,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/qHaUmAGJl0s/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "4o5508kTdT8",
@@ -67313,24 +67295,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/55ORabmXir8/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "XfeZyz2Y2tM",
-      "title": "PARWARISH - FULL MOVIE | SAMAR JAFRI | AINA ASIF | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-07-19",
-      "published": "2026-07-19T15:00:09Z",
-      "description": "TRAILER: PARWARISH | SAMAR JAFRI | AINA ASIF | NAUMAAN IJAZ | REHAM RAFIQ | 18 JULY 2026 | ARY FILMS PARWARISH – A gripping tale of generational conflict, where love turns into control, and independence feels like rebellion. Samar Jafri as Wali Jahangir",
-      "durationSeconds": 8877,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/XfeZyz2Y2tM/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "_vMrPyWJY28",
@@ -68537,24 +68501,6 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/Ot-0wmYeHNc/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "db-ee9yNMIg",
-      "title": "MERI ZINDAGI HAI TU - FULL MOVIE | HANIA AAMIR | BILAL ABBAS | ARY FILMS",
-      "channel": "ARY Films",
-      "channelId": "aryfilms",
-      "youtubeChannelId": "UC2PYniNHljOED9xNaMpiMiQ",
-      "category": "movies",
-      "genre": "Pakistani films & TV movies",
-      "date": "2026-05-10",
-      "published": "2026-05-10T16:01:03Z",
-      "description": "MERI ZINDAGI HAI TU - FULL MOVIE | HANIA AAMIR | BILAL ABBAS | 10 MAY 2026 | ARY FILMS Meri Zindagi Hai Tu brings together the most awaited duo, Hania Aamir and Bilal Abbas Khan, in a heartfelt story of love and destiny. Bilal Abbas Khan as Kamyar.",
-      "durationSeconds": 8842,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/db-ee9yNMIg/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
     },
     {
       "id": "IvZPdew21A4",
@@ -78511,24 +78457,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "Xk6wEFqP0GE",
-      "title": "WOHTI LAI KE JANI AYE – Shaan & Saima|“Main apni izat aur mohabat leke aya hun”|Full Pakistani Movie",
-      "channel": "MovieboxMovies",
-      "channelId": "movieboxmovies",
-      "youtubeChannelId": "UC8Artr_jqToYkRKjgjhezmw",
-      "category": "movies",
-      "genre": "Classic Pakistani Movies",
-      "date": "2019-12-14",
-      "published": "2019-12-14T09:00:07Z",
-      "description": "WOHTI LAI KE JANI AYE – Shaan & Saima A dramatic Punjabi film showcasing honor, love, and family values. Starring Shaan & Saima, this film captures the raw essence of Pakistani cinema. Filled with unforgettable dialogues, emotional drama, and intense storytelling, it remains cherished by audiences who love traditional Punjabi films.",
-      "durationSeconds": 9506,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/Xk6wEFqP0GE/hqdefault.jpg",
-      "sourceType": "youtube_search_verified_publisher"
-    },
-    {
       "id": "xBxU_OYf2f8",
       "title": "05. Karachi Mera - Talha Anjum ( Prod by Kishore & Jokhay )",
       "channel": "Talha Anjum",
@@ -79715,8 +79643,80 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/XZV8sKjyv60/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "ojpHAF8-IIU",
+      "title": "Raga Shivranjani",
+      "channel": "Jaubi",
+      "channelId": "jaubi",
+      "youtubeChannelId": "UC6s1zz1-t7rPf-4scKVYD8g",
+      "category": "music",
+      "genre": "Jazz & Fusion",
+      "date": "2016-05-27",
+      "published": "2016-05-27T07:24:28Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 368,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/ojpHAF8-IIU/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "I38WjGEzyBQ",
+      "title": "\"Vicky\" - Jaubi",
+      "channel": "Jaubi",
+      "channelId": "jaubi",
+      "youtubeChannelId": "UC6s1zz1-t7rPf-4scKVYD8g",
+      "category": "music",
+      "genre": "Jazz & Fusion",
+      "date": "2016-03-17",
+      "published": "2016-03-17T08:48:43Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 188,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/I38WjGEzyBQ/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "mzASNgboXc8",
+      "title": "Bayaan - Farda (Official Video)",
+      "channel": "Bayaan",
+      "channelId": "bayaan",
+      "youtubeChannelId": "UCqOLlRNuWqswf30c9AJC-Cg",
+      "category": "music",
+      "genre": "Indie & Alternative",
+      "date": "2015-12-06",
+      "published": "2015-12-06T15:35:46Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 271,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/mzASNgboXc8/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "umsrQSA2iOM",
+      "title": "Bayaan - Nahin Milta (Official Video)",
+      "channel": "Bayaan",
+      "channelId": "bayaan",
+      "youtubeChannelId": "UCqOLlRNuWqswf30c9AJC-Cg",
+      "category": "music",
+      "genre": "Indie & Alternative",
+      "date": "2015-05-17",
+      "published": "2015-05-17T08:02:58Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 303,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/umsrQSA2iOM/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable; Siddique Jaan: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; HUM TV Comedy: channel unavailable; Mazaaq Raat: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
