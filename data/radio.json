@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:42:09.629003Z",
+  "updatedAt": "2027-01-01T07:10:31.617889Z",
   "source": "Radio Browser community directory",
   "sourceUrl": "https://www.radio-browser.info/",
   "stations": [
@@ -37,17 +37,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
-      "name": "Radio Pakistan Lahore",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
-      "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "7a1339a6-c0ef-41b1-9d5b-9fa469ef3463",
       "name": "Radio Pakistan Multan MW",
       "city": "Punjab",
@@ -56,6 +45,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 96,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "cab938da-32c3-485b-81ef-a56701cf33e1",
+      "name": "Radio Pakistan Lahore",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
+      "homepage": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
+      "codec": "MP3",
+      "bitrate": 128,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -103,6 +103,17 @@
       "source": "Radio Browser (community directory)"
     },
     {
+      "id": "c46c844f-7fb2-4201-9cf0-55c4cfe23a79",
+      "name": "Mera FM 107.4 Lahore",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://samaalhr107-itelservices.radioca.st/stream",
+      "homepage": "https://www.merafm.com/radio-stations/",
+      "codec": "MP3",
+      "bitrate": 64,
+      "source": "Radio Browser (community directory)"
+    },
+    {
       "id": "35e8c983-748e-4e46-b079-493083b2309d",
       "name": "FM 93 Karachi",
       "city": "Sindh",
@@ -125,28 +136,6 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
-      "name": "Radio Pakistan Multan",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
-      "codec": "MP3",
-      "bitrate": 96,
-      "source": "Radio Browser (community directory)"
-    },
-    {
-      "id": "c46c844f-7fb2-4201-9cf0-55c4cfe23a79",
-      "name": "Mera FM 107.4 Lahore",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://samaalhr107-itelservices.radioca.st/stream",
-      "homepage": "https://www.merafm.com/radio-stations/",
-      "codec": "MP3",
-      "bitrate": 64,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "36be6e9b-4750-4164-a307-cb7e604f06fe",
       "name": "Radio Pakistan Hyderabad MW 1008 KHz",
       "city": "Sindh",
@@ -155,6 +144,17 @@
       "homepage": "https://radio.gov.pk/",
       "codec": "MP3",
       "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "6d7899e9-14d1-487b-b1e6-a00a73e23cc2",
+      "name": "Radio Pakistan Multan",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
+      "codec": "MP3",
+      "bitrate": 96,
       "source": "Radio Browser (community directory)"
     },
     {
@@ -169,23 +169,23 @@
       "source": "Radio Browser (community directory)"
     },
     {
-      "id": "e441e30a-a8bf-47c4-b294-9335d231cfe5",
-      "name": "SOUTUL QURAN PBC FM 93.4 ISLAMABAD",
-      "city": "Pakistan",
-      "genre": "Pakistani radio",
-      "stream": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
-      "homepage": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
-      "codec": "MP3",
-      "bitrate": 128,
-      "source": "Radio Browser (community directory)"
-    },
-    {
       "id": "dedfe164-38f0-4cce-a1f8-a241f3051bd3",
       "name": "BAHAWAL PUR MW STATION",
       "city": "Pakistan",
       "genre": "Pakistani radio",
       "stream": "https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4",
       "homepage": "https://www.radio.gov.pk/live-streaming",
+      "codec": "MP3",
+      "bitrate": 128,
+      "source": "Radio Browser (community directory)"
+    },
+    {
+      "id": "e441e30a-a8bf-47c4-b294-9335d231cfe5",
+      "name": "SOUTUL QURAN PBC FM 93.4 ISLAMABAD",
+      "city": "Pakistan",
+      "genre": "Pakistani radio",
+      "stream": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
+      "homepage": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
       "codec": "MP3",
       "bitrate": 128,
       "source": "Radio Browser (community directory)"
