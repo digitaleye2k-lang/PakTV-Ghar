@@ -1,6 +1,6 @@
 {
-  "quotaDay": "2027-01-01",
-  "dailySearches": 48,
+  "quotaDay": "2027-01-02",
+  "dailySearches": 8,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -67,7 +67,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kT5HHJDY8NA/hqdefault.jpg",
-        "checkedAt": "2026-12-24T18:53:50.140006+00:00"
+        "checkedAt": "2027-01-02T12:19:09.995028+00:00"
       }
     ],
     "hum-deewar": [
@@ -85,7 +85,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/nzE6TeRnstM/hqdefault.jpg",
-        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
+        "checkedAt": "2027-01-02T12:19:09.995028+00:00"
       },
       {
         "id": "bCe2W5uakAY",
@@ -101,7 +101,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/bCe2W5uakAY/hqdefault.jpg",
-        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
+        "checkedAt": "2027-01-02T12:19:09.995028+00:00"
       },
       {
         "id": "ym_DGbtvNNQ",
@@ -30680,24 +30680,6 @@
         "checkedAt": "2027-01-02T06:41:19.866236+00:00"
       }
     ],
-    "harpalgeo-humrahi": [
-      {
-        "id": "7MI7S4KsaXE",
-        "title": "Humrahi Last Episode 41 [Eng Sub] Presented by Happilac Paints & Sunsilk | 15th August 2026",
-        "episode": 41,
-        "date": "2026-08-15",
-        "published": "2026-08-15T16:02:42Z",
-        "source": "Har Pal Geo",
-        "channelId": "harpalgeo",
-        "sourceType": "youtube_api",
-        "kind": "youtube",
-        "embeddable": true,
-        "availableGB": true,
-        "availablePK": true,
-        "thumbnail": "https://i.ytimg.com/vi/7MI7S4KsaXE/hqdefault.jpg",
-        "checkedAt": "2026-12-19T09:22:50.469972+00:00"
-      }
-    ],
     "hum-aye-dil-aazma-nahi": [
       {
         "id": "LDu-XHAWJM4",
@@ -30713,7 +30695,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/LDu-XHAWJM4/hqdefault.jpg",
-        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
+        "checkedAt": "2027-01-02T12:19:09.995028+00:00"
       },
       {
         "id": "Gud4kMK5WrM",
@@ -30889,6 +30871,6 @@
       }
     ]
   },
-  "cursor": 30,
+  "cursor": 34,
   "apiValidated": true
 }
