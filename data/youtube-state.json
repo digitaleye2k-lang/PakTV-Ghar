@@ -1,6 +1,6 @@
 {
   "quotaDay": "2027-01-01",
-  "dailySearches": 32,
+  "dailySearches": 40,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -30591,7 +30591,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/iSsowAULHBM/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:30:03.557273+00:00"
       },
       {
         "id": "frN7IdIbEsI",
@@ -30607,7 +30607,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/frN7IdIbEsI/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:30:03.557273+00:00"
       }
     ],
     "arydigital-mirza-ki-heer": [
@@ -30625,7 +30625,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/JVflRbjyA3U/hqdefault.jpg",
-        "checkedAt": "2026-12-24T10:36:32.717103+00:00"
+        "checkedAt": "2027-01-02T00:30:03.557273+00:00"
       }
     ],
     "arydigital-toota-huwa-dil": [
@@ -30643,7 +30643,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/EeBtW9QO-ek/hqdefault.jpg",
-        "checkedAt": "2026-12-24T10:36:32.717103+00:00"
+        "checkedAt": "2027-01-02T00:30:03.557273+00:00"
       }
     ],
     "harpalgeo-beti-ka-ghar-konsa": [
@@ -30889,6 +30889,6 @@
       }
     ]
   },
-  "cursor": 22,
+  "cursor": 26,
   "apiValidated": true
 }

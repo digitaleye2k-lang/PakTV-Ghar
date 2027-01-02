@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T00:26:52.029011+00:00",
+  "generatedAt": "2027-01-02T00:30:06.972548+00:00",
   "dateTimezone": "UTC",
-  "cursor": 7,
-  "musicCursor": 6,
+  "cursor": 17,
+  "musicCursor": 12,
   "channels": {
     "geonews": {
       "youtubeId": "UC_vt34wimdCzdkrzVejwX9g",
@@ -400,42 +400,42 @@
       "uploadsId": "UU6s1zz1-t7rPf-4scKVYD8g",
       "handle": "Jaubi",
       "checkedAt": "2026-10-18T20:04:20.517484+00:00",
-      "lastFetchedAt": "2027-01-02T00:26:52.029011+00:00"
+      "lastFetchedAt": "2027-01-02T00:30:06.972548+00:00"
     },
     "atifs": {
       "youtubeId": "UC3FnOdo2ooBS4TrEcmwUR_Q",
       "uploadsId": "UU3FnOdo2ooBS4TrEcmwUR_Q",
       "handle": "AtifAslamOfficial",
       "checkedAt": "2026-10-18T19:47:58.539938+00:00",
-      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
+      "lastFetchedAt": "2027-01-02T00:30:06.972548+00:00"
     },
     "bayaan": {
       "youtubeId": "UCqOLlRNuWqswf30c9AJC-Cg",
       "uploadsId": "UUqOLlRNuWqswf30c9AJC-Cg",
       "handle": "BayaanOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
+      "lastFetchedAt": "2027-01-02T00:30:06.972548+00:00"
     },
     "abdulhannan": {
       "youtubeId": "UCZ1FCXu6uAhE6YkAsKQDGNg",
       "uploadsId": "UUZ1FCXu6uAhE6YkAsKQDGNg",
       "handle": "abdulhannanmusic",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2027-01-01T17:34:22.352679+00:00"
+      "lastFetchedAt": "2027-01-02T00:30:06.972548+00:00"
     },
     "hasanraheem": {
       "youtubeId": "UCaQvtCweOs1RpgFIO3-ezMA",
       "uploadsId": "UUaQvtCweOs1RpgFIO3-ezMA",
       "handle": "hasanraheem",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2027-01-01T23:49:32.536667+00:00"
+      "lastFetchedAt": "2027-01-02T00:30:06.972548+00:00"
     },
     "natashabaig": {
       "youtubeId": "UCfoMcYBhl7LM23G6tziMEYw",
       "uploadsId": "UUfoMcYBhl7LM23G6tziMEYw",
       "handle": "NatashaBaigOfficial",
       "checkedAt": "2026-10-18T22:19:00.832783+00:00",
-      "lastFetchedAt": "2027-01-01T23:49:32.536667+00:00"
+      "lastFetchedAt": "2027-01-02T00:30:06.972548+00:00"
     },
     "zaidalit": {
       "youtubeId": "UCVBXum_ntfgHgHCOYtGOmEw",
@@ -66325,42 +66325,6 @@
       "sourceType": "youtube_uploads_playlist"
     },
     {
-      "id": "cKa7Ko57KME",
-      "title": "WEEKEND @ HOME | SATURDAY  05 12 2026",
-      "channel": "PTV Home",
-      "channelId": "ptvhome",
-      "youtubeChannelId": "UCMfwlaPLGMn44BKvHv15yzA",
-      "category": "dramas",
-      "genre": "Classic & family dramas",
-      "date": "2026-12-05",
-      "published": "2026-12-05T15:10:22Z",
-      "description": "Weekend @ Home with Sundas Jameel is your perfect weekend companion — packed with lively conversations, inspiring guests, and fun-filled activities to brighten your day. In this episode, our special guests bring thought-provoking discussions, expert advice, and motivational stories to make your weekend more exciting and memorable. Guest: Abdul Raheem, Tahmina Yasmeen, Farhan Khan, Kushaf Sarwar",
-      "durationSeconds": 4517,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/cKa7Ko57KME/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
-      "id": "yI-0U24fSi0",
-      "title": "Ayat & Ghazal caught us Red Handed😱Game Challenge gone worst😭",
-      "channel": "Rajab's Family",
-      "channelId": "rajab",
-      "youtubeChannelId": "UC_niYoJcVwf5IVQZ6pJqgrg",
-      "category": "creators",
-      "genre": "Creators & vlogs",
-      "date": "2026-12-05",
-      "published": "2026-12-05T15:08:43Z",
-      "description": "Video from the publisher’s YouTube channel",
-      "durationSeconds": 2677,
-      "availableGB": true,
-      "availablePK": true,
-      "embeddable": true,
-      "thumbnail": "https://i.ytimg.com/vi/yI-0U24fSi0/hqdefault.jpg",
-      "sourceType": "youtube_uploads_playlist"
-    },
-    {
       "id": "Mvk3oV76WxU",
       "title": "Ya Ali Mushkil Kusha - Agha Khan Museum Toronto | Natasha Baig Live",
       "channel": "Natasha Baig",
@@ -79715,8 +79679,44 @@
       "embeddable": true,
       "thumbnail": "https://i.ytimg.com/vi/I38WjGEzyBQ/hqdefault.jpg",
       "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "mzASNgboXc8",
+      "title": "Bayaan - Farda (Official Video)",
+      "channel": "Bayaan",
+      "channelId": "bayaan",
+      "youtubeChannelId": "UCqOLlRNuWqswf30c9AJC-Cg",
+      "category": "music",
+      "genre": "Indie & Alternative",
+      "date": "2015-12-06",
+      "published": "2015-12-06T15:35:46Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 271,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/mzASNgboXc8/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
+    },
+    {
+      "id": "umsrQSA2iOM",
+      "title": "Bayaan - Nahin Milta (Official Video)",
+      "channel": "Bayaan",
+      "channelId": "bayaan",
+      "youtubeChannelId": "UCqOLlRNuWqswf30c9AJC-Cg",
+      "category": "music",
+      "genre": "Indie & Alternative",
+      "date": "2015-05-17",
+      "published": "2015-05-17T08:02:58Z",
+      "description": "Video from the publisher’s YouTube channel",
+      "durationSeconds": 303,
+      "availableGB": true,
+      "availablePK": true,
+      "embeddable": true,
+      "thumbnail": "https://i.ytimg.com/vi/umsrQSA2iOM/hqdefault.jpg",
+      "sourceType": "youtube_uploads_playlist"
     }
   ],
-  "lastError": "Legend Sam: channel unavailable; NESCAFÉ Basement: channel unavailable; Sajjad Ali: channel unavailable",
+  "lastError": "Legend Sam: channel unavailable; Mekaal Hasan Band: channel unavailable; Rahat Fateh Ali Khan: channel unavailable; Arooj Aftab: channel unavailable; Zamad Baig: channel unavailable; Hassan & Roshaan: channel unavailable",
   "notes": "Videos are links to original publishers, not stored here. Country availability can change."
 }
