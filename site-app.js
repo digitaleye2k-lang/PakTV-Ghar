@@ -1326,12 +1326,19 @@ const SPX_RULES=[
  ['A good fit for PakGharTV','Made by Pakistanis, at home or abroad, or about Pakistan and its culture, food, places and people. Urdu, English and regional languages are all welcome.']];
 state.spx=state.spx||{list:null,loading:false,tab:'watch',mine:null,cat:'all',check:null,msg:'',busy:false,review:null};
 let spxDbP=null,spxAdminP=null;
+/* capture a sign-in link's result before anything else touches the URL */
+(function(){try{const h=new URLSearchParams(location.hash.slice(1)),q=new URLSearchParams(location.search);const keep={};
+  if(h.get('access_token')&&h.get('refresh_token')){keep.at=h.get('access_token');keep.rt=h.get('refresh_token')}
+  if(h.get('error_description')||q.get('error_description'))keep.err=h.get('error_description')||q.get('error_description');
+  if(q.get('code'))keep.code=q.get('code');
+  if(q.get('token_hash'))keep.th=q.get('token_hash'),keep.tt=q.get('type')||'email';
+  if(Object.keys(keep).length){sessionStorage.setItem('pgh-spx-auth',JSON.stringify(keep));history.replaceState(null,'',location.pathname+'?review=1')}}catch(e){}})();
 function spxSdk(){return window.supabase?.createClient?Promise.resolve():new Promise((ok,bad)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';sc.async=true;sc.onload=ok;sc.onerror=()=>bad(Error('sdk'));document.head.append(sc)})}
 function spxCfg(){const c=window.PAKTV_COMMUNITY_CONFIG||{};if(!/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(c.supabaseUrl||'')||!c.publishableKey)throw Error('not configured');return c}
 function spxDb(){if(!spxDbP){spxDbP=(async()=>{const c=spxCfg();await spxSdk();return window.supabase.createClient(c.supabaseUrl,c.publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}})})();spxDbP.catch(()=>{spxDbP=null})}return spxDbP}
 async function spxGuest(){const db=await spxDb();const {data}=await db.auth.getSession();if(!data?.session){const r=await db.auth.signInAnonymously();if(r.error)throw r.error}return db}
-function spxAdminDb(){if(!spxAdminP){spxAdminP=(async()=>{const c=spxCfg();await spxSdk();return window.supabase.createClient(c.supabaseUrl,c.publishableKey,{auth:{storageKey:'pgh-spotlight-admin',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:'implicit'}})})();spxAdminP.catch(()=>{spxAdminP=null})}return spxAdminP}
-const spxErr=e=>String((e&&(e.message||e.error_description))||e||'Something went wrong').replace(/^.*?:\s(?=[A-Z])/,'');
+function spxAdminDb(){if(!spxAdminP){spxAdminP=(async()=>{const c=spxCfg();await spxSdk();return window.supabase.createClient(c.supabaseUrl,c.publishableKey,{auth:{storageKey:'pgh-spotlight-admin',persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,flowType:'implicit'}})})();spxAdminP.catch(()=>{spxAdminP=null})}return spxAdminP}
+const spxErr=e=>{const m=String((e&&(e.message||e.error_description))||e||'Something went wrong').replace(/^.*?:\s(?=[A-Z])/,'');return /rate limit/i.test(m)?'Too many sign-in emails were sent. Supabase only allows a few per hour, so please wait about an hour and try again, or use the last link you received if it is less than an hour old.':/expired|invalid/i.test(m)?'That code or link has expired or was already used. Request a new one.':m};
 function spxVideo(x){return {id:x.id,title:x.title,channel:x.channel,category:'spotlight',date:x.date||'',description:(x.note||'Ghar Spotlight: a video from the PakGharTV community'),thumbnail:'https://i.ytimg.com/vi/'+x.id+'/hqdefault.jpg',embeddable:true,spotlight:true,featured:!!x.featured,cat:x.category,channelUrl:x.channelUrl}}
 function spxLoad(force){const S=state.spx;if(S.loading||(S.list&&!force))return;S.loading=true;
   spxDb().then(db=>db.rpc('pgh_spotlight_list')).then(r=>{if(r.error)throw r.error;S.list=(r.data||[]).map(spxVideo)}).catch(()=>{S.list=S.list||[]}).finally(()=>{S.loading=false;if((state.page==='spotlight'&&state.spx.tab==='watch'&&!/[?&]review=1/.test(location.search))||state.page==='home')paint()})}
@@ -1394,7 +1401,10 @@ function renderSpotlight(){document.title='Ghar Spotlight | PakGharTV';const S=s
   return '<div class="spx-wrap">'+spxHero()+spxTabs()+body+'<p class="spx-foot"><a href="./blog.html#spotlight-launch">About Spotlight</a> · <a href="./spotlight.html?review=1" rel="nofollow">Team sign-in</a></p></div>'}
 /* ---- owner review panel ---- */
 function renderSpxReview(){document.title='Spotlight review | PakGharTV';const R=state.spx.review||(state.spx.review={stage:'init',filter:'pending',items:null,email:'',note:''});
-  if(R.stage==='init'){R.stage='loading';spxAdminDb().then(async db=>{const {data}=await db.auth.getSession();if(location.hash.includes('access_token'))history.replaceState(null,'',location.pathname+location.search);
+  if(R.stage==='init'){R.stage='loading';spxAdminDb().then(async db=>{let k=null;try{k=JSON.parse(sessionStorage.getItem('pgh-spx-auth')||'null');sessionStorage.removeItem('pgh-spx-auth')}catch{}
+      if(k){if(k.err)R.note='That sign-in link didn\'t work: '+k.err.replace(/\+/g,' ')+'. Links work once and expire after an hour, so request a new one.';
+        else{const r=k.at?await db.auth.setSession({access_token:k.at,refresh_token:k.rt}):k.code?await db.auth.exchangeCodeForSession(k.code):await db.auth.verifyOtp({token_hash:k.th,type:k.tt});if(r&&r.error)R.note='Sign-in failed: '+spxErr(r.error)}}
+      const {data}=await db.auth.getSession();
       if(data?.session?.user?.email){R.email=data.session.user.email;await spxQueue()}else R.stage='signin'}).catch(e=>{R.stage='signin';R.note=spxErr(e)}).finally(()=>{if(state.page==='spotlight')paint()})}
   const head='<div class="spx-wrap"><div class="games-head"><h1><span class="pl-logo">★</span> Spotlight review</h1><p>Only the PakGharTV owner can approve videos. Everyone else sees an empty queue.</p><a class="chan-yt" href="./spotlight.html">Back to Spotlight</a></div>';
   if(R.stage==='loading'||R.stage==='init')return head+'<div class="notice-box">Loading…</div></div>';
@@ -1413,7 +1423,7 @@ document.addEventListener('click',async e=>{const S=state.spx;
   if(e.target.closest('#spxSend')){spxSubmit();return}
   const R=S.review;if(!R)return;
   if(e.target.closest('[data-spx-send]')){const em=(document.querySelector('#spxSign [name=email]')?.value||'').trim();if(!/^\S+@\S+\.\S+$/.test(em)){toast('Enter an email address.');return}R.email=em;
-    try{const db=await spxAdminDb();const r=await db.auth.signInWithOtp({email:em,options:{emailRedirectTo:location.origin+location.pathname+'?review=1'}});if(r.error)throw r.error;R.stage='code';R.note='Email sent. Tap the link in it on this device, or type the code if there is one.'}catch(err){R.note=spxErr(err)}paint();return}
+    try{const db=await spxAdminDb();const r=await db.auth.signInWithOtp({email:em,options:{emailRedirectTo:location.origin+location.pathname+'?review=1'}});if(r.error)throw r.error;R.stage='code';R.note='Email sent to '+em+'. Open the link in this same browser, or type the 6-digit code if your email shows one.'}catch(err){R.note=spxErr(err)}paint();return}
   if(e.target.closest('[data-spx-verify]')){const code=(document.querySelector('#spxSign [name=code]')?.value||'').trim();try{const db=await spxAdminDb();const r=await db.auth.verifyOtp({email:R.email,token:code,type:'email'});if(r.error)throw r.error;await spxQueue()}catch(err){R.note=spxErr(err)}paint();return}
   if(e.target.closest('[data-spx-signout]')){try{(await spxAdminDb()).auth.signOut()}catch{}state.spx.review={stage:'signin',filter:'pending',items:null,email:'',note:''};paint();return}
   if(e.target.closest('[data-spx-refresh]')){try{await spxQueue()}catch(err){toast(spxErr(err))}paint();return}
