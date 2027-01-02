@@ -1,6 +1,6 @@
 {
   "quotaDay": "2027-01-02",
-  "dailySearches": 8,
+  "dailySearches": 16,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -135,7 +135,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/dhJj0oDY58w/hqdefault.jpg",
-        "checkedAt": "2026-12-25T01:25:15.456971+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       }
     ],
     "hum-leader": [
@@ -153,7 +153,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/EQ-baUqmNaA/hqdefault.jpg",
-        "checkedAt": "2026-12-25T10:45:22.560396+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       },
       {
         "id": "-FXbu933_Bg",
@@ -169,7 +169,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/-FXbu933_Bg/hqdefault.jpg",
-        "checkedAt": "2026-12-25T10:45:22.560396+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       },
       {
         "id": "zrbd1u81X2E",
@@ -185,7 +185,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zrbd1u81X2E/hqdefault.jpg",
-        "checkedAt": "2026-12-19T21:05:42.218590+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       }
     ],
     "hum-musafat": [
@@ -10743,7 +10743,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GYARaiI6JCo/hqdefault.jpg",
-        "checkedAt": "2026-12-25T10:45:22.560396+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       },
       {
         "id": "f4p4uLc4u-k",
@@ -10759,7 +10759,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/f4p4uLc4u-k/hqdefault.jpg",
-        "checkedAt": "2026-12-25T10:45:22.560396+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       }
     ],
     "hum-hadd": [
@@ -10777,7 +10777,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/kbJ0_aO-2w0/hqdefault.jpg",
-        "checkedAt": "2026-12-25T10:45:22.560396+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       },
       {
         "id": "h7ldGd7KQ_c",
@@ -10793,7 +10793,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/h7ldGd7KQ_c/hqdefault.jpg",
-        "checkedAt": "2026-12-25T10:45:22.560396+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       },
       {
         "id": "CbrW5T4ygpY",
@@ -10809,7 +10809,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/CbrW5T4ygpY/hqdefault.jpg",
-        "checkedAt": "2026-12-19T20:50:15.030892+00:00"
+        "checkedAt": "2027-01-02T12:24:01.309118+00:00"
       }
     ],
     "arydigital-cheekh": [
@@ -30871,6 +30871,6 @@
       }
     ]
   },
-  "cursor": 34,
+  "cursor": 38,
   "apiValidated": true
 }
