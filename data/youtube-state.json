@@ -1,6 +1,6 @@
 {
   "quotaDay": "2027-01-01",
-  "dailySearches": 24,
+  "dailySearches": 32,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -30284,6 +30284,22 @@
     ],
     "hum-zehar-e-mohabbat": [
       {
+        "id": "fkXrdRTPaGo",
+        "title": "Zehar-e-Mohabbat - Last Episode 38 [Eng Sub] - 27 Dec 2026 - [ Zoha Tauqeer & Omer Shahzad ]",
+        "episode": 38,
+        "date": "2026-12-27",
+        "published": "2026-12-27T17:00:15Z",
+        "source": "HUM TV",
+        "channelId": "hum",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": true,
+        "thumbnail": "https://i.ytimg.com/vi/fkXrdRTPaGo/hqdefault.jpg",
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
+      },
+      {
         "id": "SQCuh7bJK_c",
         "title": "Zehar-e-Mohabbat - Episode 36 [Eng Sub] - 20th Dec 2026 - [ Zoha Tauqeer & Omer Shahzad ] HUM TV",
         "episode": 36,
@@ -30302,6 +30318,70 @@
     ],
     "arydigital-lagan-lagi": [
       {
+        "id": "oowiIxsOXWY",
+        "title": "Lagan Lagi Ep 51 | 31 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 51,
+        "date": "2026-12-31",
+        "published": "2026-12-31T17:00:05Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/oowiIxsOXWY/hqdefault.jpg",
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
+      },
+      {
+        "id": "R929EqX97cE",
+        "title": "Lagan Lagi Ep 49 | 29 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ENG SUB |ARY Digital",
+        "episode": 49,
+        "date": "2026-12-29",
+        "published": "2026-12-29T17:00:23Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/R929EqX97cE/hqdefault.jpg",
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
+      },
+      {
+        "id": "d0-pEvRw8ug",
+        "title": "Lagan Lagi Ep 48 | 28 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 48,
+        "date": "2026-12-28",
+        "published": "2026-12-28T17:00:04Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/d0-pEvRw8ug/hqdefault.jpg",
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
+      },
+      {
+        "id": "UOH7Cge30hg",
+        "title": "Lagan Lagi Ep 46 | 24 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "episode": 46,
+        "date": "2026-12-24",
+        "published": "2026-12-24T17:00:36Z",
+        "source": "ARY Digital",
+        "channelId": "arydigital",
+        "sourceType": "youtube_api",
+        "kind": "youtube",
+        "embeddable": true,
+        "availableGB": true,
+        "availablePK": false,
+        "thumbnail": "https://i.ytimg.com/vi/UOH7Cge30hg/hqdefault.jpg",
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
+      },
+      {
         "id": "dYFTJRuii0I",
         "title": "Lagan Lagi Ep 45 | 23 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
         "episode": 45,
@@ -30319,7 +30399,7 @@
       },
       {
         "id": "agl5o1AuVCY",
-        "title": "Lagan Lagi Ep 44 | 22 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "title": "Lagan Lagi Ep 44 | 22 Dec 2026 | Hina Chaudhary | Saad Qureshi | ENG SUB | ARY Digital",
         "episode": 44,
         "date": "2026-12-22",
         "published": "2026-12-22T17:00:25Z",
@@ -30331,7 +30411,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/agl5o1AuVCY/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
       },
       {
         "id": "Y1QxZcOgmxk",
@@ -30367,7 +30447,7 @@
       },
       {
         "id": "YzZ_niWu7X0",
-        "title": "Lagan Lagi Ep 41 | 17 Dec 2026 | Haris Waheed | Hina Chaudhary | Saad Qureshi | ARY Digital",
+        "title": "Lagan Lagi Ep 41 | 17 Dec 2026 | Hina Chaudhary | Saad Qureshi | ENG SUB | ARY Digital",
         "episode": 41,
         "date": "2026-12-17",
         "published": "2026-12-17T17:00:13Z",
@@ -30379,7 +30459,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/YzZ_niWu7X0/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
       },
       {
         "id": "zptfzGBbndw",
@@ -30395,7 +30475,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/zptfzGBbndw/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
       }
     ],
     "arydigital-bas-tera-saath-ho": [
@@ -30413,7 +30493,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/xExSgmC8ia4/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
       },
       {
         "id": "Mg5t1PzPYFs",
@@ -30429,7 +30509,7 @@
         "availableGB": true,
         "availablePK": false,
         "thumbnail": "https://i.ytimg.com/vi/Mg5t1PzPYFs/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
       },
       {
         "id": "UB9QULJuQaQ",
@@ -30445,7 +30525,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/UB9QULJuQaQ/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
       },
       {
         "id": "GscKavABvSU",
@@ -30461,7 +30541,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/GscKavABvSU/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
       },
       {
         "id": "8P_NmUEWha4",
@@ -30477,7 +30557,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/8P_NmUEWha4/hqdefault.jpg",
-        "checkedAt": "2026-12-24T01:32:20.864548+00:00"
+        "checkedAt": "2027-01-02T00:26:48.591178+00:00"
       },
       {
         "id": "Ws0MXldTDsY",
@@ -30809,6 +30889,6 @@
       }
     ]
   },
-  "cursor": 18,
+  "cursor": 22,
   "apiValidated": true
 }
