@@ -1,6 +1,6 @@
 {
   "quotaDay": "2027-01-01",
-  "dailySearches": 40,
+  "dailySearches": 48,
   "channels": {
     "hum": {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
@@ -49,7 +49,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/vbSfVB_VkrM/hqdefault.jpg",
-        "checkedAt": "2026-12-24T18:53:50.140006+00:00"
+        "checkedAt": "2027-01-02T06:41:19.866236+00:00"
       }
     ],
     "harpalgeo-shaidai": [
@@ -30661,7 +30661,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/_kbFqp2nfmM/hqdefault.jpg",
-        "checkedAt": "2026-12-24T10:36:32.717103+00:00"
+        "checkedAt": "2027-01-02T06:41:19.866236+00:00"
       },
       {
         "id": "yxYz6Y2Kyyo",
@@ -30677,7 +30677,7 @@
         "availableGB": true,
         "availablePK": true,
         "thumbnail": "https://i.ytimg.com/vi/yxYz6Y2Kyyo/hqdefault.jpg",
-        "checkedAt": "2026-12-24T10:36:32.717103+00:00"
+        "checkedAt": "2027-01-02T06:41:19.866236+00:00"
       }
     ],
     "harpalgeo-humrahi": [
@@ -30889,6 +30889,6 @@
       }
     ]
   },
-  "cursor": 26,
+  "cursor": 30,
   "apiValidated": true
 }
